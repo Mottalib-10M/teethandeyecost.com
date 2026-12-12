@@ -1,0 +1,56 @@
+
+> teethandeyecost.com@0.1.0 check:navigateur
+> $HOME/Documents/GitHub/_trame/avec-verrou-playwright.sh sh -c 'node scripts/check-layout.mjs . && node scripts/check-url-propre.mjs . && node scripts/check-premier-ecran.mjs . && node scripts/check-nombres.mjs . && node scripts/check-contraste.mjs . && node scripts/check-saisie.mjs . && node scripts/check-rendu.mjs .'
+
+check-layout: 68 pages × 4 largeurs, 51 défaut(s)
+  [mobile] /en/ — aide coincée dans une demi-colonne : « The big chewing teeth at the very back. … »
+  [mobile] /en/au/all-on-4-cost/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile] /en/au/root-canal-cost/ — aide coincée dans une demi-colonne : « The big chewing teeth at the very back. … »
+  [mobile] /en/au/tooth-extraction-cost/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile] /en/ca/canadian-dental-care-plan-cost/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile] /en/ca/dental-implants-cost/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile] /en/ca/dentures-cost/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile] /en/ca/root-canal-cost/ — aide coincée dans une demi-colonne : « The big chewing teeth at the very back. … »
+  [mobile] /en/ie/dental-implants-cost/ — aide coincée dans une demi-colonne : « The tooth is broken or stuck, so the den… »
+  [mobile] /en/ie/root-canal-cost/ — aide coincée dans une demi-colonne : « The big chewing teeth at the very back. … »
+  [mobile] /en/nz/dental-costs-help/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile] /en/nz/tooth-extraction-cost/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile] /en/nz/tooth-filling-and-root-canal-cost/ — aide coincée dans une demi-colonne : « The big chewing teeth at the very back. … »
+  [mobile] /en/uk/all-on-4-cost/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile] /en/uk/dental-implants-cost/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile] /en/uk/dentures-cost/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile] /en/uk/root-canal-cost/ — aide coincée dans une demi-colonne : « The big chewing teeth at the very back. … »
+  [mobile 360] /en/ — aide coincée dans une demi-colonne : « The big chewing teeth at the very back. … »
+  [mobile 360] /en/au/all-on-4-cost/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile 360] /en/au/root-canal-cost/ — aide coincée dans une demi-colonne : « The big chewing teeth at the very back. … »
+  [mobile 360] /en/au/tooth-extraction-cost/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile 360] /en/ca/canadian-dental-care-plan-cost/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile 360] /en/ca/dental-implants-cost/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile 360] /en/ca/dentures-cost/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile 360] /en/ca/root-canal-cost/ — aide coincée dans une demi-colonne : « The big chewing teeth at the very back. … »
+  [mobile 360] /en/ie/dental-implants-cost/ — aide coincée dans une demi-colonne : « The tooth is broken or stuck, so the den… »
+  [mobile 360] /en/ie/root-canal-cost/ — aide coincée dans une demi-colonne : « The big chewing teeth at the very back. … »
+  [mobile 360] /en/nz/dental-costs-help/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile 360] /en/nz/tooth-extraction-cost/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile 360] /en/nz/tooth-filling-and-root-canal-cost/ — aide coincée dans une demi-colonne : « The big chewing teeth at the very back. … »
+  [mobile 360] /en/uk/all-on-4-cost/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile 360] /en/uk/dental-implants-cost/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile 360] /en/uk/dentures-cost/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile 360] /en/uk/root-canal-cost/ — aide coincée dans une demi-colonne : « The big chewing teeth at the very back. … »
+  [mobile 320] /en/ — aide coincée dans une demi-colonne : « The big chewing teeth at the very back. … »
+  [mobile 320] /en/au/all-on-4-cost/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile 320] /en/au/root-canal-cost/ — aide coincée dans une demi-colonne : « The big chewing teeth at the very back. … »
+  [mobile 320] /en/au/tooth-extraction-cost/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile 320] /en/ca/canadian-dental-care-plan-cost/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile 320] /en/ca/dental-implants-cost/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile 320] /en/ca/dentures-cost/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile 320] /en/ca/root-canal-cost/ — aide coincée dans une demi-colonne : « The big chewing teeth at the very back. … »
+  [mobile 320] /en/ie/dental-implants-cost/ — aide coincée dans une demi-colonne : « The tooth is broken or stuck, so the den… »
+  [mobile 320] /en/ie/root-canal-cost/ — aide coincée dans une demi-colonne : « The big chewing teeth at the very back. … »
+  [mobile 320] /en/nz/dental-costs-help/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile 320] /en/nz/tooth-extraction-cost/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile 320] /en/nz/tooth-filling-and-root-canal-cost/ — aide coincée dans une demi-colonne : « The big chewing teeth at the very back. … »
+  [mobile 320] /en/uk/all-on-4-cost/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile 320] /en/uk/dental-implants-cost/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile 320] /en/uk/dentures-cost/ — aide coincée dans une demi-colonne : « The tooth comes out in one piece. Not su… »
+  [mobile 320] /en/uk/root-canal-cost/ — aide coincée dans une demi-colonne : « The big chewing teeth at the very back. … »

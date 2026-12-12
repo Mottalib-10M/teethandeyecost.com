@@ -120,7 +120,7 @@ export default function BillTool({ id, pays: fixe, postes: depart, methodHref }:
         <Head label={`Usual bill in ${P.pays[pays].dans}`} value={plage(t.bas, t.haut, pays)} ton={ton}
           rappel={v ? `${plage(t.bas, t.haut, pays)}. Your ${prix(devis, pays)} is ${v === 'courant' ? 'inside' : v === 'bas' ? 'below' : 'above'}.` : undefined}
           reponse={v ? `${prix(devis, pays)} is ${v === 'courant' ? 'in the usual range' : v === 'bas' ? 'below the usual range' : 'above the usual range'}` : undefined}
-          sub={`The middle price is ${prix(t.milieu, pays)}.${v && Math.round(devis - t.milieu) ? ` Your quote is ${prix(Math.abs(devis - t.milieu), pays)} ${devis > t.milieu ? 'more' : 'less'}${v === 'haut' ? `, and ${prix(devis - t.haut, pays)} above the top of the usual range` : v === 'courant' && devis > t.bas + 0.75 * (t.haut - t.bas) ? ', near the top of the usual range' : ''}.` : ''}`} />
+          sub={`The middle price is ${prix(t.milieu, pays)}.${v && devis !== Math.round(t.milieu) ? ` Your quote is ${prix(Math.abs(devis - Math.round(t.milieu)), pays)} ${devis > t.milieu ? 'more' : 'less'}${v === 'haut' ? `, and ${prix(devis - Math.round(t.haut), pays)} above the top of the usual range` : v === 'courant' && devis > t.bas + 0.75 * (t.haut - t.bas) ? ', near the top of the usual range' : ''}.` : ''}`} />
       </div>
       <Rows rows={[
         ...(t.postes.length > 1 || t.postes[0].q > 1 ? t.postes.map((p) => [`${T[p.soin].label} × ${p.q}`, plage(p.bas, p.haut, pays)] as [string, string]) : []),
