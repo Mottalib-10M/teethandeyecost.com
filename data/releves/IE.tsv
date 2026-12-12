@@ -1,0 +1,380 @@
+country	treatment	provider	city	region	price_low	price_high	is_from	unit	includes	url	page_date	read_on
+IE	implant_single	Truly Dental	Multiple (Dublin, Galway, Drogheda, Moate and others)	Ireland	950	2500	0	per tooth	Implant, abutment and crown; three tiers 950, 1800, 2500; consultation with oral surgeon 150 and CT scan 150 listed separately	https://trulydental.ie/price-list		2026-12-12
+IE	implant_all_on_4	Truly Dental	Multiple (Dublin, Galway, Drogheda, Moate and others)	Ireland	8900	14000	0	per arch	Single jaw, three tiers; 4 implants in lowest tier, 6+ in highest; Zirconia or porcelain teeth	https://trulydental.ie/price-list		2026-12-12
+IE	invisalign_full	Truly Dental	Multiple (Dublin, Galway, Drogheda, Moate and others)	Ireland	4500		1	per treatment	20% tax relief may apply (Med 2)	https://trulydental.ie/price-list		2026-12-12
+IE	invisalign_lite	Truly Dental	Multiple (Dublin, Galway, Drogheda, Moate and others)	Ireland	3600		1	per treatment	Invisalign Lite / Express; 20% tax relief may apply (Med 2)	https://trulydental.ie/price-list		2026-12-12
+IE	braces_metal	Truly Dental	Multiple (Dublin, Galway, Drogheda, Moate and others)	Ireland	3000	4500	0	per treatment	Page says Fixed braces, bracket type not specified	https://trulydental.ie/price-list		2026-12-12
+IE	veneer_porcelain	Truly Dental	Multiple (Dublin, Galway, Drogheda, Moate and others)	Ireland	500		1	per tooth	Hand-made layered veneers from 950	https://trulydental.ie/price-list		2026-12-12
+IE	veneer_composite	Truly Dental	Multiple (Dublin, Galway, Drogheda, Moate and others)	Ireland	300	350	0	per tooth		https://trulydental.ie/price-list		2026-12-12
+IE	bonding	Truly Dental	Multiple (Dublin, Galway, Drogheda, Moate and others)	Ireland	250	300	0	per tooth	Composite edge bonding	https://trulydental.ie/price-list		2026-12-12
+IE	whitening_home	Truly Dental	Multiple (Dublin, Galway, Drogheda, Moate and others)	Ireland	280		0	per kit	Home whitening kit	https://trulydental.ie/price-list		2026-12-12
+IE	root_canal_front	Truly Dental	Multiple (Dublin, Galway, Drogheda, Moate and others)	Ireland	600	700	0	per tooth	Incisor, general dentist; page also lists Front tooth (anterior) at 490; specialist 800	https://trulydental.ie/price-list		2026-12-12
+IE	root_canal_premolar	Truly Dental	Multiple (Dublin, Galway, Drogheda, Moate and others)	Ireland	590	800	0	per tooth	General dentist; specialist 850	https://trulydental.ie/price-list		2026-12-12
+IE	root_canal_molar	Truly Dental	Multiple (Dublin, Galway, Drogheda, Moate and others)	Ireland	650	1250	0	per tooth	General dentist; specialist 950 to 1050	https://trulydental.ie/price-list		2026-12-12
+IE	crown	Truly Dental	Multiple (Dublin, Galway, Drogheda, Moate and others)	Ireland	500	950	0	per tooth	Varies by clinic	https://trulydental.ie/price-list		2026-12-12
+IE	bridge_unit	Truly Dental	Multiple (Dublin, Galway, Drogheda, Moate and others)	Ireland	500		0	per unit		https://trulydental.ie/price-list		2026-12-12
+IE	extraction_simple	Truly Dental	Multiple (Dublin, Galway, Drogheda, Moate and others)	Ireland	150	190	0	per tooth		https://trulydental.ie/price-list		2026-12-12
+IE	extraction_surgical	Truly Dental	Multiple (Dublin, Galway, Drogheda, Moate and others)	Ireland	190	350	0	per tooth		https://trulydental.ie/price-list		2026-12-12
+IE	wisdom_tooth	Truly Dental	Multiple (Dublin, Galway, Drogheda, Moate and others)	Ireland	250	350	0	per tooth		https://trulydental.ie/price-list		2026-12-12
+IE	denture_full_arch	Truly Dental	Multiple (Dublin, Galway, Drogheda, Moate and others)	Ireland	1500		0	per arch	Full acrylic denture; page does not say one or two arches	https://trulydental.ie/price-list		2026-12-12
+IE	denture_partial	Truly Dental	Multiple (Dublin, Galway, Drogheda, Moate and others)	Ireland	650	1250	0	per denture	Acrylic; cobalt chrome 2000	https://trulydental.ie/price-list		2026-12-12
+IE	checkup_new	Truly Dental	Multiple (Dublin, Galway, Drogheda, Moate and others)	Ireland	50		0	per visit	Free once a year with PRSI	https://trulydental.ie/price-list		2026-12-12
+IE	filling_white	Truly Dental	Multiple (Dublin, Galway, Drogheda, Moate and others)	Ireland	150	190	0	per filling		https://trulydental.ie/price-list		2026-12-12
+IE	hygienist	Truly Dental	Multiple (Dublin, Galway, Drogheda, Moate and others)	Ireland	100		0	per visit	15 with PRSI	https://trulydental.ie/price-list		2026-12-12
+IE	xray_small	Truly Dental	Multiple (Dublin, Galway, Drogheda, Moate and others)	Ireland	20		0	per x-ray		https://trulydental.ie/price-list		2026-12-12
+IE	implant_single	3Dental	Dublin, Limerick, Galway	Ireland	1590	2145	0	per tooth	Implant with crown; first implant consultation free	https://www.3dental.ie/price-list	2026-12-08	2026-12-12
+IE	implant_all_on_4	3Dental	Dublin, Limerick, Galway	Ireland	11000		0	per arch	Per arch	https://www.3dental.ie/price-list	2026-12-08	2026-12-12
+IE	invisalign_full	3Dental	Dublin, Limerick, Galway	Ireland	2500	4500	0	per treatment	Page says Invisalign only, tier not specified	https://www.3dental.ie/price-list	2026-12-08	2026-12-12
+IE	braces_metal	3Dental	Dublin, Limerick, Galway	Ireland	3850	4950	0	per treatment	Comprehensive adult fixed braces, mild to complex; first consultation free	https://www.3dental.ie/price-list	2026-12-08	2026-12-12
+IE	veneer_porcelain	3Dental	Dublin, Limerick, Galway	Ireland	600		0	per tooth	No-prep 700, minimal-prep 750	https://www.3dental.ie/price-list	2026-12-08	2026-12-12
+IE	veneer_composite	3Dental	Dublin, Limerick, Galway	Ireland	275	325	0	per tooth		https://www.3dental.ie/price-list	2026-12-08	2026-12-12
+IE	bonding	3Dental	Dublin, Limerick, Galway	Ireland	275	325	0	per tooth	Incisal edge bonding alone 200	https://www.3dental.ie/price-list	2026-12-08	2026-12-12
+IE	whitening_home	3Dental	Dublin, Limerick, Galway	Ireland	250		0	per kit		https://www.3dental.ie/price-list	2026-12-08	2026-12-12
+IE	whitening_clinic	3Dental	Dublin, Limerick, Galway	Ireland	800		0	per treatment	Enlighten whitening, setting not specified on the page	https://www.3dental.ie/price-list	2026-12-08	2026-12-12
+IE	root_canal_front	3Dental	Dublin, Limerick, Galway	Ireland	650		0	per tooth		https://www.3dental.ie/price-list	2026-12-08	2026-12-12
+IE	root_canal_premolar	3Dental	Dublin, Limerick, Galway	Ireland	750		0	per tooth		https://www.3dental.ie/price-list	2026-12-08	2026-12-12
+IE	root_canal_molar	3Dental	Dublin, Limerick, Galway	Ireland	850		0	per tooth		https://www.3dental.ie/price-list	2026-12-08	2026-12-12
+IE	crown	3Dental	Dublin, Limerick, Galway	Ireland	600	800	0	per tooth	Emax or zirconia 600, layered high aesthetic 800	https://www.3dental.ie/price-list	2026-12-08	2026-12-12
+IE	bridge_unit	3Dental	Dublin, Limerick, Galway	Ireland	600		0	per unit		https://www.3dental.ie/price-list	2026-12-08	2026-12-12
+IE	extraction_simple	3Dental	Dublin, Limerick, Galway	Ireland	150		0	per tooth		https://www.3dental.ie/price-list	2026-12-08	2026-12-12
+IE	extraction_surgical	3Dental	Dublin, Limerick, Galway	Ireland	350		0	per tooth		https://www.3dental.ie/price-list	2026-12-08	2026-12-12
+IE	wisdom_tooth	3Dental	Dublin, Limerick, Galway	Ireland	350		0	per tooth	Single lower wisdom tooth	https://www.3dental.ie/price-list	2026-12-08	2026-12-12
+IE	denture_full_arch	3Dental	Dublin, Limerick, Galway	Ireland	990		0	per arch	Per jaw; cobalt chrome 1320 per jaw	https://www.3dental.ie/price-list	2026-12-08	2026-12-12
+IE	denture_partial	3Dental	Dublin, Limerick, Galway	Ireland	770		0	per denture		https://www.3dental.ie/price-list	2026-12-08	2026-12-12
+IE	checkup_new	3Dental	Dublin, Limerick, Galway	Ireland	50		0	per visit	Covered by PRSI if eligible	https://www.3dental.ie/price-list	2026-12-08	2026-12-12
+IE	checkup_regular	3Dental	Dublin, Limerick, Galway	Ireland	50		0	per visit		https://www.3dental.ie/price-list	2026-12-08	2026-12-12
+IE	filling_white	3Dental	Dublin, Limerick, Galway	Ireland	120	200	0	per filling		https://www.3dental.ie/price-list	2026-12-08	2026-12-12
+IE	hygienist	3Dental	Dublin, Limerick, Galway	Ireland	85		0	per visit	15 with PRSI	https://www.3dental.ie/price-list	2026-12-08	2026-12-12
+IE	checkup_new	Smiles Dental Ballsbridge	Ballsbridge	Dublin	74		0	per visit		https://www.smiles.ie/clinic/dentist-in-dublin-4/price-list	2026-09-29	2026-12-12
+IE	xray_small	Smiles Dental Ballsbridge	Ballsbridge	Dublin	24		0	per x-ray		https://www.smiles.ie/clinic/dentist-in-dublin-4/price-list	2026-09-29	2026-12-12
+IE	hygienist	Smiles Dental Ballsbridge	Ballsbridge	Dublin	105		0	per visit	Cleaning by a dentist	https://www.smiles.ie/clinic/dentist-in-dublin-4/price-list	2026-09-29	2026-12-12
+IE	filling_white	Smiles Dental Ballsbridge	Ballsbridge	Dublin	160		0	per filling		https://www.smiles.ie/clinic/dentist-in-dublin-4/price-list	2026-09-29	2026-12-12
+IE	root_canal_front	Smiles Dental Ballsbridge	Ballsbridge	Dublin	533		1	per tooth		https://www.smiles.ie/clinic/dentist-in-dublin-4/price-list	2026-09-29	2026-12-12
+IE	root_canal_premolar	Smiles Dental Ballsbridge	Ballsbridge	Dublin	597		1	per tooth		https://www.smiles.ie/clinic/dentist-in-dublin-4/price-list	2026-09-29	2026-12-12
+IE	root_canal_molar	Smiles Dental Ballsbridge	Ballsbridge	Dublin	692		1	per tooth		https://www.smiles.ie/clinic/dentist-in-dublin-4/price-list	2026-09-29	2026-12-12
+IE	extraction_simple	Smiles Dental Ballsbridge	Ballsbridge	Dublin	155		1	per tooth		https://www.smiles.ie/clinic/dentist-in-dublin-4/price-list	2026-09-29	2026-12-12
+IE	extraction_surgical	Smiles Dental Ballsbridge	Ballsbridge	Dublin	285		1	per tooth		https://www.smiles.ie/clinic/dentist-in-dublin-4/price-list	2026-09-29	2026-12-12
+IE	denture_full_arch	Smiles Dental Ballsbridge	Ballsbridge	Dublin	1985		1	per arch	Acrylic denture; page does not say one or two arches	https://www.smiles.ie/clinic/dentist-in-dublin-4/price-list	2026-09-29	2026-12-12
+IE	denture_partial	Smiles Dental Ballsbridge	Ballsbridge	Dublin	795		1	per denture		https://www.smiles.ie/clinic/dentist-in-dublin-4/price-list	2026-09-29	2026-12-12
+IE	veneer_porcelain	Smiles Dental Ballsbridge	Ballsbridge	Dublin	1104		1	per tooth	Page says Single veneer	https://www.smiles.ie/clinic/dentist-in-dublin-4/price-list	2026-09-29	2026-12-12
+IE	veneer_composite	Smiles Dental Ballsbridge	Ballsbridge	Dublin	1104		1	per tooth		https://www.smiles.ie/clinic/dentist-in-dublin-4/price-list	2026-09-29	2026-12-12
+IE	crown	Smiles Dental Ballsbridge	Ballsbridge	Dublin	1160		1	per tooth		https://www.smiles.ie/clinic/dentist-in-dublin-4/price-list	2026-09-29	2026-12-12
+IE	bridge_unit	Smiles Dental Ballsbridge	Ballsbridge	Dublin	1293		1	per unit	Page says Fixed bridge, not per unit	https://www.smiles.ie/clinic/dentist-in-dublin-4/price-list	2026-09-29	2026-12-12
+IE	whitening_home	Smiles Dental Ballsbridge	Ballsbridge	Dublin	485		0	per kit		https://www.smiles.ie/clinic/dentist-in-dublin-4/price-list	2026-09-29	2026-12-12
+IE	whitening_clinic	Smiles Dental Ballsbridge	Ballsbridge	Dublin	895		0	per treatment	Zoom: exam, treatment and top-ups	https://www.smiles.ie/clinic/dentist-in-dublin-4/price-list	2026-09-29	2026-12-12
+IE	invisalign_full	Smiles Dental Ballsbridge	Ballsbridge	Dublin	2997		1	per treatment	Tier not specified	https://www.smiles.ie/clinic/dentist-in-dublin-4/price-list	2026-09-29	2026-12-12
+IE	checkup_new	Smiles Dental Cork	Cork	Cork	66		0	per visit		https://smiles.ie/?p=14595	2026-09-29	2026-12-12
+IE	xray_small	Smiles Dental Cork	Cork	Cork	25		0	per x-ray		https://smiles.ie/?p=14595	2026-09-29	2026-12-12
+IE	hygienist	Smiles Dental Cork	Cork	Cork	97		1	per visit		https://smiles.ie/?p=14595	2026-09-29	2026-12-12
+IE	filling_white	Smiles Dental Cork	Cork	Cork	145		1	per filling		https://smiles.ie/?p=14595	2026-09-29	2026-12-12
+IE	root_canal_front	Smiles Dental Cork	Cork	Cork	638		1	per tooth		https://smiles.ie/?p=14595	2026-09-29	2026-12-12
+IE	root_canal_premolar	Smiles Dental Cork	Cork	Cork	760		1	per tooth		https://smiles.ie/?p=14595	2026-09-29	2026-12-12
+IE	root_canal_molar	Smiles Dental Cork	Cork	Cork	855		1	per tooth		https://smiles.ie/?p=14595	2026-09-29	2026-12-12
+IE	extraction_simple	Smiles Dental Cork	Cork	Cork	148		1	per tooth		https://smiles.ie/?p=14595	2026-09-29	2026-12-12
+IE	extraction_surgical	Smiles Dental Cork	Cork	Cork	420		1	per tooth		https://smiles.ie/?p=14595	2026-09-29	2026-12-12
+IE	denture_full_arch	Smiles Dental Cork	Cork	Cork	1230		1	per arch	Acrylic denture; page does not say one or two arches	https://smiles.ie/?p=14595	2026-09-29	2026-12-12
+IE	denture_partial	Smiles Dental Cork	Cork	Cork	785		1	per denture		https://smiles.ie/?p=14595	2026-09-29	2026-12-12
+IE	veneer_porcelain	Smiles Dental Cork	Cork	Cork	1017		1	per tooth	Page says Single veneer	https://smiles.ie/?p=14595	2026-09-29	2026-12-12
+IE	veneer_composite	Smiles Dental Cork	Cork	Cork	784		1	per tooth		https://smiles.ie/?p=14595	2026-09-29	2026-12-12
+IE	crown	Smiles Dental Cork	Cork	Cork	1017		1	per tooth		https://smiles.ie/?p=14595	2026-09-29	2026-12-12
+IE	bridge_unit	Smiles Dental Cork	Cork	Cork	1099		1	per unit	Page says Fixed bridge, not per unit	https://smiles.ie/?p=14595	2026-09-29	2026-12-12
+IE	whitening_home	Smiles Dental Cork	Cork	Cork	416		0	per kit		https://smiles.ie/?p=14595	2026-09-29	2026-12-12
+IE	checkup_new	Smiles Dental Dundalk	Dundalk	Louth	54		0	per visit		https://www.smiles.ie/clinic/dentist-dundalk-park-street/price-list	2026-09-29	2026-12-12
+IE	xray_small	Smiles Dental Dundalk	Dundalk	Louth	25		0	per x-ray		https://www.smiles.ie/clinic/dentist-dundalk-park-street/price-list	2026-09-29	2026-12-12
+IE	hygienist	Smiles Dental Dundalk	Dundalk	Louth	92		1	per visit		https://www.smiles.ie/clinic/dentist-dundalk-park-street/price-list	2026-09-29	2026-12-12
+IE	filling_white	Smiles Dental Dundalk	Dundalk	Louth	145		1	per filling		https://www.smiles.ie/clinic/dentist-dundalk-park-street/price-list	2026-09-29	2026-12-12
+IE	root_canal_front	Smiles Dental Dundalk	Dundalk	Louth	550		1	per tooth		https://www.smiles.ie/clinic/dentist-dundalk-park-street/price-list	2026-09-29	2026-12-12
+IE	root_canal_premolar	Smiles Dental Dundalk	Dundalk	Louth	735		1	per tooth		https://www.smiles.ie/clinic/dentist-dundalk-park-street/price-list	2026-09-29	2026-12-12
+IE	root_canal_molar	Smiles Dental Dundalk	Dundalk	Louth	955		1	per tooth		https://www.smiles.ie/clinic/dentist-dundalk-park-street/price-list	2026-09-29	2026-12-12
+IE	extraction_simple	Smiles Dental Dundalk	Dundalk	Louth	146		1	per tooth		https://www.smiles.ie/clinic/dentist-dundalk-park-street/price-list	2026-09-29	2026-12-12
+IE	extraction_surgical	Smiles Dental Dundalk	Dundalk	Louth	205		1	per tooth		https://www.smiles.ie/clinic/dentist-dundalk-park-street/price-list	2026-09-29	2026-12-12
+IE	denture_full_arch	Smiles Dental Dundalk	Dundalk	Louth	1704		1	per arch	Acrylic denture; page does not say one or two arches	https://www.smiles.ie/clinic/dentist-dundalk-park-street/price-list	2026-09-29	2026-12-12
+IE	denture_partial	Smiles Dental Dundalk	Dundalk	Louth	683		1	per denture		https://www.smiles.ie/clinic/dentist-dundalk-park-street/price-list	2026-09-29	2026-12-12
+IE	veneer_porcelain	Smiles Dental Dundalk	Dundalk	Louth	1030		1	per tooth	Page says Single veneer	https://www.smiles.ie/clinic/dentist-dundalk-park-street/price-list	2026-09-29	2026-12-12
+IE	veneer_composite	Smiles Dental Dundalk	Dundalk	Louth	325		1	per tooth		https://www.smiles.ie/clinic/dentist-dundalk-park-street/price-list	2026-09-29	2026-12-12
+IE	crown	Smiles Dental Dundalk	Dundalk	Louth	1105		1	per tooth		https://www.smiles.ie/clinic/dentist-dundalk-park-street/price-list	2026-09-29	2026-12-12
+IE	bridge_unit	Smiles Dental Dundalk	Dundalk	Louth	1192		1	per unit	Page says Fixed bridge, not per unit	https://www.smiles.ie/clinic/dentist-dundalk-park-street/price-list	2026-09-29	2026-12-12
+IE	whitening_home	Smiles Dental Dundalk	Dundalk	Louth	405		0	per kit		https://www.smiles.ie/clinic/dentist-dundalk-park-street/price-list	2026-09-29	2026-12-12
+IE	whitening_clinic	Smiles Dental Dundalk	Dundalk	Louth	835		0	per treatment	Zoom: exam, treatment and top-ups	https://www.smiles.ie/clinic/dentist-dundalk-park-street/price-list	2026-09-29	2026-12-12
+IE	braces_metal	Smiles Dental Dundalk	Dundalk	Louth	3675		1	per treatment	Adult fixed braces, bracket type not specified	https://www.smiles.ie/clinic/dentist-dundalk-park-street/price-list	2026-09-29	2026-12-12
+IE	invisalign_full	Smiles Dental Dundalk	Dundalk	Louth	4347		1	per treatment	Tier not specified	https://www.smiles.ie/clinic/dentist-dundalk-park-street/price-list	2026-09-29	2026-12-12
+IE	checkup_new	Smiles Dental Bray	Bray	Wicklow	58		0	per visit	Small x-rays free	https://www.smiles.ie/clinic/smiles-dental-bray/price-list/	2026-12-11	2026-12-12
+IE	hygienist	Smiles Dental Bray	Bray	Wicklow	105		1	per visit		https://www.smiles.ie/clinic/smiles-dental-bray/price-list/	2026-12-11	2026-12-12
+IE	filling_white	Smiles Dental Bray	Bray	Wicklow	165		1	per filling		https://www.smiles.ie/clinic/smiles-dental-bray/price-list/	2026-12-11	2026-12-12
+IE	root_canal_front	Smiles Dental Bray	Bray	Wicklow	646		1	per tooth		https://www.smiles.ie/clinic/smiles-dental-bray/price-list/	2026-12-11	2026-12-12
+IE	root_canal_premolar	Smiles Dental Bray	Bray	Wicklow	740		1	per tooth		https://www.smiles.ie/clinic/smiles-dental-bray/price-list/	2026-12-11	2026-12-12
+IE	root_canal_molar	Smiles Dental Bray	Bray	Wicklow	785		1	per tooth		https://www.smiles.ie/clinic/smiles-dental-bray/price-list/	2026-12-11	2026-12-12
+IE	extraction_simple	Smiles Dental Bray	Bray	Wicklow	148		1	per tooth		https://www.smiles.ie/clinic/smiles-dental-bray/price-list/	2026-12-11	2026-12-12
+IE	extraction_surgical	Smiles Dental Bray	Bray	Wicklow	255		1	per tooth		https://www.smiles.ie/clinic/smiles-dental-bray/price-list/	2026-12-11	2026-12-12
+IE	denture_full_arch	Smiles Dental Bray	Bray	Wicklow	1800		1	per arch	Acrylic denture; page does not say one or two arches	https://www.smiles.ie/clinic/smiles-dental-bray/price-list/	2026-12-11	2026-12-12
+IE	denture_partial	Smiles Dental Bray	Bray	Wicklow	770		1	per denture		https://www.smiles.ie/clinic/smiles-dental-bray/price-list/	2026-12-11	2026-12-12
+IE	veneer_porcelain	Smiles Dental Bray	Bray	Wicklow	1069		1	per tooth	Page says Single veneer	https://www.smiles.ie/clinic/smiles-dental-bray/price-list/	2026-12-11	2026-12-12
+IE	veneer_composite	Smiles Dental Bray	Bray	Wicklow	719		1	per tooth		https://www.smiles.ie/clinic/smiles-dental-bray/price-list/	2026-12-11	2026-12-12
+IE	crown	Smiles Dental Bray	Bray	Wicklow	940		1	per tooth		https://www.smiles.ie/clinic/smiles-dental-bray/price-list/	2026-12-11	2026-12-12
+IE	bridge_unit	Smiles Dental Bray	Bray	Wicklow	940		1	per unit	Page says Fixed bridge, not per unit	https://www.smiles.ie/clinic/smiles-dental-bray/price-list/	2026-12-11	2026-12-12
+IE	whitening_home	Smiles Dental Bray	Bray	Wicklow	350		0	per kit		https://www.smiles.ie/clinic/smiles-dental-bray/price-list/	2026-12-11	2026-12-12
+IE	whitening_clinic	Smiles Dental Bray	Bray	Wicklow	690		0	per treatment	Zoom: exam, treatment and top-ups	https://www.smiles.ie/clinic/smiles-dental-bray/price-list/	2026-12-11	2026-12-12
+IE	braces_metal	Smiles Dental Bray	Bray	Wicklow	3055		1	per treatment	Fixed braces, bracket type not specified	https://www.smiles.ie/clinic/smiles-dental-bray/price-list/	2026-12-11	2026-12-12
+IE	invisalign_full	Smiles Dental Bray	Bray	Wicklow	3436		1	per treatment	Tier not specified	https://www.smiles.ie/clinic/smiles-dental-bray/price-list/	2026-12-11	2026-12-12
+IE	checkup_new	Gate Dental Clinic	Galway	Galway	125		0	per visit	Exam, bitewing x-rays, gum screening and treatment plan	https://smiles.ie/gate-dental-clinic-dentist-galway/price-list	2026-09-29	2026-12-12
+IE	checkup_regular	Gate Dental Clinic	Galway	Galway	85		0	per visit	Free PRSI exam if eligible, with select clinicians	https://smiles.ie/gate-dental-clinic-dentist-galway/price-list	2026-09-29	2026-12-12
+IE	hygienist	Gate Dental Clinic	Galway	Galway	110		0	per visit	Per 30 minutes; 15 with PRSI	https://smiles.ie/gate-dental-clinic-dentist-galway/price-list	2026-09-29	2026-12-12
+IE	whitening_home	Gate Dental Clinic	Galway	Galway	300		1	per kit	Custom-made trays	https://smiles.ie/gate-dental-clinic-dentist-galway/price-list	2026-09-29	2026-12-12
+IE	filling_white	Gate Dental Clinic	Galway	Galway	165		1	per filling		https://smiles.ie/gate-dental-clinic-dentist-galway/price-list	2026-09-29	2026-12-12
+IE	root_canal_front	Gate Dental Clinic	Galway	Galway	750		0	per tooth	Incisor, under microscope	https://smiles.ie/gate-dental-clinic-dentist-galway/price-list	2026-09-29	2026-12-12
+IE	root_canal_premolar	Gate Dental Clinic	Galway	Galway	850		0	per tooth	Under microscope	https://smiles.ie/gate-dental-clinic-dentist-galway/price-list	2026-09-29	2026-12-12
+IE	root_canal_molar	Gate Dental Clinic	Galway	Galway	950		0	per tooth	Under microscope	https://smiles.ie/gate-dental-clinic-dentist-galway/price-list	2026-09-29	2026-12-12
+IE	extraction_simple	Gate Dental Clinic	Galway	Galway	220		0	per tooth		https://smiles.ie/gate-dental-clinic-dentist-galway/price-list	2026-09-29	2026-12-12
+IE	extraction_surgical	Gate Dental Clinic	Galway	Galway	350		1	per tooth		https://smiles.ie/gate-dental-clinic-dentist-galway/price-list	2026-09-29	2026-12-12
+IE	denture_full_arch	Gate Dental Clinic	Galway	Galway	1200		1	per arch		https://smiles.ie/gate-dental-clinic-dentist-galway/price-list	2026-09-29	2026-12-12
+IE	denture_partial	Gate Dental Clinic	Galway	Galway	650		1	per denture	Acrylic; chrome cobalt from 1610	https://smiles.ie/gate-dental-clinic-dentist-galway/price-list	2026-09-29	2026-12-12
+IE	veneer_porcelain	Gate Dental Clinic	Galway	Galway	1000		1	per tooth		https://smiles.ie/gate-dental-clinic-dentist-galway/price-list	2026-09-29	2026-12-12
+IE	bridge_unit	Gate Dental Clinic	Galway	Galway	725		1	per unit		https://smiles.ie/gate-dental-clinic-dentist-galway/price-list	2026-09-29	2026-12-12
+IE	invisalign_full	Gate Dental Clinic	Galway	Galway	4854		1	per treatment	Two arches	https://smiles.ie/gate-dental-clinic-dentist-galway/price-list	2026-09-29	2026-12-12
+IE	checkup_new	Portobello Dental Clinic	Dublin	Dublin	55	95	0	per visit	PRSI discount possible	https://www.portobellodental.ie/prices-and-offers/	2026-11-27	2026-12-12
+IE	checkup_regular	Portobello Dental Clinic	Dublin	Dublin	75		0	per visit	All x-rays included	https://www.portobellodental.ie/prices-and-offers/	2026-11-27	2026-12-12
+IE	hygienist	Portobello Dental Clinic	Dublin	Dublin	110		0	per visit	Maintenance with Airflow; PRSI discount possible	https://www.portobellodental.ie/prices-and-offers/	2026-11-27	2026-12-12
+IE	implant_single	Portobello Dental Clinic	Dublin	Dublin	3010		1	per tooth	Straumann implant including crown, without bone graft (748)	https://www.portobellodental.ie/prices-and-offers/	2026-11-27	2026-12-12
+IE	invisalign_full	Portobello Dental Clinic	Dublin	Dublin	5000		1	per treatment	Comprehensive, with an orthodontist; appointments and retainers included	https://www.portobellodental.ie/prices-and-offers/	2026-11-27	2026-12-12
+IE	braces_ceramic	Portobello Dental Clinic	Dublin	Dublin	3000		1	per treatment	Clear ceramic brackets; appointments, retainers, hygienist visit and whitening included	https://www.portobellodental.ie/prices-and-offers/	2026-11-27	2026-12-12
+IE	filling_white	Portobello Dental Clinic	Dublin	Dublin	164	229	0	per filling		https://www.portobellodental.ie/prices-and-offers/	2026-11-27	2026-12-12
+IE	extraction_simple	Portobello Dental Clinic	Dublin	Dublin	170		1	per tooth		https://www.portobellodental.ie/prices-and-offers/	2026-11-27	2026-12-12
+IE	extraction_surgical	Portobello Dental Clinic	Dublin	Dublin	245		1	per tooth		https://www.portobellodental.ie/prices-and-offers/	2026-11-27	2026-12-12
+IE	root_canal_front	Portobello Dental Clinic	Dublin	Dublin	615		1	per tooth		https://www.portobellodental.ie/prices-and-offers/	2026-11-27	2026-12-12
+IE	root_canal_molar	Portobello Dental Clinic	Dublin	Dublin	717		1	per tooth	Page says back teeth	https://www.portobellodental.ie/prices-and-offers/	2026-11-27	2026-12-12
+IE	bonding	Portobello Dental Clinic	Dublin	Dublin	230	430	0	per tooth	Normally front teeth only	https://www.portobellodental.ie/prices-and-offers/	2026-11-27	2026-12-12
+IE	whitening_home	Portobello Dental Clinic	Dublin	Dublin	360		0	per kit		https://www.portobellodental.ie/prices-and-offers/	2026-11-27	2026-12-12
+IE	crown	Portobello Dental Clinic	Dublin	Dublin	1000		1	per tooth	Metal-ceramic from 1000, all-porcelain from 1100, CEREC 1167	https://www.portobellodental.ie/prices-and-offers/	2026-11-27	2026-12-12
+IE	veneer_porcelain	Portobello Dental Clinic	Dublin	Dublin	1339		1	per tooth		https://www.portobellodental.ie/prices-and-offers/	2026-11-27	2026-12-12
+IE	denture_partial	Portobello Dental Clinic	Dublin	Dublin	365		1	per denture	Acrylic; chrome cobalt from 1320	https://www.portobellodental.ie/prices-and-offers/	2026-11-27	2026-12-12
+IE	checkup_new	Kiwi Dental	Carlow	Carlow	70		0	per visit		https://www.kiwidental.ie/price-list		2026-12-12
+IE	hygienist	Kiwi Dental	Carlow	Carlow	80	120	0	per visit	30 minutes; PRSI 15 to 50	https://www.kiwidental.ie/price-list		2026-12-12
+IE	filling_white	Kiwi Dental	Carlow	Carlow	120	200	0	per filling	Depends on size, page says 200+	https://www.kiwidental.ie/price-list		2026-12-12
+IE	bonding	Kiwi Dental	Carlow	Carlow	175		1	per tooth		https://www.kiwidental.ie/price-list		2026-12-12
+IE	root_canal_front	Kiwi Dental	Carlow	Carlow	450		0	per tooth	X-rays and routine restoration included	https://www.kiwidental.ie/price-list		2026-12-12
+IE	root_canal_premolar	Kiwi Dental	Carlow	Carlow	550		0	per tooth	Side tooth; x-rays and routine restoration included	https://www.kiwidental.ie/price-list		2026-12-12
+IE	root_canal_molar	Kiwi Dental	Carlow	Carlow	695		0	per tooth	X-rays and routine restoration included	https://www.kiwidental.ie/price-list		2026-12-12
+IE	extraction_simple	Kiwi Dental	Carlow	Carlow	120		0	per tooth	X-ray included	https://www.kiwidental.ie/price-list		2026-12-12
+IE	extraction_surgical	Kiwi Dental	Carlow	Carlow	150	200	0	per tooth		https://www.kiwidental.ie/price-list		2026-12-12
+IE	crown	Kiwi Dental	Carlow	Carlow	900		1	per tooth	Page says 900+	https://www.kiwidental.ie/price-list		2026-12-12
+IE	veneer_porcelain	Kiwi Dental	Carlow	Carlow	750		1	per tooth		https://www.kiwidental.ie/price-list		2026-12-12
+IE	bridge_unit	Kiwi Dental	Carlow	Carlow	750		1	per unit		https://www.kiwidental.ie/price-list		2026-12-12
+IE	whitening_home	Kiwi Dental	Carlow	Carlow	325		0	per kit	Full kit and custom trays	https://www.kiwidental.ie/price-list		2026-12-12
+IE	checkup_new	Boyne Dental	Navan, Maynooth, Dunshaughlin	Meath and Kildare	60		0	per visit	Free with PRSI	https://boynedental.ie/fees/	2026-03-05	2026-12-12
+IE	checkup_regular	Boyne Dental	Navan, Maynooth, Dunshaughlin	Meath and Kildare	60		0	per visit	Small x-rays included; free with PRSI	https://boynedental.ie/fees/	2026-03-05	2026-12-12
+IE	hygienist	Boyne Dental	Navan, Maynooth, Dunshaughlin	Meath and Kildare	95		0	per visit	PRSI 15	https://boynedental.ie/fees/	2026-03-05	2026-12-12
+IE	crown	Boyne Dental	Navan, Maynooth, Dunshaughlin	Meath and Kildare	700	1150	1	per tooth		https://boynedental.ie/fees/	2026-03-05	2026-12-12
+IE	bridge_unit	Boyne Dental	Navan, Maynooth, Dunshaughlin	Meath and Kildare	700	1150	1	per unit		https://boynedental.ie/fees/	2026-03-05	2026-12-12
+IE	filling_white	Boyne Dental	Navan, Maynooth, Dunshaughlin	Meath and Kildare	155	275	1	per filling		https://boynedental.ie/fees/	2026-03-05	2026-12-12
+IE	implant_single	Boyne Dental	Navan, Maynooth, Dunshaughlin	Meath and Kildare	2995		1	per tooth	Page says Dental Implants Fully Restored; assessment 95 and CBCT 195 listed separately	https://boynedental.ie/fees/	2026-03-05	2026-12-12
+IE	implant_all_on_4	Boyne Dental	Navan, Maynooth, Dunshaughlin	Meath and Kildare	20000	25000	1	per arch	Page says All-on-4 (Full Arch Implants), does not repeat per arch	https://boynedental.ie/fees/	2026-03-05	2026-12-12
+IE	invisalign_full	Boyne Dental	Navan, Maynooth, Dunshaughlin	Meath and Kildare	4300		1	per treatment	Dual arch	https://boynedental.ie/fees/	2026-03-05	2026-12-12
+IE	braces_metal	Boyne Dental	Navan, Maynooth, Dunshaughlin	Meath and Kildare	3000	4600	1	per treatment	Fixed metal braces; orthodontic consultation 150	https://boynedental.ie/fees/	2026-03-05	2026-12-12
+IE	braces_ceramic	Boyne Dental	Navan, Maynooth, Dunshaughlin	Meath and Kildare	3000	5000	1	per treatment	Fixed ceramic braces; orthodontic consultation 150	https://boynedental.ie/fees/	2026-03-05	2026-12-12
+IE	bonding	Boyne Dental	Navan, Maynooth, Dunshaughlin	Meath and Kildare	275		1	per tooth		https://boynedental.ie/fees/	2026-03-05	2026-12-12
+IE	veneer_porcelain	Boyne Dental	Navan, Maynooth, Dunshaughlin	Meath and Kildare	1150		1	per tooth	Page says Veneers	https://boynedental.ie/fees/	2026-03-05	2026-12-12
+IE	whitening_home	Boyne Dental	Navan, Maynooth, Dunshaughlin	Meath and Kildare	350		0	per kit	Page says Tooth Whitening, setting not specified	https://boynedental.ie/fees/	2026-03-05	2026-12-12
+IE	denture_full_arch	Boyne Dental	Navan, Maynooth, Dunshaughlin	Meath and Kildare	1080		1	per arch		https://boynedental.ie/fees/	2026-03-05	2026-12-12
+IE	denture_partial	Boyne Dental	Navan, Maynooth, Dunshaughlin	Meath and Kildare	450		1	per denture		https://boynedental.ie/fees/	2026-03-05	2026-12-12
+IE	extraction_simple	Boyne Dental	Navan, Maynooth, Dunshaughlin	Meath and Kildare	200		1	per tooth		https://boynedental.ie/fees/	2026-03-05	2026-12-12
+IE	extraction_surgical	Boyne Dental	Navan, Maynooth, Dunshaughlin	Meath and Kildare	330		1	per tooth	Complex, wisdom or surgical	https://boynedental.ie/fees/	2026-03-05	2026-12-12
+IE	root_canal_front	Boyne Dental	Navan, Maynooth, Dunshaughlin	Meath and Kildare	900		1	per tooth	With an endodontist; consultation 150 extra	https://boynedental.ie/fees/	2026-03-05	2026-12-12
+IE	root_canal_premolar	Boyne Dental	Navan, Maynooth, Dunshaughlin	Meath and Kildare	1000		1	per tooth	With an endodontist; consultation 150 extra	https://boynedental.ie/fees/	2026-03-05	2026-12-12
+IE	root_canal_molar	Boyne Dental	Navan, Maynooth, Dunshaughlin	Meath and Kildare	1150		1	per tooth	With an endodontist; consultation 150 extra	https://boynedental.ie/fees/	2026-03-05	2026-12-12
+IE	checkup_new	Seapoint Clinic	Blackrock	Dublin	95		0	per visit	Small x-rays included; discounted with PRSI	https://www.seapointclinic.ie/about/fees/		2026-12-12
+IE	hygienist	Seapoint Clinic	Blackrock	Dublin	100		0	per visit	Discounted with PRSI	https://www.seapointclinic.ie/about/fees/		2026-12-12
+IE	implant_single	Seapoint Clinic	Blackrock	Dublin	1795		1	per tooth	From surgery to final crown (non aesthetic); bone graft from 500 and sedation extra; aesthetic zirconia version from 3300	https://www.seapointclinic.ie/about/fees/		2026-12-12
+IE	implant_all_on_4	Seapoint Clinic	Blackrock	Dublin	10500		1	per arch	Implants and acrylic bridge included	https://www.seapointclinic.ie/about/fees/		2026-12-12
+IE	filling_white	Seapoint Clinic	Blackrock	Dublin	190		1	per filling		https://www.seapointclinic.ie/about/fees/		2026-12-12
+IE	whitening_clinic	Seapoint Clinic	Blackrock	Dublin	395		0	per treatment	In-clinic plus home trays	https://www.seapointclinic.ie/about/fees/		2026-12-12
+IE	denture_full_arch	Seapoint Clinic	Blackrock	Dublin	1750		1	per arch	Per arch	https://www.seapointclinic.ie/about/fees/		2026-12-12
+IE	extraction_simple	Seapoint Clinic	Blackrock	Dublin	240		1	per tooth		https://www.seapointclinic.ie/about/fees/		2026-12-12
+IE	wisdom_tooth	Seapoint Clinic	Blackrock	Dublin	290	390	1	per tooth	Upper from 290, lower from 390	https://www.seapointclinic.ie/about/fees/		2026-12-12
+IE	root_canal_molar	Seapoint Clinic	Blackrock	Dublin	850	1200	0	per tooth	One price band for all teeth, depends on number of roots	https://www.seapointclinic.ie/about/fees/		2026-12-12
+IE	crown	Seapoint Clinic	Blackrock	Dublin	695		1	per tooth		https://www.seapointclinic.ie/about/fees/		2026-12-12
+IE	veneer_composite	Seapoint Clinic	Blackrock	Dublin	250	450	0	per tooth		https://www.seapointclinic.ie/about/fees/		2026-12-12
+IE	veneer_porcelain	Seapoint Clinic	Blackrock	Dublin	1475		1	per tooth	Cosmetic veneers or crowns	https://www.seapointclinic.ie/about/fees/		2026-12-12
+IE	checkup_new	Shields Dental & Orthodontic Clinic	Limerick	Limerick	60		1	per visit		https://www.shieldsdentalclinic.ie/fees-scr-limerick		2026-12-12
+IE	xray_small	Shields Dental & Orthodontic Clinic	Limerick	Limerick	15		1	per x-ray		https://www.shieldsdentalclinic.ie/fees-scr-limerick		2026-12-12
+IE	filling_white	Shields Dental & Orthodontic Clinic	Limerick	Limerick	150		1	per filling	Small; medium from 200, large from 250	https://www.shieldsdentalclinic.ie/fees-scr-limerick		2026-12-12
+IE	extraction_simple	Shields Dental & Orthodontic Clinic	Limerick	Limerick	250		1	per tooth		https://www.shieldsdentalclinic.ie/fees-scr-limerick		2026-12-12
+IE	extraction_surgical	Shields Dental & Orthodontic Clinic	Limerick	Limerick	350		1	per tooth		https://www.shieldsdentalclinic.ie/fees-scr-limerick		2026-12-12
+IE	hygienist	Shields Dental & Orthodontic Clinic	Limerick	Limerick	90		1	per visit	30 minutes; PRSI from 15	https://www.shieldsdentalclinic.ie/fees-scr-limerick		2026-12-12
+IE	whitening_home	Shields Dental & Orthodontic Clinic	Limerick	Limerick	400		0	per kit	Page says Teeth Whitening, setting not specified; exam fee extra for new patients	https://www.shieldsdentalclinic.ie/fees-scr-limerick		2026-12-12
+IE	braces_metal	Shields Dental & Orthodontic Clinic	Limerick	Limerick	4200		1	per treatment		https://www.shieldsdentalclinic.ie/fees-scr-limerick		2026-12-12
+IE	braces_ceramic	Shields Dental & Orthodontic Clinic	Limerick	Limerick	4700		1	per treatment		https://www.shieldsdentalclinic.ie/fees-scr-limerick		2026-12-12
+IE	invisalign_full	Shields Dental & Orthodontic Clinic	Limerick	Limerick	4300	5300	1	per treatment	Tier not specified; consultation free	https://www.shieldsdentalclinic.ie/fees-scr-limerick		2026-12-12
+IE	bonding	Shields Dental & Orthodontic Clinic	Limerick	Limerick	300		1	per tooth	Exam 60 deducted	https://www.shieldsdentalclinic.ie/fees-scr-limerick		2026-12-12
+IE	root_canal_front	Shields Dental & Orthodontic Clinic	Limerick	Limerick	600		1	per tooth	Single root	https://www.shieldsdentalclinic.ie/fees-scr-limerick		2026-12-12
+IE	root_canal_premolar	Shields Dental & Orthodontic Clinic	Limerick	Limerick	750		1	per tooth		https://www.shieldsdentalclinic.ie/fees-scr-limerick		2026-12-12
+IE	root_canal_molar	Shields Dental & Orthodontic Clinic	Limerick	Limerick	950		1	per tooth		https://www.shieldsdentalclinic.ie/fees-scr-limerick		2026-12-12
+IE	implant_single	Shields Dental & Orthodontic Clinic	Limerick	Limerick	2700		1	per tooth	Fully restored including crown; CT scan from 250 listed separately	https://www.shieldsdentalclinic.ie/fees-scr-limerick		2026-12-12
+IE	implant_all_on_4	Shields Dental & Orthodontic Clinic	Limerick	Limerick	13900		1	per arch	Page does not repeat per arch	https://www.shieldsdentalclinic.ie/fees-scr-limerick		2026-12-12
+IE	crown	Shields Dental & Orthodontic Clinic	Limerick	Limerick	925		1	per tooth	PBM crown from 925, ceramic from 1000	https://www.shieldsdentalclinic.ie/fees-scr-limerick		2026-12-12
+IE	veneer_porcelain	Shields Dental & Orthodontic Clinic	Limerick	Limerick	1100		1	per tooth	Page says Crown/Veneer	https://www.shieldsdentalclinic.ie/fees-scr-limerick		2026-12-12
+IE	bridge_unit	Shields Dental & Orthodontic Clinic	Limerick	Limerick	925	1000	1	per unit		https://www.shieldsdentalclinic.ie/fees-scr-limerick		2026-12-12
+IE	denture_full_arch	Shields Dental & Orthodontic Clinic	Limerick	Limerick	1400		1	per arch	Acrylic	https://www.shieldsdentalclinic.ie/fees-scr-limerick		2026-12-12
+IE	denture_partial	Shields Dental & Orthodontic Clinic	Limerick	Limerick	1850	2000	1	per denture	Metal-based	https://www.shieldsdentalclinic.ie/fees-scr-limerick		2026-12-12
+IE	checkup_new	Quay Dental	Galway	Galway	81		0	per visit		https://quaydental.ie/ways-to-pay/price-list/	2026-09-30	2026-12-12
+IE	checkup_regular	Quay Dental	Galway	Galway	75		0	per visit		https://quaydental.ie/ways-to-pay/price-list/	2026-09-30	2026-12-12
+IE	xray_small	Quay Dental	Galway	Galway	21		0	per x-ray		https://quaydental.ie/ways-to-pay/price-list/	2026-09-30	2026-12-12
+IE	extraction_simple	Quay Dental	Galway	Galway	211		1	per tooth		https://quaydental.ie/ways-to-pay/price-list/	2026-09-30	2026-12-12
+IE	extraction_surgical	Quay Dental	Galway	Galway	465		1	per tooth		https://quaydental.ie/ways-to-pay/price-list/	2026-09-30	2026-12-12
+IE	hygienist	Quay Dental	Galway	Galway	99		1	per visit		https://quaydental.ie/ways-to-pay/price-list/	2026-09-30	2026-12-12
+IE	filling_white	Quay Dental	Galway	Galway	152		0	per filling	Small; large 304	https://quaydental.ie/ways-to-pay/price-list/	2026-09-30	2026-12-12
+IE	root_canal_front	Quay Dental	Galway	Galway	350		1	per tooth		https://quaydental.ie/ways-to-pay/price-list/	2026-09-30	2026-12-12
+IE	root_canal_molar	Quay Dental	Galway	Galway	500		1	per tooth	Page says back teeth	https://quaydental.ie/ways-to-pay/price-list/	2026-09-30	2026-12-12
+IE	denture_full_arch	Quay Dental	Galway	Galway	677.5		0	per arch	Published 1355 for upper AND lower acrylic dentures, halved here	https://quaydental.ie/ways-to-pay/price-list/	2026-09-30	2026-12-12
+IE	denture_partial	Quay Dental	Galway	Galway	850		1	per denture	Upper or lower	https://quaydental.ie/ways-to-pay/price-list/	2026-09-30	2026-12-12
+IE	checkup_regular	Eyre Square Dental	Galway	Galway	50		0	per visit	No extra fee for x-rays or scans	https://www.eyresquaredental.ie/fees.html		2026-12-12
+IE	braces_metal	Eyre Square Dental	Galway	Galway	3000	4500	0	per treatment	Orthodontic consultation 100	https://www.eyresquaredental.ie/fees.html		2026-12-12
+IE	braces_ceramic	Eyre Square Dental	Galway	Galway	3300	4800	0	per treatment	Page says Cosmetic (white) braces	https://www.eyresquaredental.ie/fees.html		2026-12-12
+IE	hygienist	Eyre Square Dental	Galway	Galway	95		0	per visit	PRSI 15	https://www.eyresquaredental.ie/fees.html		2026-12-12
+IE	root_canal_front	Eyre Square Dental	Galway	Galway	550		0	per tooth		https://www.eyresquaredental.ie/fees.html		2026-12-12
+IE	root_canal_molar	Eyre Square Dental	Galway	Galway	750		0	per tooth		https://www.eyresquaredental.ie/fees.html		2026-12-12
+IE	filling_white	Eyre Square Dental	Galway	Galway	120		0	per filling	Regular; large 150, very large 200	https://www.eyresquaredental.ie/fees.html		2026-12-12
+IE	extraction_simple	Eyre Square Dental	Galway	Galway	110	125	0	per tooth		https://www.eyresquaredental.ie/fees.html		2026-12-12
+IE	wisdom_tooth	Eyre Square Dental	Galway	Galway	400		0	per tooth	Surgical extraction	https://www.eyresquaredental.ie/fees.html		2026-12-12
+IE	denture_full_arch	Eyre Square Dental	Galway	Galway	1000		0	per arch	Plastic denture, all teeth	https://www.eyresquaredental.ie/fees.html		2026-12-12
+IE	denture_partial	Eyre Square Dental	Galway	Galway	500	750	0	per denture	Plastic, 1 to 9 teeth	https://www.eyresquaredental.ie/fees.html		2026-12-12
+IE	crown	Eyre Square Dental	Galway	Galway	975		0	per tooth		https://www.eyresquaredental.ie/fees.html		2026-12-12
+IE	veneer_porcelain	Eyre Square Dental	Galway	Galway	975		0	per tooth	Page says Veneers	https://www.eyresquaredental.ie/fees.html		2026-12-12
+IE	bridge_unit	Eyre Square Dental	Galway	Galway	975		0	per unit	Per tooth	https://www.eyresquaredental.ie/fees.html		2026-12-12
+IE	checkup_new	Renmore Dental	Galway	Galway	60		0	per visit	10 point examination	https://renmoredental.ie/fees/	2026-05-19	2026-12-12
+IE	xray_small	Renmore Dental	Galway	Galway	20		0	per x-ray		https://renmoredental.ie/fees/	2026-05-19	2026-12-12
+IE	hygienist	Renmore Dental	Galway	Galway	90		0	per visit	PRSI 15, with dentist	https://renmoredental.ie/fees/	2026-05-19	2026-12-12
+IE	filling_white	Renmore Dental	Galway	Galway	120	200	0	per filling		https://renmoredental.ie/fees/	2026-05-19	2026-12-12
+IE	bonding	Renmore Dental	Galway	Galway	200		1	per tooth		https://renmoredental.ie/fees/	2026-05-19	2026-12-12
+IE	crown	Renmore Dental	Galway	Galway	900	1200	0	per tooth		https://renmoredental.ie/fees/	2026-05-19	2026-12-12
+IE	bridge_unit	Renmore Dental	Galway	Galway	950		1	per unit		https://renmoredental.ie/fees/	2026-05-19	2026-12-12
+IE	veneer_porcelain	Renmore Dental	Galway	Galway	950		1	per tooth	Page says Veneers	https://renmoredental.ie/fees/	2026-05-19	2026-12-12
+IE	root_canal_front	Renmore Dental	Galway	Galway	500		1	per tooth	Upper incisor; lower incisor from 575, canine from 550	https://renmoredental.ie/fees/	2026-05-19	2026-12-12
+IE	root_canal_premolar	Renmore Dental	Galway	Galway	550		1	per tooth		https://renmoredental.ie/fees/	2026-05-19	2026-12-12
+IE	root_canal_molar	Renmore Dental	Galway	Galway	850		1	per tooth		https://renmoredental.ie/fees/	2026-05-19	2026-12-12
+IE	extraction_simple	Renmore Dental	Galway	Galway	120	200	0	per tooth		https://renmoredental.ie/fees/	2026-05-19	2026-12-12
+IE	extraction_surgical	Renmore Dental	Galway	Galway	175	300	0	per tooth		https://renmoredental.ie/fees/	2026-05-19	2026-12-12
+IE	whitening_home	Renmore Dental	Galway	Galway	375	395	0	per kit	Upper and lower	https://renmoredental.ie/fees/	2026-05-19	2026-12-12
+IE	implant_single	Renmore Dental	Galway	Galway	2900		1	per tooth	Straumann implant including implant crown; bone graft from 450	https://renmoredental.ie/fees/	2026-05-19	2026-12-12
+IE	denture_full_arch	Renmore Dental	Galway	Galway	1000	1800	0	per arch	Upper or lower	https://renmoredental.ie/fees/	2026-05-19	2026-12-12
+IE	denture_partial	Renmore Dental	Galway	Galway	350	1200	0	per denture	Acrylic; cobalt chrome 1400 to 1800	https://renmoredental.ie/fees/	2026-05-19	2026-12-12
+IE	checkup_new	No. 8 Clinic Castletroy	Limerick	Limerick	55		1	per visit	X-rays included; free once a year with PRSI	https://castletroydental.ie/general-dentistry-price-list/	2026-12-07	2026-12-12
+IE	hygienist	No. 8 Clinic Castletroy	Limerick	Limerick	85		1	per visit	30 minutes	https://castletroydental.ie/general-dentistry-price-list/	2026-12-07	2026-12-12
+IE	filling_white	No. 8 Clinic Castletroy	Limerick	Limerick	120	200	1	per filling		https://castletroydental.ie/general-dentistry-price-list/	2026-12-07	2026-12-12
+IE	bonding	No. 8 Clinic Castletroy	Limerick	Limerick	150		1	per tooth		https://castletroydental.ie/general-dentistry-price-list/	2026-12-07	2026-12-12
+IE	extraction_simple	No. 8 Clinic Castletroy	Limerick	Limerick	125		1	per tooth		https://castletroydental.ie/general-dentistry-price-list/	2026-12-07	2026-12-12
+IE	extraction_surgical	No. 8 Clinic Castletroy	Limerick	Limerick	160		1	per tooth		https://castletroydental.ie/general-dentistry-price-list/	2026-12-07	2026-12-12
+IE	wisdom_tooth	No. 8 Clinic Castletroy	Limerick	Limerick	250		1	per tooth		https://castletroydental.ie/general-dentistry-price-list/	2026-12-07	2026-12-12
+IE	whitening_home	No. 8 Clinic Castletroy	Limerick	Limerick	250		1	per kit		https://castletroydental.ie/general-dentistry-price-list/	2026-12-07	2026-12-12
+IE	denture_full_arch	No. 8 Clinic Castletroy	Limerick	Limerick	1300		1	per arch	Upper or lower	https://castletroydental.ie/general-dentistry-price-list/	2026-12-07	2026-12-12
+IE	denture_partial	No. 8 Clinic Castletroy	Limerick	Limerick	600		1	per denture	Acrylic; cobalt chrome from 1600	https://castletroydental.ie/general-dentistry-price-list/	2026-12-07	2026-12-12
+IE	crown	No. 8 Clinic Castletroy	Limerick	Limerick	950		1	per tooth		https://castletroydental.ie/general-dentistry-price-list/	2026-12-07	2026-12-12
+IE	veneer_porcelain	No. 8 Clinic Castletroy	Limerick	Limerick	800		1	per tooth	Page says Veneer	https://castletroydental.ie/general-dentistry-price-list/	2026-12-07	2026-12-12
+IE	bridge_unit	No. 8 Clinic Castletroy	Limerick	Limerick	900		1	per unit		https://castletroydental.ie/general-dentistry-price-list/	2026-12-07	2026-12-12
+IE	root_canal_front	No. 8 Clinic Castletroy	Limerick	Limerick	450		1	per tooth		https://castletroydental.ie/general-dentistry-price-list/	2026-12-07	2026-12-12
+IE	root_canal_premolar	No. 8 Clinic Castletroy	Limerick	Limerick	550		1	per tooth	Endodontic dentist from 750	https://castletroydental.ie/general-dentistry-price-list/	2026-12-07	2026-12-12
+IE	root_canal_molar	No. 8 Clinic Castletroy	Limerick	Limerick	750		1	per tooth	Endodontic dentist from 1050	https://castletroydental.ie/general-dentistry-price-list/	2026-12-07	2026-12-12
+IE	invisalign_full	No. 8 Clinic Castletroy	Limerick	Limerick	5000		1	per treatment	Comprehensive	https://castletroydental.ie/orthodontics-price-list/	2026-12-07	2026-12-12
+IE	invisalign_lite	No. 8 Clinic Castletroy	Limerick	Limerick	3400		1	per treatment	Light, two arches; one arch from 2000	https://castletroydental.ie/orthodontics-price-list/	2026-12-07	2026-12-12
+IE	braces_metal	No. 8 Clinic Castletroy	Limerick	Limerick	3100		1	per treatment	Twin brackets, two arches, Class 1 crowding only; Damon metal two arches from 4100	https://castletroydental.ie/orthodontics-price-list/	2026-12-07	2026-12-12
+IE	braces_ceramic	No. 8 Clinic Castletroy	Limerick	Limerick	4500		1	per treatment	Damon Clear, two arches	https://castletroydental.ie/orthodontics-price-list/	2026-12-07	2026-12-12
+IE	checkup_regular	Burlington Dental Clinic	Dublin	Dublin	95		0	per visit		https://www.burlingtondentalclinic.ie/fees/dental-price-guide/	2026-06-22	2026-12-12
+IE	xray_small	Burlington Dental Clinic	Dublin	Dublin	30		0	per x-ray	Periapical	https://www.burlingtondentalclinic.ie/fees/dental-price-guide/	2026-06-22	2026-12-12
+IE	hygienist	Burlington Dental Clinic	Dublin	Dublin	115		0	per visit		https://www.burlingtondentalclinic.ie/fees/dental-price-guide/	2026-06-22	2026-12-12
+IE	filling_white	Burlington Dental Clinic	Dublin	Dublin	175	300	0	per filling		https://www.burlingtondentalclinic.ie/fees/dental-price-guide/	2026-06-22	2026-12-12
+IE	extraction_simple	Burlington Dental Clinic	Dublin	Dublin	200		1	per tooth		https://www.burlingtondentalclinic.ie/fees/dental-price-guide/	2026-06-22	2026-12-12
+IE	bonding	Burlington Dental Clinic	Dublin	Dublin	250		0	per tooth	Edge bonding	https://www.burlingtondentalclinic.ie/fees/dental-price-guide/	2026-06-22	2026-12-12
+IE	veneer_composite	Burlington Dental Clinic	Dublin	Dublin	450		1	per tooth	Full surface	https://www.burlingtondentalclinic.ie/fees/dental-price-guide/	2026-06-22	2026-12-12
+IE	veneer_porcelain	Burlington Dental Clinic	Dublin	Dublin	1200		0	per tooth		https://www.burlingtondentalclinic.ie/fees/dental-price-guide/	2026-06-22	2026-12-12
+IE	whitening_home	Burlington Dental Clinic	Dublin	Dublin	350		0	per kit	Page says Teeth Whitening, setting not specified	https://www.burlingtondentalclinic.ie/fees/dental-price-guide/	2026-06-22	2026-12-12
+IE	crown	Burlington Dental Clinic	Dublin	Dublin	1200		0	per tooth	Porcelain	https://www.burlingtondentalclinic.ie/fees/dental-price-guide/	2026-06-22	2026-12-12
+IE	root_canal_front	Burlington Dental Clinic	Dublin	Dublin	790		0	per tooth	Single canal	https://www.burlingtondentalclinic.ie/fees/dental-price-guide/	2026-06-22	2026-12-12
+IE	root_canal_premolar	Burlington Dental Clinic	Dublin	Dublin	890		0	per tooth		https://www.burlingtondentalclinic.ie/fees/dental-price-guide/	2026-06-22	2026-12-12
+IE	root_canal_molar	Burlington Dental Clinic	Dublin	Dublin	950		0	per tooth		https://www.burlingtondentalclinic.ie/fees/dental-price-guide/	2026-06-22	2026-12-12
+IE	checkup_new	Crown Dental	Dublin	Dublin	40		0	per visit	Free once a year with PRSI	https://www.crowndental.ie/price-list/	2026-11-23	2026-12-12
+IE	xray_small	Crown Dental	Dublin	Dublin	20		0	per x-ray		https://www.crowndental.ie/price-list/	2026-11-23	2026-12-12
+IE	hygienist	Crown Dental	Dublin	Dublin	90		0	per visit	Exam, scale and polish; PRSI 15	https://www.crowndental.ie/price-list/	2026-11-23	2026-12-12
+IE	filling_white	Crown Dental	Dublin	Dublin	110	190	0	per filling		https://www.crowndental.ie/price-list/	2026-11-23	2026-12-12
+IE	bonding	Crown Dental	Dublin	Dublin	250		1	per tooth		https://www.crowndental.ie/price-list/	2026-11-23	2026-12-12
+IE	root_canal_front	Crown Dental	Dublin	Dublin	550		1	per tooth		https://www.crowndental.ie/price-list/	2026-11-23	2026-12-12
+IE	root_canal_premolar	Crown Dental	Dublin	Dublin	650		1	per tooth		https://www.crowndental.ie/price-list/	2026-11-23	2026-12-12
+IE	root_canal_molar	Crown Dental	Dublin	Dublin	850		1	per tooth		https://www.crowndental.ie/price-list/	2026-11-23	2026-12-12
+IE	extraction_simple	Crown Dental	Dublin	Dublin	120		1	per tooth		https://www.crowndental.ie/price-list/	2026-11-23	2026-12-12
+IE	wisdom_tooth	Crown Dental	Dublin	Dublin	250	450	0	per tooth	Wisdom or surgical extraction	https://www.crowndental.ie/price-list/	2026-11-23	2026-12-12
+IE	crown	Crown Dental	Dublin	Dublin	850		0	per tooth	Zirconia or E.max	https://www.crowndental.ie/price-list/	2026-11-23	2026-12-12
+IE	veneer_porcelain	Crown Dental	Dublin	Dublin	850		0	per tooth	E.max	https://www.crowndental.ie/price-list/	2026-11-23	2026-12-12
+IE	veneer_composite	Crown Dental	Dublin	Dublin	375		1	per tooth		https://www.crowndental.ie/price-list/	2026-11-23	2026-12-12
+IE	denture_full_arch	Crown Dental	Dublin	Dublin	1000		1	per arch	Per jaw	https://www.crowndental.ie/price-list/	2026-11-23	2026-12-12
+IE	denture_partial	Crown Dental	Dublin	Dublin	800		1	per denture	Acrylic	https://www.crowndental.ie/price-list/	2026-11-23	2026-12-12
+IE	whitening_clinic	Crown Dental	Dublin	Dublin	250		0	per treatment	One-hour in-office whitening, consultation included	https://www.crowndental.ie/price-list/	2026-11-23	2026-12-12
+IE	whitening_home	Crown Dental	Dublin	Dublin	250		0	per kit		https://www.crowndental.ie/price-list/	2026-11-23	2026-12-12
+IE	braces_metal	Crown Dental	Dublin	Dublin	3500	6500	0	per treatment	Both arches, 12 months to 3 years	https://www.crowndental.ie/price-list/	2026-11-23	2026-12-12
+IE	invisalign_lite	Crown Dental	Dublin	Dublin	4500		0	per treatment	1 to 14 aligners	https://www.crowndental.ie/price-list/	2026-11-23	2026-12-12
+IE	invisalign_full	Crown Dental	Dublin	Dublin	5500		0	per treatment	More than 31 aligners; 15 to 30 aligners 5000	https://www.crowndental.ie/price-list/	2026-11-23	2026-12-12
+IE	checkup_new	Dentaltech	Dublin, Swords, Wexford, Waterford	Ireland	60		0	per visit	Free with PRSI	https://dentaltech.ie/pricing/	2026-10-14	2026-12-12
+IE	xray_small	Dentaltech	Dublin, Swords, Wexford, Waterford	Ireland	25		0	per x-ray		https://dentaltech.ie/pricing/	2026-10-14	2026-12-12
+IE	hygienist	Dentaltech	Dublin, Swords, Wexford, Waterford	Ireland	70		0	per visit	Scale and polish; 15 with PRSI	https://dentaltech.ie/pricing/	2026-10-14	2026-12-12
+IE	filling_white	Dentaltech	Dublin, Swords, Wexford, Waterford	Ireland	120	150	0	per filling	Small; large up to 240	https://dentaltech.ie/pricing/	2026-10-14	2026-12-12
+IE	extraction_simple	Dentaltech	Dublin, Swords, Wexford, Waterford	Ireland	150		0	per tooth		https://dentaltech.ie/pricing/	2026-10-14	2026-12-12
+IE	extraction_surgical	Dentaltech	Dublin, Swords, Wexford, Waterford	Ireland	250		0	per tooth		https://dentaltech.ie/pricing/	2026-10-14	2026-12-12
+IE	wisdom_tooth	Dentaltech	Dublin, Swords, Wexford, Waterford	Ireland	390		0	per tooth	Impacted 450, complex 600	https://dentaltech.ie/pricing/	2026-10-14	2026-12-12
+IE	root_canal_front	Dentaltech	Dublin, Swords, Wexford, Waterford	Ireland	450		0	per tooth	Advanced 650, microscope 775	https://dentaltech.ie/pricing/	2026-10-14	2026-12-12
+IE	root_canal_premolar	Dentaltech	Dublin, Swords, Wexford, Waterford	Ireland	590		0	per tooth	Advanced 850, microscope 925	https://dentaltech.ie/pricing/	2026-10-14	2026-12-12
+IE	root_canal_molar	Dentaltech	Dublin, Swords, Wexford, Waterford	Ireland	990		0	per tooth	Advanced 1050, microscope 1150	https://dentaltech.ie/pricing/	2026-10-14	2026-12-12
+IE	implant_single	Dentaltech	Dublin, Swords, Wexford, Waterford	Ireland	2765		0	per tooth	Placement, scan and crown fit; assessment (exam, OPG, CBCT, surgeon) charged separately	https://dentaltech.ie/pricing/	2026-10-14	2026-12-12
+IE	denture_full_arch	Dentaltech	Dublin, Swords, Wexford, Waterford	Ireland	1395		0	per arch	One arch, acrylic	https://dentaltech.ie/pricing/	2026-10-14	2026-12-12
+IE	denture_partial	Dentaltech	Dublin, Swords, Wexford, Waterford	Ireland	790		0	per denture	1 to 2 teeth, acrylic	https://dentaltech.ie/pricing/	2026-10-14	2026-12-12
+IE	crown	Dentaltech	Dublin, Swords, Wexford, Waterford	Ireland	890	990	0	per tooth	Metal-ceramic 890, ceramic 990; microscope-assisted E.max 1300	https://dentaltech.ie/pricing/	2026-10-14	2026-12-12
+IE	veneer_composite	Dentaltech	Dublin, Swords, Wexford, Waterford	Ireland	300	450	0	per tooth	Consultation 150	https://dentaltech.ie/pricing/	2026-10-14	2026-12-12
+IE	veneer_porcelain	Dentaltech	Dublin, Swords, Wexford, Waterford	Ireland	695		0	per tooth	Terenure only	https://dentaltech.ie/pricing/	2026-10-14	2026-12-12
+IE	whitening_home	Dentaltech	Dublin, Swords, Wexford, Waterford	Ireland	350		0	per kit	Two trays and three syringes	https://dentaltech.ie/pricing/	2026-10-14	2026-12-12
+IE	checkup_new	Alexandra Dental	Limerick	Limerick	80		0	per visit	X-rays included; free with PRSI	https://www.alexandradental.ie/fees/limerick/	2026-07-01	2026-12-12
+IE	checkup_regular	Alexandra Dental	Limerick	Limerick	55		0	per visit		https://www.alexandradental.ie/fees/limerick/	2026-07-01	2026-12-12
+IE	xray_small	Alexandra Dental	Limerick	Limerick	20		0	per x-ray		https://www.alexandradental.ie/fees/limerick/	2026-07-01	2026-12-12
+IE	hygienist	Alexandra Dental	Limerick	Limerick	90		0	per visit	PRSI 15	https://www.alexandradental.ie/fees/limerick/	2026-07-01	2026-12-12
+IE	filling_white	Alexandra Dental	Limerick	Limerick	160		0	per filling	Small; medium 200, large 240	https://www.alexandradental.ie/fees/limerick/	2026-07-01	2026-12-12
+IE	bonding	Alexandra Dental	Limerick	Limerick	295	395	0	per tooth	Composite bonding or veneer	https://www.alexandradental.ie/fees/limerick/	2026-07-01	2026-12-12
+IE	whitening_home	Alexandra Dental	Limerick	Limerick	350		0	per kit		https://www.alexandradental.ie/fees/limerick/	2026-07-01	2026-12-12
+IE	crown	Alexandra Dental	Limerick	Limerick	895		1	per tooth		https://www.alexandradental.ie/fees/limerick/	2026-07-01	2026-12-12
+IE	bridge_unit	Alexandra Dental	Limerick	Limerick	895		1	per unit		https://www.alexandradental.ie/fees/limerick/	2026-07-01	2026-12-12
+IE	veneer_porcelain	Alexandra Dental	Limerick	Limerick	895		1	per tooth		https://www.alexandradental.ie/fees/limerick/	2026-07-01	2026-12-12
+IE	root_canal_front	Alexandra Dental	Limerick	Limerick	600		0	per tooth	Single root	https://www.alexandradental.ie/fees/limerick/	2026-07-01	2026-12-12
+IE	root_canal_premolar	Alexandra Dental	Limerick	Limerick	700		0	per tooth	Double root	https://www.alexandradental.ie/fees/limerick/	2026-07-01	2026-12-12
+IE	root_canal_molar	Alexandra Dental	Limerick	Limerick	850		0	per tooth	Three or more roots	https://www.alexandradental.ie/fees/limerick/	2026-07-01	2026-12-12
+IE	extraction_simple	Alexandra Dental	Limerick	Limerick	175	250	0	per tooth		https://www.alexandradental.ie/fees/limerick/	2026-07-01	2026-12-12
+IE	extraction_surgical	Alexandra Dental	Limerick	Limerick	250	350	0	per tooth		https://www.alexandradental.ie/fees/limerick/	2026-07-01	2026-12-12
+IE	braces_metal	Alexandra Dental	Limerick	Limerick	2750	4950	0	per treatment	Fixed appliance, bracket type not specified	https://www.alexandradental.ie/fees/limerick/	2026-07-01	2026-12-12
+IE	invisalign_full	Alexandra Dental	Limerick	Limerick	2850	5450	0	per treatment	Tier not specified	https://www.alexandradental.ie/fees/limerick/	2026-07-01	2026-12-12
+IE	denture_full_arch	Alexandra Dental	Limerick	Limerick	600		1	per arch		https://www.alexandradental.ie/fees/limerick/	2026-07-01	2026-12-12
+IE	denture_partial	Alexandra Dental	Limerick	Limerick	500	600	0	per denture	Chrome 1100 to 1500	https://www.alexandradental.ie/fees/limerick/	2026-07-01	2026-12-12
+IE	extraction_simple	Cork University Dental School & Hospital	Cork	Cork	80		0	per tooth	Teaching hospital, staff dentist; 50 with a student	https://www.ucc.ie/en/media/academic/dentalschool/2026documents/CUDSHTreatmentsPriceList12.08.2026.pdf	2026-08-12	2026-12-12
+IE	extraction_surgical	Cork University Dental School & Hospital	Cork	Cork	250		0	per tooth	Teaching hospital, staff dentist; 130 with a student	https://www.ucc.ie/en/media/academic/dentalschool/2026documents/CUDSHTreatmentsPriceList12.08.2026.pdf	2026-08-12	2026-12-12
+IE	root_canal_front	Cork University Dental School & Hospital	Cork	Cork	750		0	per tooth	Teaching hospital, staff dentist; 565 registrar, 75 student	https://www.ucc.ie/en/media/academic/dentalschool/2026documents/CUDSHTreatmentsPriceList12.08.2026.pdf	2026-08-12	2026-12-12
+IE	root_canal_premolar	Cork University Dental School & Hospital	Cork	Cork	815		0	per tooth	Teaching hospital, staff dentist; 615 registrar, 100 student	https://www.ucc.ie/en/media/academic/dentalschool/2026documents/CUDSHTreatmentsPriceList12.08.2026.pdf	2026-08-12	2026-12-12
+IE	root_canal_molar	Cork University Dental School & Hospital	Cork	Cork	950		0	per tooth	Teaching hospital, staff dentist; 715 registrar, 200 student	https://www.ucc.ie/en/media/academic/dentalschool/2026documents/CUDSHTreatmentsPriceList12.08.2026.pdf	2026-08-12	2026-12-12
+IE	crown	Cork University Dental School & Hospital	Cork	Cork	650	800	0	per tooth	Teaching hospital, staff dentist; porcelain-fused-to-metal 650, zirconia 800	https://www.ucc.ie/en/media/academic/dentalschool/2026documents/CUDSHTreatmentsPriceList12.08.2026.pdf	2026-08-12	2026-12-12
+IE	laser_surface	Optical Express Ireland	Multiple (Irish clinics)	Ireland	1495		1	per eye	LASEK floor price: page says 22.8% of eyes assessed 01/09/2024-28/12/2024 qualified; 3 months aftercare and drops included, then 120 or 230 per visit	https://opticalexpress.ie/laser-eye-surgery/pricing		2026-12-12
+IE	laser_surface	Optical Express Ireland	Multiple (Irish clinics)	Ireland	1995		1	per eye	LASEK iDesign; 3 months aftercare and drops included	https://opticalexpress.ie/laser-eye-surgery/pricing		2026-12-12
+IE	laser_lasik	Optical Express Ireland	Multiple (Irish clinics)	Ireland	1495		1	per eye	Standard LASIK; 3 months aftercare and drops included	https://opticalexpress.ie/laser-eye-surgery/pricing		2026-12-12
+IE	laser_lasik	Optical Express Ireland	Multiple (Irish clinics)	Ireland	1995		1	per eye	LASIK iDesign; 3 months aftercare and drops included	https://opticalexpress.ie/laser-eye-surgery/pricing		2026-12-12
+IE	lens_replacement	Optical Express Ireland	Multiple (Irish clinics)	Ireland	3195		1	per eye	Monofocal; 3 months aftercare included	https://opticalexpress.ie/lens-replacement/pricing		2026-12-12
+IE	lens_replacement	Optical Express Ireland	Multiple (Irish clinics)	Ireland	3695		1	per eye	Multifocal; 3 months aftercare included	https://opticalexpress.ie/lens-replacement/pricing		2026-12-12
+IE	icl	Optical Express Ireland	Multiple (Irish clinics)	Ireland	3895		1	per eye	Phakic IOL; 3 months aftercare included	https://opticalexpress.ie/lens-replacement/pricing		2026-12-12
+IE	eye_test	Optical Express Ireland	Multiple (Irish clinics)	Ireland	40		0	per visit	Essential Eye Test, no OCT	https://www.opticalexpress.ie/eye-tests		2026-12-12
+IE	oct_scan	Optical Express Ireland	Multiple (Irish clinics)	Ireland	70		0	per visit	Whole Advanced Eye Test including retinal OCT (not the scan alone); upgrade 30 for PRSI or medical card	https://www.opticalexpress.ie/eye-tests		2026-12-12
+IE	laser_lasik	Optilase	Multiple (10 clinics)	Ireland	795		0	per eye	Standard Laser Eye Surgery, technique not specified; consultation, scans, aftercare and lifetime guarantee included; website says from	https://www.optilase.com/share/Optilase_Price_Guide_Ireland.pdf	2026-09-29	2026-12-12
+IE	laser_lasik	Optilase	Multiple (10 clinics)	Ireland	2097.5		0	per eye	Consultation, scans, drops, aftercare and lifetime guarantee included; website says from	https://www.optilase.com/share/Optilase_Price_Guide_Ireland.pdf	2026-09-29	2026-12-12
+IE	laser_surface	Optilase	Multiple (10 clinics)	Ireland	2097.5		0	per eye	PRK; consultation, scans, drops, aftercare and lifetime guarantee included; website says from	https://www.optilase.com/share/Optilase_Price_Guide_Ireland.pdf	2026-09-29	2026-12-12
+IE	lens_replacement	Optilase	Multiple (10 clinics)	Ireland	3747.5	4247.5	0	per eye	Standard 3747.50, monofocal and multifocal line 4247.50; surgeon consultation, scans, drops and follow-up included	https://www.optilase.com/share/Optilase_Price_Guide_Ireland.pdf	2026-09-29	2026-12-12
+IE	icl	Optilase	Multiple (10 clinics)	Ireland	4247.5		0	per eye	Phakic IOL; surgeon consultation, scans, drops and follow-up included	https://www.optilase.com/share/Optilase_Price_Guide_Ireland.pdf	2026-09-29	2026-12-12
+IE	laser_lasik	Wellington Eye Clinic	Dublin	Dublin	2800		0	per eye	One price for LASIK, LASEK, PRK, StreamLight; initial consultation 150	https://www.wellingtoneyeclinic.ie/pricing		2026-12-12
+IE	laser_surface	Wellington Eye Clinic	Dublin	Dublin	2800		0	per eye	LASEK, TE-PRK, PRK, StreamLight; initial consultation 150	https://www.wellingtoneyeclinic.ie/pricing		2026-12-12
+IE	icl	Wellington Eye Clinic	Dublin	Dublin	5700	5865	0	per eye	Facility fee differs between Beacon Hospital and the clinic; initial consultation 150	https://www.wellingtoneyeclinic.ie/pricing		2026-12-12
+IE	lens_replacement	Wellington Eye Clinic	Dublin	Dublin	5000	5165	0	per eye	Facility fee differs between Beacon Hospital and the clinic; initial consultation 150	https://www.wellingtoneyeclinic.ie/pricing		2026-12-12
+IE	eye_test	Wellington Eye Clinic	Dublin	Dublin	250		0	per visit	Full eye examination in an ophthalmology clinic; not comparable with a high-street test	https://www.wellingtoneyeclinic.ie/pricing		2026-12-12
+IE	eye_test	Vision Express Ireland	Multiple (Irish chain)	Ireland	40		0	per visit	Advanced Eye Test, OCT included	https://www.visionexpress.ie/eye-test/advanced-eye-test		2026-12-12
+IE	oct_scan	Vision Express Ireland	Multiple (Irish chain)	Ireland	10		0	per visit	Upgrade added to a PRSI or medical card test; private customers get OCT inside the 40 test	https://www.visionexpress.ie/eye-test/advanced-eye-test		2026-12-12
+IE	contacts_monthly	Vision Express Ireland	Multiple (Irish chain)	Ireland	18		0	per month	Own brand Eyexpert Cherish; published 27 per box, 3 lenses = 3 months for one eye; converted to both eyes per month; check-ups excluded	https://www.visionexpress.ie/contact-lenses/monthly		2026-12-12
+IE	contacts_monthly	Vision Express Ireland	Multiple (Irish chain)	Ireland	23		0	per month	Air Optix HydraGlyde; published 34.50 per box of 3 lenses = 3 months for one eye; converted to both eyes per month; check-ups excluded	https://www.visionexpress.ie/contact-lenses/monthly		2026-12-12
+IE	eye_test	Ace & Tate Ireland	Dublin	Dublin	15		0	per visit	Refunded as a gift code or free when buying glasses	https://www.aceandtate.com/ie/services/what-is-an-eye-test		2026-12-12
+IE	glasses_single	Ace & Tate Ireland	Dublin	Dublin	145		1	per pair	Frame and prescription lenses, anti-reflective coating included	https://www.aceandtate.com/ie/about/pricing		2026-12-12
+IE	glasses_varifocal	Ace & Tate Ireland	Dublin	Dublin	385		1	per pair	Frame and varifocal lenses included	https://www.aceandtate.com/ie/about/pricing		2026-12-12

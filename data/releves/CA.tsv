@@ -1,0 +1,301 @@
+country	treatment	provider	city	region	price_low	price_high	is_from	unit	includes	url	page_date	read_on
+CA	bonding	Kanaka Creek Family Dental	Maple Ridge	BC	300		1	dent		https://www.kanakacreekdental.ca/site/cosmetic-dental-treatment-maple-ridge		2026-12-12
+CA	bonding	Inspire Dental Studio	Vaughan	ON	400	800	0	dent		https://inspiredentalstudio.ca/		2026-12-12
+CA	bonding	Pearl Dental Group	Toronto	ON	300	500	0	dent		https://pearldentalgroup.ca/toronto-cosmetic-dentistry/dentistry-cost/		2026-12-12
+CA	braces_metal	Family Braces	Calgary	AB	4999		1	traitement	traitement complet; bilans, reparations et contentions compris; type de bagues non precise	https://familybraces.ca/braces-calgary/		2026-12-12
+CA	braces_metal	Mar Orthodontics	Edmonton	AB	3500		1	traitement	type de bagues non precise	https://www.marorthodontics.ca/braces		2026-12-12
+CA	braces_metal	Paradigm Orthodontics	Halifax	NS	7000	9900	0	traitement	traitement orthodontique complet; appareil non precise	https://paradigmsmile.com/pricing/		2026-12-12
+CA	braces_metal	Atlas Dental	Toronto	ON	4000		1	traitement		https://atlasdental.ca/oda-fee-guide-dental-costs-explained/	2026-11-24	2026-12-12
+CA	braces_metal	Beacon Hill Dental Centre	Burlington	ON	5000	7000	0	traitement	montants payes par ses patients selon la clinique	https://beaconhilldentalcentre.ca/resources/are-braces-covered-dental-insurance-canada/		2026-12-12
+CA	braces_metal	Denali Dental	Milton	ON	3899		1	traitement	type de bagues non precise	https://www.denalidental.ca/		2026-12-12
+CA	braces_metal	Form Ortho Co.	Windsor	ON	7200	10200	0	traitement	environ; traitement complet; appareil non precise	https://formorthoco.com/cost-and-payment-information/		2026-12-12
+CA	braces_metal	Polaris Dental	Brampton	ON	3800		1	traitement	type de bagues non precise	https://www.polarisdental.ca/invisalign/		2026-12-12
+CA	braces_metal	Walt Orthodontics	Vaughan	ON	6200	10200	0	traitement	environ; traitement complet; appareil non precise	https://waltortho.com/new-patients/pricing/		2026-12-12
+CA	braces_metal	Uptown Orthodontics	Saskatoon	SK	5000	7500	0	traitement	traitement complet, 2 jeux de contentions compris; type non precise	https://www.uptownorthodontics.ca/faqs.html		2026-12-12
+CA	bridge_unit	Macleod Trail Dental	Calgary	AB	2915.60		0	pont 3 unites	pont complet de 3 unites remplacant 1 dent; laboratoire en plus; montant du guide ADA 2026 publie comme tarif de la clinique	https://macleodtraildental.ca/affordable-dental-care	2026-10	2026-12-12
+CA	bridge_unit	Atlas Dental	Toronto	ON	3649		1	pont 3 unites	pont complet; nombre d unites non precise	https://atlasdental.ca/oda-fee-guide-dental-costs-explained/	2026-11-24	2026-12-12
+CA	checkup_new	Albany Dental	Edmonton	AB	143.85		0	examen	montant du guide ADA 2026 publie comme tarif de la clinique; radios en plus	https://www.albanydental.ca/fees/	2026	2026-12-12
+CA	checkup_new	Gaetz Dental	Red Deer	AB	74.29		0	examen	radios en plus	https://www.gaetzdental.ca/		2026-12-12
+CA	checkup_new	Macleod Trail Dental	Calgary	AB	143.85		0	examen	montant du guide ADA 2026 publie comme tarif de la clinique; radios en plus	https://macleodtraildental.ca/affordable-dental-care	2026-10	2026-12-12
+CA	checkup_new	Redwater Dental Clinic	Redwater	AB	143.85		0	examen	examen complet adulte seul; radios en plus	https://redwaterdentalclinic.com/dental-cost-guide-alberta.html	2026	2026-12-12
+CA	checkup_new	Simpli Dental (Alberta)		AB	405		0	examen	avec 4 interproximales, 3 periapicales et 1 panoramique	https://www.simpli.dental/pricing		2026-12-12
+CA	checkup_new	Smiles Dental Group	Edmonton	AB	140		0	examen	examen seul; radios en plus	https://smilesdentalgroup.com/our-dental-costs-and-the-alberta-dental-fee-guide/	2026-11	2026-12-12
+CA	checkup_new	Cambie Broadway Dental	Vancouver	BC	75		1	examen	radios non precisees	https://www.dentistvancouver.com/		2026-12-12
+CA	checkup_new	City Square Dental Center	Vancouver	BC	146		1	examen		https://www.vancouverdentist.ca/		2026-12-12
+CA	checkup_new	Stadium Dental	Vancouver	BC	256	320	0	examen	examen et radios	https://stadium-dental.com/faq/		2026-12-12
+CA	checkup_new	Arora Dental	Brantford	ON	150	220	0	examen	examen et radio, adulte	https://www.aroradental.com/dental-fee-calculator		2026-12-12
+CA	checkup_new	Atlas Dental	Toronto	ON	96	191	0	examen	radios en plus	https://atlasdental.ca/oda-fee-guide-dental-costs-explained/	2026-11-24	2026-12-12
+CA	checkup_new	Carlton Dental	Toronto	ON	340		0	examen	environ; radios comprises	https://www.carltondental.ca/dental-fees-toronto	2026	2026-12-12
+CA	checkup_new	Eramosa Dental Arts	Guelph	ON	149		0	examen	offre nouveau patient; examen, radios et, selon un encart, nettoyage	https://www.eramosadental.com/		2026-12-12
+CA	checkup_new	Simcoe Smile Dental	Oshawa	ON	191		0	examen	environ; examen complet	https://simcoesmiledental.com/dental-insurance-oshawa/		2026-12-12
+CA	checkup_new	Sparkleen Dental	Toronto	ON	191		0	examen	examen complet; radios en plus	https://sparkleendental.com/blog/no-dental-insurance-options-toronto/		2026-12-12
+CA	checkup_new	Simpli Dental (Saskatchewan)	Regina	SK	75		0	examen	contenu non precise	https://www.simpli.dental/pricing		2026-12-12
+CA	checkup_regular	Macleod Trail Dental	Calgary	AB	81.05		0	examen	montant du guide ADA 2026 publie comme tarif de la clinique; nettoyage en plus	https://macleodtraildental.ca/affordable-dental-care	2026-10	2026-12-12
+CA	checkup_regular	Redwater Dental Clinic	Redwater	AB	81.05		0	examen	examen de rappel seul; nettoyage et radios en plus	https://redwaterdentalclinic.com/dental-cost-guide-alberta.html	2026	2026-12-12
+CA	checkup_regular	Smiles Dental Group	Edmonton	AB	81		0	examen	examen de rappel seul	https://smilesdentalgroup.com/our-dental-costs-and-the-alberta-dental-fee-guide/	2026-11	2026-12-12
+CA	contacts_monthly	Contacts For Less			17.98	27.66	0	mois	calcul: boite de 6 Biofinity a 53.93 avec code promo ou 82.97 sans, 2 boites pour 2 yeux sur 6 mois	https://contactsforless.ca/shop/biofinity/		2026-12-12
+CA	contacts_monthly	KITS			21.89		0	mois	calcul: boite de 6 mensuelles Biofinity XR a 65.66 (prix remise, 98.00 barre), 2 boites pour 2 yeux sur 6 mois	https://www.kits.ca/contact_lenses/CLBIXRCV/Biofinity-XR		2026-12-12
+CA	contacts_monthly	Kaplan Optometry	Winnipeg	MB	13.33		1	mois	calcul: 160 pour un an de Biofinity spherique mensuelle, divise par 12	http://kaplanoptometry.com/faq.htm		2026-12-12
+CA	crown	Blossom Family Dental	Spruce Grove	AB	1072.55		1	dent	frais de laboratoire en plus	https://www.blossomfamilydental.ca/dental-treatment-fees/		2026-12-12
+CA	crown	Macleod Trail Dental	Calgary	AB	1072.55		0	dent	montant du guide ADA 2026 publie comme tarif de la clinique; frais de laboratoire en plus	https://macleodtraildental.ca/affordable-dental-care	2026-10	2026-12-12
+CA	crown	Park Meadows Dental	Medicine Hat	AB	1000	1800	0	dent		https://parkmeadowsdental.ca/services/		2026-12-12
+CA	crown	Redwater Dental Clinic	Redwater	AB	1719.20		0	dent	ceramique, y compris en un rendez-vous	https://redwaterdentalclinic.com/dental-cost-guide-alberta.html	2026	2026-12-12
+CA	crown	Simpli Dental (Alberta)		AB	965		0	dent	frais de laboratoire en plus	https://www.simpli.dental/pricing		2026-12-12
+CA	crown	Smiles Dental Group	Edmonton	AB	1061.82		0	dent	ceramo-metallique; frais de laboratoire en plus	https://smilesdentalgroup.com/our-dental-costs-and-the-alberta-dental-fee-guide/	2026-11	2026-12-12
+CA	crown	Arora Dental	Brantford	ON	1200	1450	0	dent		https://www.aroradental.com/dental-fee-calculator		2026-12-12
+CA	crown	Atlas Dental	Toronto	ON	1417	1517	0	dent	laboratoire non precise	https://atlasdental.ca/oda-fee-guide-dental-costs-explained/	2026-11-24	2026-12-12
+CA	crown	Carlton Dental	Toronto	ON	1470	1940	0	dent	environ	https://www.carltondental.ca/dental-fees-toronto	2026	2026-12-12
+CA	crown	Pearl Dental Group	Toronto	ON	1100	1500	0	dent		https://pearldentalgroup.ca/toronto-cosmetic-dentistry/dentistry-cost/		2026-12-12
+CA	crown	Sparkleen Dental	Toronto	ON	1487		0	dent	frais de laboratoire a payer d avance, inclusion non precisee	https://sparkleendental.com/blog/no-dental-insurance-options-toronto/		2026-12-12
+CA	crown	Simpli Dental (Saskatchewan)	Regina	SK	825		0	dent	frais de laboratoire en plus	https://www.simpli.dental/pricing		2026-12-12
+CA	crown	University of Saskatchewan Dental Education Clinic	Saskatoon	SK	1000		0	dent	CLINIQUE-ECOLE: soins par etudiants	https://dentistry.usask.ca/dental-clinics/dental-education-clinic.php		2026-12-12
+CA	denture_full_arch	Alberta Dentures	Calgary	AB	1785		0	arcade	standard	https://www.albertadentures.com/pricing		2026-12-12
+CA	denture_full_arch	NAIT Dental and Denture Clinic	Edmonton	AB	475		0	arcade	CLINIQUE-ECOLE	https://www.nait.ca/nait/student-life/health-well-being/dental-and-denture-clinic		2026-12-12
+CA	denture_full_arch	Redwater Dental Clinic	Redwater	AB	1700		1	arcade	frais de laboratoire en plus	https://redwaterdentalclinic.com/dental-cost-guide-alberta.html	2026	2026-12-12
+CA	denture_full_arch	Atlas Dental	Toronto	ON	618	2177	0	arcade	frais de laboratoire en plus	https://atlasdental.ca/oda-fee-guide-dental-costs-explained/	2026-11-24	2026-12-12
+CA	denture_full_arch	Dentures Direct	Toronto	ON	1650	1841	0	arcade	standard; haut 1650, bas 1841	https://www.denturesdirect.ca/en/denture-cost-toronto		2026-12-12
+CA	denture_full_arch	Dentures Direct	Toronto	ON	1698	1999	0	arcade	precision; haut 1698, bas 1999	https://www.denturesdirect.ca/en/denture-cost-toronto		2026-12-12
+CA	denture_full_arch	University of Saskatchewan Dental Education Clinic	Saskatoon	SK	500		0	arcade	CLINIQUE-ECOLE; 1000 pour haut et bas, divise par 2	https://dentistry.usask.ca/dental-clinics/dental-education-clinic.php		2026-12-12
+CA	denture_partial	Alberta Dentures	Calgary	AB	1351		0	arcade	acrylique sans crochets	https://www.albertadentures.com/pricing		2026-12-12
+CA	denture_partial	Alberta Dentures	Calgary	AB	1865		1	arcade	metal, frais de coulee en plus	https://www.albertadentures.com/pricing		2026-12-12
+CA	denture_partial	NAIT Dental and Denture Clinic	Edmonton	AB	650		0	arcade	CLINIQUE-ECOLE; frais chez le dentiste en plus	https://www.nait.ca/nait/student-life/health-well-being/dental-and-denture-clinic		2026-12-12
+CA	denture_partial	Redwater Dental Clinic	Redwater	AB	1700		1	arcade	metal coule; frais de laboratoire en plus	https://redwaterdentalclinic.com/dental-cost-guide-alberta.html	2026	2026-12-12
+CA	denture_partial	Atlas Dental	Toronto	ON	490	1519	0	arcade	frais de laboratoire en plus	https://atlasdental.ca/oda-fee-guide-dental-costs-explained/	2026-11-24	2026-12-12
+CA	denture_partial	Dentures Direct	Toronto	ON	990	1041	0	arcade	acrylique sans crochets; haut 990, bas 1041	https://www.denturesdirect.ca/en/denture-cost-toronto		2026-12-12
+CA	denture_partial	Dentures Direct	Toronto	ON	2032	2100	0	arcade	metal coule; haut 2032, bas 2100	https://www.denturesdirect.ca/en/denture-cost-toronto		2026-12-12
+CA	extraction_simple	Blossom Family Dental	Spruce Grove	AB	174.55		1	dent		https://www.blossomfamilydental.ca/dental-treatment-fees/		2026-12-12
+CA	extraction_simple	Macleod Trail Dental	Calgary	AB	174.55		0	dent	montant du guide ADA 2026 publie comme tarif de la clinique	https://macleodtraildental.ca/affordable-dental-care	2026-10	2026-12-12
+CA	extraction_simple	Redwater Dental Clinic	Redwater	AB	174.55		0	dent	dent sortie	https://redwaterdentalclinic.com/dental-cost-guide-alberta.html	2026	2026-12-12
+CA	extraction_simple	Simpli Dental (Alberta)		AB	160		0	dent		https://www.simpli.dental/pricing		2026-12-12
+CA	extraction_simple	Smiles Dental Group	Edmonton	AB	172.80		0	dent		https://smilesdentalgroup.com/our-dental-costs-and-the-alberta-dental-fee-guide/	2026-11	2026-12-12
+CA	extraction_simple	Arora Dental	Brantford	ON	250	300	0	dent	incisive	https://www.aroradental.com/dental-fee-calculator		2026-12-12
+CA	extraction_simple	Atlas Dental	Toronto	ON	228	328	0	dent	simple a complexe	https://atlasdental.ca/oda-fee-guide-dental-costs-explained/	2026-11-24	2026-12-12
+CA	extraction_simple	Carlton Dental	Toronto	ON	230	680	0	dent	environ; simple a complexe	https://www.carltondental.ca/dental-fees-toronto	2026	2026-12-12
+CA	extraction_simple	Sparkleen Dental	Toronto	ON	228		0	dent		https://sparkleendental.com/blog/no-dental-insurance-options-toronto/		2026-12-12
+CA	extraction_simple	Simpli Dental (Saskatchewan)	Regina	SK	165		0	dent		https://www.simpli.dental/pricing		2026-12-12
+CA	extraction_simple	University of Saskatchewan Dental Education Clinic	Saskatoon	SK	118		0	dent	CLINIQUE-ECOLE	https://dentistry.usask.ca/dental-clinics/dental-education-clinic.php		2026-12-12
+CA	extraction_surgical	Macleod Trail Dental	Calgary	AB	314.75		0	dent	montant du guide ADA 2026 publie comme tarif de la clinique	https://macleodtraildental.ca/affordable-dental-care	2026-10	2026-12-12
+CA	extraction_surgical	Redwater Dental Clinic	Redwater	AB	314.75		0	dent		https://redwaterdentalclinic.com/dental-cost-guide-alberta.html	2026	2026-12-12
+CA	extraction_surgical	Smiles Dental Group	Edmonton	AB	311.60		0	dent		https://smilesdentalgroup.com/our-dental-costs-and-the-alberta-dental-fee-guide/	2026-11	2026-12-12
+CA	extraction_surgical	Sparkleen Dental	Toronto	ON	280		0	dent	extraction dite complexe	https://sparkleendental.com/blog/no-dental-insurance-options-toronto/		2026-12-12
+CA	eye_test	Bower Eye Care	Red Deer	AB	135		1	examen	prix de depart; optometriste independant chez LensCrafters	https://local.lenscrafters.com/eyedoctors/canada/ab/red-deer/4900-molly-bannister-drive.html		2026-12-12
+CA	eye_test	Calgary Eye Clinics - Sunridge Optometry	Calgary	AB	129		1	examen	prix de depart; optometriste independant chez LensCrafters; imagerie de la retine +30	https://local.lenscrafters.com/eyedoctors/canada/ab/calgary/2525-36-street-ne.html		2026-12-12
+CA	eye_test	Calgary Vision Care	Rocky View	AB	165		1	examen	prix de depart; optometriste independant chez LensCrafters	https://local.lenscrafters.com/eyedoctors/canada/ab/rocky-view/261055-cross-iron-boulevard.html		2026-12-12
+CA	eye_test	Charm Optical	Edmonton	AB	99		0	examen	19-64 ans; imagerie numerique comprise	https://charmoptical.ca/pages/eye-exam-edmonton	2026	2026-12-12
+CA	eye_test	Helio Optometry	Edmonton	AB	134		0	examen	imagerie avancee comprise	https://heliooptometry.ca/blog/how-much-does-an-eye-exam-cost-in-edmonton	2026	2026-12-12
+CA	eye_test	Market Mall Eye Clinic	Calgary	AB	149		1	examen	prix de depart; optometriste independant chez LensCrafters; imagerie de la retine +29	https://local.lenscrafters.com/eyedoctors/canada/ab/calgary/3625-shaganappi-trail-nw.html		2026-12-12
+CA	eye_test	Millwoods Eye Care	Edmonton	AB	135		1	examen	prix de depart; optometriste independant chez LensCrafters; imagerie de la retine +30	https://local.lenscrafters.com/eyedoctors/canada/ab/edmonton/2331-66th-street-northwest.html		2026-12-12
+CA	eye_test	Southcentre Eye Clinic	Calgary	AB	149		1	examen	prix de depart; optometriste independant chez LensCrafters; imagerie de la retine +30	https://local.lenscrafters.com/eyedoctors/canada/ab/calgary/100-anderson-road-se.html		2026-12-12
+CA	eye_test	Vue Optix	Calgary	AB	100		0	examen	imagerie de la retine comprise	https://vueoptix.com/pages/comprehensive-eye-exams		2026-12-12
+CA	eye_test	West Edmonton Eye Care	Edmonton	AB	135		1	examen	prix de depart; optometriste independant chez LensCrafters; imagerie de la retine +40	https://local.lenscrafters.com/eyedoctors/canada/ab/edmonton/8770-170th-street.html		2026-12-12
+CA	eye_test	Westmount Vision Care	Edmonton	AB	135		1	examen	prix de depart; optometriste independant chez LensCrafters	https://local.lenscrafters.com/eyedoctors/canada/ab/edmonton/11152-142-street-nw.html		2026-12-12
+CA	eye_test	A-Stone Eye Care	Victoria	BC	95		0	examen	19-64 ans avec carte MSP; scan 3D de la retine compris	https://astoneyecare.ca/		2026-12-12
+CA	eye_test	Asgarpour Optometry	Vancouver	BC	95		0	examen	19-64 ans; OCT et imagerie compris	https://www.asgarpouroptometry.com/vancouver-robson-street		2026-12-12
+CA	eye_test	Bailey Nelson		BC	109		1	examen	photo de la retine comprise	https://baileynelson.com/pages/eye-exams-bc-optometrists		2026-12-12
+CA	eye_test	Dr. Bryan Friedmann	Victoria	BC	235		0	examen	19-64 ans; OCT compris	https://drfriedmann.ca/eye-exams/		2026-12-12
+CA	eye_test	Dr. Mat Broschak	Kelowna	BC	99		1	examen	prix de depart; optometriste independant chez LensCrafters	https://local.lenscrafters.com/eyedoctors/canada/bc/kelowna/1536-2271-harvey-avenue.html		2026-12-12
+CA	eye_test	Guildford Eye Clinic	Surrey	BC	99		0	examen	avec carte MSP; OCT compris; sans MSP 140	https://www.guildfordeyeclinic.ca/		2026-12-12
+CA	eye_test	High Street Eyecare Center	Abbotsford	BC	139		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise; imagerie de la retine comprise	https://local.lenscrafters.com/eyedoctors/canada/bc/abbotsford/3122-mount-lehman-road.html		2026-12-12
+CA	eye_test	Park Royal Eyecare	West Vancouver	BC	130		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise; imagerie de la retine comprise	https://local.lenscrafters.com/eyedoctors/canada/bc/west-vancouver/2002-park-royal-south.html		2026-12-12
+CA	eye_test	Kaplan Optometry	Winnipeg	MB	100		0	examen	19-64 ans; imagerie grand champ comprise	http://kaplanoptometry.com/faq.htm		2026-12-12
+CA	eye_test	Aaron Yau Professional Optometry Corporation	London	ON	75		1	examen	prix de depart; optometriste independant chez LensCrafters	https://local.lenscrafters.com/eyedoctors/canada/on/london/1680-richmond-street-north.html		2026-12-12
+CA	eye_test	Bayshore Optometric Clinic	Nepean	ON	170		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise	https://local.lenscrafters.com/eyedoctors/canada/on/nepean/100-bayshore-drive.html		2026-12-12
+CA	eye_test	Bramalea City Centre Optometry	Brampton	ON	155		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise	https://local.lenscrafters.com/eyedoctors/canada/on/brampton/25-peel-centre-drive.html		2026-12-12
+CA	eye_test	Brampton Eye Clinic	Brampton	ON	140		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise; imagerie de la retine +45	https://local.lenscrafters.com/eyedoctors/canada/on/brampton/499-main-street-south.html		2026-12-12
+CA	eye_test	Devonshire Optometry Clinic	Windsor	ON	145		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise; imagerie de la retine +50	https://local.lenscrafters.com/eyedoctors/canada/on/windsor/3100-howard-avenue.html		2026-12-12
+CA	eye_test	Dr. Cendrowski	London	ON	135		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise	https://local.lenscrafters.com/eyedoctors/canada/on/london/1105-wellington-road-south.html		2026-12-12
+CA	eye_test	Dr. Elmalem & Associates	Richmond Hill	ON	135		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise	https://local.lenscrafters.com/eyedoctors/canada/on/richmond-hill/9350-yonge-street.html		2026-12-12
+CA	eye_test	Dr. Indira Geer and Associates	Markham	ON	149		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise; imagerie de la retine +69	https://local.lenscrafters.com/eyedoctors/canada/on/markham/e-5000-highway-7.html		2026-12-12
+CA	eye_test	Dr. Joseph Elmalem & Associates	Newmarket	ON	135		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise; imagerie de la retine +70	https://local.lenscrafters.com/eyedoctors/canada/on/newmarket/17600-yonge-street.html		2026-12-12
+CA	eye_test	Dr. Meenal Agarwal & Associates	Pickering	ON	165		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise; imagerie de la retine +50	https://local.lenscrafters.com/eyedoctors/canada/on/pickering/1355-kingston-road.html		2026-12-12
+CA	eye_test	Dr. Neil Carvalho and Associates	Oshawa	ON	149		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise; imagerie de la retine +55	https://local.lenscrafters.com/eyedoctors/canada/on/oshawa/419-kings-street.html		2026-12-12
+CA	eye_test	Dr. Ranjit Johal and Associates	Cambridge	ON	130		1	examen	prix de depart; optometriste independant chez LensCrafters	https://local.lenscrafters.com/eyedoctors/canada/on/cambridge/355-hespeler-road.html		2026-12-12
+CA	eye_test	Dr. T.J. Hung	Alliston	ON	130		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise; imagerie de la retine +50	https://local.lenscrafters.com/eyedoctors/canada/on/alliston/29-young-st.html		2026-12-12
+CA	eye_test	Dr. Zaid Chaudhry and Associates	Sarnia	ON	130		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise	https://local.lenscrafters.com/eyedoctors/canada/on/sarnia/1380-london-rd.html		2026-12-12
+CA	eye_test	Dr. Zaid Chaudhry and Associates	Mississauga	ON	159		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise	https://local.lenscrafters.com/eyedoctors/canada/on/mississauga/2225-erin-mills-pkwy.html		2026-12-12
+CA	eye_test	Dr. Zaid Chaudhry and Associates	Mississauga	ON	159		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise; imagerie de la retine +60	https://local.lenscrafters.com/eyedoctors/canada/on/mississauga/100-city-centre-dr.html		2026-12-12
+CA	eye_test	Drs. Chung & Tse, Optometrists	Rexdale	ON	98		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise; imagerie de la retine +50	https://local.lenscrafters.com/eyedoctors/canada/on/rexdale/500-rexdale-boulevard.html		2026-12-12
+CA	eye_test	Drs. Chung and Associates Optometrists	Toronto	ON	148		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise; imagerie de la retine +50	https://local.lenscrafters.com/eyedoctors/canada/on/toronto/220-yonge-street-level-2-by-dundas-station.html		2026-12-12
+CA	eye_test	Drs. Parsons, Tong, Gupta	Willowdale	ON	145		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise	https://local.lenscrafters.com/eyedoctors/canada/on/willowdale/1800-sheppard-avenue-east.html		2026-12-12
+CA	eye_test	Drs. Parsons, Tong, Tieu and Associates	Toronto	ON	145		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise	https://local.lenscrafters.com/eyedoctors/canada/on/toronto/37-clock-tower-road.html		2026-12-12
+CA	eye_test	EMTC Optometry	Mississauga	ON	165		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise; imagerie de la retine +50	https://local.lenscrafters.com/eyedoctors/canada/on/mississauga/5100-erin-mills-pkwy.html		2026-12-12
+CA	eye_test	ERC Optometry	Brooklin	ON	160		0	examen	examen complet	https://ercoptometry.com/how-much-is-an-eye-exam-in-ontario/		2026-12-12
+CA	eye_test	Fallon Vision Group	Burlington	ON	145		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise; imagerie de la retine +59	https://local.lenscrafters.com/eyedoctors/canada/on/burlington/900-maple-avenue.html		2026-12-12
+CA	eye_test	Fallon Vision Group	Etobicoke	ON	145		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise; imagerie de la retine +59	https://local.lenscrafters.com/eyedoctors/canada/on/etobicoke/25-the-west-mall.html		2026-12-12
+CA	eye_test	Fallon Vision Group	Hamilton	ON	145		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise; imagerie de la retine +59	https://local.lenscrafters.com/eyedoctors/canada/on/hamilton/999-upper-wentworth-street.html		2026-12-12
+CA	eye_test	Fallon Vision Group	Oakville	ON	145		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise; imagerie de la retine +45	https://local.lenscrafters.com/eyedoctors/canada/on/oakville/240-leighland-avenue.html		2026-12-12
+CA	eye_test	Fallon Vision Group	Stoney Creek	ON	145		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise; imagerie de la retine +59	https://local.lenscrafters.com/eyedoctors/canada/on/stoney-creek/75-centennial-parkway-n.html		2026-12-12
+CA	eye_test	Promenade Optometric Clinic	Thornhill	ON	165		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise; imagerie de la retine +85	https://local.lenscrafters.com/eyedoctors/canada/on/thornhill/one-promenade-circle.html		2026-12-12
+CA	eye_test	STC Optometry Clinic	Scarborough	ON	145		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise; imagerie de la retine +50	https://local.lenscrafters.com/eyedoctors/canada/on/scarborough/300-borough-drive.html		2026-12-12
+CA	eye_test	Shah Optometry Clinic	Barrie	ON	134		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise	https://local.lenscrafters.com/eyedoctors/canada/on/barrie/509-bayfield-street.html		2026-12-12
+CA	eye_test	Simcoe Optometric Clinic	Simcoe	ON	160		0	examen	OCT et imagerie de la retine compris	https://simcoeoptometrists.com/are-you-interested-in-the-cost-of-eye-exam-in-ontario/		2026-12-12
+CA	eye_test	Stephanie Leroux Optometrist	Sudbury	ON	100		1	examen	prix de depart; optometriste independant chez LensCrafters; imagerie de la retine +40	https://local.lenscrafters.com/eyedoctors/canada/on/sudbury/1349-lasalle-boulevard.html		2026-12-12
+CA	eye_test	Stone Road Eye Care	Guelph	ON	105		1	examen	prix de depart; optometriste independant chez LensCrafters	https://local.lenscrafters.com/eyedoctors/canada/on/guelph/435-stone-road-west.html		2026-12-12
+CA	eye_test	Vaughan Mills Eye Care	Vaughan	ON	130		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise; imagerie de la retine +45	https://local.lenscrafters.com/eyedoctors/canada/on/vaughan/1-bass-pro-mills.html		2026-12-12
+CA	eye_test	Velore EyeCare	Kitchener	ON	149		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise; imagerie de la retine +50	https://local.lenscrafters.com/eyedoctors/canada/on/kitchener/2960-kingsway-drive.html		2026-12-12
+CA	eye_test	Waterloo Eye Institute	Waterloo	ON	120		0	examen	clinique universitaire; sans OHIP; OCT en plus	https://uwaterloo.ca/waterloo-eye-institute/news/comprehensive-eye-exams-more-just-vision-check	2026	2026-12-12
+CA	eye_test	Yorkdale Optometry	Toronto	ON	195		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise	https://local.lenscrafters.com/eyedoctors/canada/on/toronto/3401-dufferin-street.html		2026-12-12
+CA	eye_test	Yorkville Eye Care	Toronto	ON	220		1	examen	prix de depart; optometriste independant chez LensCrafters	https://local.lenscrafters.com/eyedoctors/canada/on/toronto/33-bloor-street-east.html		2026-12-12
+CA	eye_test	Clinique Opto Belanger	Montreal	QC	140		0	examen	imagerie de la retine comprise	https://www.cliniqueoptobelanger.com/en/our-fees.html		2026-12-12
+CA	eye_test	Doctors of Optometry - Anjou	Anjou	QC	135		1	examen	prix de depart; optometriste independant chez LensCrafters; imagerie de la retine +40	https://local.lenscrafters.com/eyedoctors/canada/qc/anjou/7999-galaries-d-anjou-blvd.html		2026-12-12
+CA	eye_test	Doctors of Optometry - Brossard	Brossard	QC	135		1	examen	prix de depart; optometriste independant chez LensCrafters; imagerie de la retine +40	https://local.lenscrafters.com/eyedoctors/canada/qc/brossard/1605-avenue-de-lumieres.html		2026-12-12
+CA	eye_test	Doctors of Optometry - Jean-talon	St Leonard	QC	95		1	examen	prix de depart; optometriste independant chez LensCrafters	https://local.lenscrafters.com/eyedoctors/canada/qc/st-leonard/6028-jean-talon-e.html		2026-12-12
+CA	eye_test	Doctors of Optometry - Sainte-catherine	Montreal	QC	175		1	examen	prix de depart; optometriste independant chez LensCrafters; dilatation comprise; imagerie de la retine +40	https://local.lenscrafters.com/eyedoctors/canada/qc/montreal/700-sainte-catherine-w.html		2026-12-12
+CA	filling_white	Blossom Family Dental	Spruce Grove	AB	173.95		1	dent		https://www.blossomfamilydental.ca/dental-treatment-fees/		2026-12-12
+CA	filling_white	Macleod Trail Dental	Calgary	AB	173.95	336.55	0	dent	montant du guide ADA 2026 publie comme tarif de la clinique selon dent et faces	https://macleodtraildental.ca/affordable-dental-care	2026-10	2026-12-12
+CA	filling_white	Park Meadows Dental	Medicine Hat	AB	200	450	0	dent		https://parkmeadowsdental.ca/services/		2026-12-12
+CA	filling_white	Redwater Dental Clinic	Redwater	AB	173.95		0	dent	dent avant, 1 face	https://redwaterdentalclinic.com/dental-cost-guide-alberta.html	2026	2026-12-12
+CA	filling_white	Redwater Dental Clinic	Redwater	AB	210.80		0	dent	molaire, 1 face	https://redwaterdentalclinic.com/dental-cost-guide-alberta.html	2026	2026-12-12
+CA	filling_white	Smiles Dental Group	Edmonton	AB	180		0	dent	molaire, 1 face	https://smilesdentalgroup.com/our-dental-costs-and-the-alberta-dental-fee-guide/	2026-11	2026-12-12
+CA	filling_white	Arora Dental	Brantford	ON	220	280	0	dent	incisive	https://www.aroradental.com/dental-fee-calculator		2026-12-12
+CA	filling_white	Arora Dental	Brantford	ON	250	400	0	dent	molaire	https://www.aroradental.com/dental-fee-calculator		2026-12-12
+CA	filling_white	Atlas Dental	Toronto	ON	214	498	0	dent	selon faces	https://atlasdental.ca/oda-fee-guide-dental-costs-explained/	2026-11-24	2026-12-12
+CA	filling_white	Carlton Dental	Toronto	ON	210	500	0	dent	environ; selon taille	https://www.carltondental.ca/dental-fees-toronto	2026	2026-12-12
+CA	filling_white	Sparkleen Dental	Toronto	ON	275		0	dent	obturation de base	https://sparkleendental.com/blog/no-dental-insurance-options-toronto/		2026-12-12
+CA	glasses_single	BonLook			149		1	paire	monture et verres, correction faible; antireflet compris	https://bonlook.freshdesk.com/support/solutions/articles/153000164297-what-are-the-prices-of-our-glasses-lenses-and-treatments-canada-		2026-12-12
+CA	glasses_single	Dresden Vision			100		1	paire	chaine	https://dresden.vision/ca		2026-12-12
+CA	glasses_single	Charm Optical	Edmonton	AB	99		1	paire	monture et verres	https://charmoptical.ca/blogs/article/prescription-glasses-cost-canada	2026-07-14	2026-12-12
+CA	glasses_single	Bailey Nelson		BC	189		1	paire	monture et verres; 2 paires des 249	https://baileynelson.com/pages/eye-exams-bc-optometrists		2026-12-12
+CA	glasses_varifocal	Bailey Nelson			339		1	paire	progressifs Everyday; chaine nationale	https://baileynelson.com/pages/progressives		2026-12-12
+CA	glasses_varifocal	BonLook			349		1	paire	somme monture 149 + supplement progressif standard 200	https://bonlook.freshdesk.com/support/solutions/articles/153000164297-what-are-the-prices-of-our-glasses-lenses-and-treatments-canada-		2026-12-12
+CA	glasses_varifocal	Charm Optical	Edmonton	AB	350		1	paire	monture et verres	https://charmoptical.ca/blogs/article/prescription-glasses-cost-canada	2026-07-14	2026-12-12
+CA	hygienist	Albany Dental	Edmonton	AB	261.75		0	seance	3 unites de detartrage	https://www.albanydental.ca/fees/	2026	2026-12-12
+CA	hygienist	Blossom Family Dental	Spruce Grove	AB	261.75		1	seance	nettoyage adulte, prix de depart	https://www.blossomfamilydental.ca/dental-treatment-fees/		2026-12-12
+CA	hygienist	Gaetz Dental	Red Deer	AB	210.30		0	seance	3 unites de detartrage	https://www.gaetzdental.ca/		2026-12-12
+CA	hygienist	Park Meadows Dental	Medicine Hat	AB	150	300	0	seance	examen et nettoyage ensemble	https://parkmeadowsdental.ca/services/		2026-12-12
+CA	hygienist	Redwater Dental Clinic	Redwater	AB	87.25		0	seance	1 unite de detartrage de 15 min; polissage en plus	https://redwaterdentalclinic.com/dental-cost-guide-alberta.html	2026	2026-12-12
+CA	hygienist	Simpli Dental (Alberta)		AB	235		0	seance	3 unites de detartrage	https://www.simpli.dental/pricing		2026-12-12
+CA	hygienist	Smiles Dental Group	Edmonton	AB	259.13		0	seance	3 unites de detartrage	https://smilesdentalgroup.com/our-dental-costs-and-the-alberta-dental-fee-guide/	2026-11	2026-12-12
+CA	hygienist	Vancouver Island University Dental Hygiene Clinic	Nanaimo	BC	55		0	seance	CLINIQUE-ECOLE; serie de soins, nouveau client adulte	https://hshs.viu.ca/dental-clinic		2026-12-12
+CA	hygienist	Arora Dental	Brantford	ON	200		0	seance	detartrage seul	https://www.aroradental.com/dental-fee-calculator		2026-12-12
+CA	hygienist	Atlas Dental	Toronto	ON	264		1	seance		https://atlasdental.ca/oda-fee-guide-dental-costs-explained/	2026-11-24	2026-12-12
+CA	hygienist	Carlton Dental	Toronto	ON	240		0	seance	environ; 3 unites de detartrage et 1 polissage	https://www.carltondental.ca/dental-fees-toronto	2026	2026-12-12
+CA	hygienist	Sparkleen Dental	Toronto	ON	278		0	seance	nettoyage adulte	https://sparkleendental.com/blog/no-dental-insurance-options-toronto/		2026-12-12
+CA	hygienist	Simpli Dental (Saskatchewan)	Regina	SK	215		0	seance		https://www.simpli.dental/pricing		2026-12-12
+CA	icl	Valley Laser Eye Centre	Vancouver	BC	5000		0	oeil	retouche comprise sauf indication contraire	https://valleylasereyecentre.com/surgeries/implantable-contact-lenses/		2026-12-12
+CA	icl	Herzig Eye Institute	Toronto	ON	4030		1	oeil	selon intervention et lentille	https://www.herzig-eye.com/patient-information/fees/		2026-12-12
+CA	icl	Clinique Bellevue	Montreal	QC	3975		0	oeil	EVO ICL; sans taxe	https://cliniquebellevue.com/en/vision-correction/price-financing/		2026-12-12
+CA	implant_all_on_4	Transcend Specialized Dentistry	Vancouver	BC	30000		1	arcade	chirurgie et prothese comprises; extraction et greffe selon cas	https://transcenddentistry.ca/services/all-on-4-dental-implants		2026-12-12
+CA	implant_all_on_4	Atlas Dental	Toronto	ON	26000	31000	0	arcade	arcade complete sur implants	https://atlasdental.ca/oda-fee-guide-dental-costs-explained/	2026-11-24	2026-12-12
+CA	implant_all_on_4	Dentures Direct	Toronto	ON	26000		1	arcade	pont fixe; chirurgie de l implant peut etre facturee a part par le chirurgien	https://www.denturesdirect.ca/en/denture-cost-toronto		2026-12-12
+CA	implant_all_on_4	Skymark Smile Centre	Mississauga	ON	19995	29995	1	arcade	trois niveaux: 19995, 24995, 29995	https://skymarksmilecentre.ca/knowledge-centre/post/how-much-do-dental-implants-cost-ontario/		2026-12-12
+CA	implant_single	Luxor Dental	Red Deer	AB	2798		0	dent	somme implant 1399 + couronne sur implant 1399; pilier non precise	https://luxordental.ca/services/		2026-12-12
+CA	implant_single	Park Meadows Dental	Medicine Hat	AB	3000	6000	0	dent	contenu non precise	https://parkmeadowsdental.ca/services/		2026-12-12
+CA	implant_single	Redwater Dental Clinic	Redwater	AB	5000		0	dent	environ; implant 2200 + couronne sur implant 2800; greffe et sedation en plus	https://redwaterdentalclinic.com/dental-cost-guide-alberta.html	2026	2026-12-12
+CA	implant_single	Savanna Dental	Calgary	AB	2500		1	dent	cas simple; inclusion de la couronne non precisee	https://savannadentalclinic.ca/dental-implant-cost-calgary/		2026-12-12
+CA	implant_single	Simpli Dental (Alberta)		AB	4200		0	dent	pose de l implant et couronne	https://www.simpli.dental/pricing		2026-12-12
+CA	implant_single	Apple Dental Implant Centre	North Vancouver	BC	2299		1	dent	implant et couronne; scanner 100 en plus, extraction et greffe en plus	https://appledentalimplantcentre.com/dental-implant-services/		2026-12-12
+CA	implant_single	Arora Dental	Brantford	ON	3900	4800	0	dent	contenu non detaille	https://www.aroradental.com/dental-fee-calculator		2026-12-12
+CA	implant_single	Atlas Dental	Toronto	ON	4197		1	dent	contenu a confirmer: couronne sur implant citee a part, environ 2018	https://atlasdental.ca/oda-fee-guide-dental-costs-explained/	2026-11-24	2026-12-12
+CA	implant_single	Burlington Family Dentists	Burlington	ON	3800		1	dent	contenu non detaille	https://burlingtonfamilydentists.ca/service/restorative-dentistry/dental-implants-in-burlington/		2026-12-12
+CA	implant_single	Carlton Dental	Toronto	ON	5000		0	dent	environ; du debut a la fin	https://www.carltondental.ca/dental-fees-toronto	2026	2026-12-12
+CA	implant_single	Kiwi Dental	Oakville	ON	4600		1	dent	chirurgie et couronne finale; greffe et CT en plus	https://kiwidental.ca/dental-implants-oakville-dental-implant-cost-near-you/		2026-12-12
+CA	implant_single	Maple Dental Centre	Maple	ON	3000	6500	0	dent	implant, pilier et couronne; greffe en plus	https://mapledentalcentre.com/dental-costs-insurance-cdcp-maple/		2026-12-12
+CA	implant_single	Pearl Dental Group	Toronto	ON	3500		1	dent	contenu non precise	https://pearldentalgroup.ca/toronto-cosmetic-dentistry/dentistry-cost/		2026-12-12
+CA	implant_single	Prospect Family Dentistry	Newmarket	ON	2500		1	dent	contenu non precise: couronne peut-etre en plus	https://prospectdentistry.ca/		2026-12-12
+CA	invisalign_full	Family Braces	Calgary	AB	4999	6500	1	traitement	traitement complet des 4999; la plupart des cas sous 6500; contentions comprises	https://familybraces.ca/invisalign/		2026-12-12
+CA	invisalign_full	Gaetz Dental	Red Deer	AB	3600		1	traitement		https://www.gaetzdental.ca/		2026-12-12
+CA	invisalign_full	Kensington Dental Clinic	Edmonton	AB	5499		0	traitement	tout compris	https://kensingtondentalclinic.ca/service/exams-cleanings/		2026-12-12
+CA	invisalign_full	Macleod Trail Dental	Calgary	AB	5500		0	traitement	forfait complet; suivi et contentions compris	https://macleodtraildental.ca/affordable-dental-care	2026-10	2026-12-12
+CA	invisalign_full	Mar Orthodontics	Edmonton	AB	3500		1	traitement	prix de depart, ampleur du cas non precisee	https://www.marorthodontics.ca/invisalign/cost2123		2026-12-12
+CA	invisalign_full	Totally Orthodontics	Calgary	AB	3500	6499	0	traitement	traitement complet, ado et adulte	https://www.totallyorthodontics.com/invisalign/		2026-12-12
+CA	invisalign_full	Green Apple Dental Fleetwood	Surrey	BC	4159	4659	0	traitement	4159 avec remise nouveau patient; tarif normal 4659; tout compris	https://greenappledental.ca/services/invisalign/cost/		2026-12-12
+CA	invisalign_full	Kanaka Creek Family Dental	Maple Ridge	BC	4500		1	traitement		https://www.kanakacreekdental.ca/site/cosmetic-dental-treatment-maple-ridge		2026-12-12
+CA	invisalign_full	Stadium Dental	Vancouver	BC	5500		1	traitement		https://stadium-dental.com/faq/		2026-12-12
+CA	invisalign_full	Valley Fair Dental Clinic	Maple Ridge	BC	5000		0	traitement	prix fixe	https://valleyfairdental.com/		2026-12-12
+CA	invisalign_full	Arora Dental	Brantford	ON	3995	5500	0	traitement		https://www.aroradental.com/dental-fee-calculator		2026-12-12
+CA	invisalign_full	Atlas Dental	Toronto	ON	4000		1	traitement		https://atlasdental.ca/oda-fee-guide-dental-costs-explained/	2026-11-24	2026-12-12
+CA	invisalign_full	Beacon Hill Dental Centre	Burlington	ON	4000	6500	0	traitement	montants payes par ses patients selon la clinique	https://beaconhilldentalcentre.ca/resources/are-braces-covered-dental-insurance-canada/		2026-12-12
+CA	invisalign_full	Carlton Dental	Toronto	ON	7000	10000	0	traitement	environ	https://www.carltondental.ca/dental-fees-toronto	2026	2026-12-12
+CA	invisalign_full	Eglinton Oak Dental	Mississauga	ON	4178		0	traitement	tout compris; promotion nouveau patient 3878	https://eglintonoak.ca/how-much-does-invisalign-cost-mississauga-canada/	2026	2026-12-12
+CA	invisalign_full	Maple Dental Centre	Maple	ON	2000	8000	0	traitement	de quelques dents a un traitement complet	https://mapledentalcentre.com/dental-costs-insurance-cdcp-maple/		2026-12-12
+CA	invisalign_full	Polaris Dental	Brampton	ON	2900		0	traitement	prix fixe annonce en tete; la meme page cite aussi une moyenne des 3500	https://www.polarisdental.ca/invisalign/		2026-12-12
+CA	invisalign_full	Prospect Family Dentistry	Newmarket	ON	3000		1	traitement	aligneurs transparents; ampleur du cas non precisee	https://prospectdentistry.ca/		2026-12-12
+CA	invisalign_full	Smiles Dentistry	Toronto	ON	5500		1	traitement	deux arcades	https://www.smilesdentistry.ca/our-services/invisalign/faqs		2026-12-12
+CA	invisalign_full	aLo Dental	Mississauga	ON	3999	6500	0	traitement	cout total annonce	https://www.alodental.ca/invisalign		2026-12-12
+CA	invisalign_full	Mon Orthodontiste	Laval	QC	3900	10000	0	traitement	selon complexite; consultation et scan 3D gratuits	https://www.monorthodontiste.org/pages/invisalign-laval.html		2026-12-12
+CA	invisalign_full	Uptown Orthodontics	Saskatoon	SK	3300	7500	0	traitement	2 jeux de contentions compris	https://www.uptownorthodontics.ca/faqs.html		2026-12-12
+CA	invisalign_lite	Macleod Trail Dental	Calgary	AB	3500		0	traitement	forfait limite; suivi et contentions compris	https://macleodtraildental.ca/affordable-dental-care	2026-10	2026-12-12
+CA	invisalign_lite	Smiles Dentistry	Toronto	ON	3500		1	traitement	une seule arcade	https://www.smilesdentistry.ca/our-services/invisalign/faqs		2026-12-12
+CA	laser_lasik	LASIK MD			490	3090	1	oeil	chaine nationale; 490 = LASIK standard, faible correction; LASIK personnalise jusqu a 3090	https://www.lasikmd.com/cost-and-affordability/pricing		2026-12-12
+CA	laser_lasik	BC LASIK	Surrey	BC	2500		0	oeil	forfait; visites pendant 1 an et retouches a vie comprises	https://bclasik.ca/recent-articles/how-much-does-lasik-eye-surgery-cost/		2026-12-12
+CA	laser_lasik	Goldberg Centre	Toronto (Scarborough)	ON	2500	2700	0	oeil	2700 des 40 ans, myopie seule	https://goldbergcentre.com/lasik-eye-surgery-cost-toronto/		2026-12-12
+CA	laser_lasik	Herzig Eye Institute	Toronto	ON	2250		1	oeil	prix de depart commun SMILE, PRK, LASIK, Presbyond	https://www.herzig-eye.com/patient-information/fees/		2026-12-12
+CA	laser_lasik	Uptown Eye (UltraView)	Toronto (Scarborough)	ON	2500		0	oeil	tarif normal; 500 de remise par oeil jusqu au 2026-12-31 si deux yeux	https://uelc.ca/services/ultraview-freedom/		2026-12-12
+CA	laser_lasik	Clinique Bellevue	Montreal	QC	2200		0	oeil	LASIK personnalise; sans taxe	https://cliniquebellevue.com/en/vision-correction/price-financing/		2026-12-12
+CA	laser_smile	Herzig Eye Institute	Toronto	ON	2250		1	oeil	prix de depart commun SMILE, PRK, LASIK, Presbyond	https://www.herzig-eye.com/patient-information/fees/		2026-12-12
+CA	laser_smile	Uptown Eye (UltraView)	Toronto (Scarborough)	ON	2800		0	oeil	meme remise	https://uelc.ca/services/ultraview-freedom/		2026-12-12
+CA	laser_surface	BC LASIK	Surrey	BC	2500		0	oeil	forfait; visites pendant 1 an et retouches a vie comprises	https://bclasik.ca/recent-articles/how-much-does-lasik-eye-surgery-cost/		2026-12-12
+CA	laser_surface	Goldberg Centre	Toronto (Scarborough)	ON	2249.50	2500	0	oeil	Trans PRK; 2500 des 40 ans; la page annonce aussi des prix des 1800	https://goldbergcentre.com/lasik-eye-surgery-cost-toronto/		2026-12-12
+CA	laser_surface	Herzig Eye Institute	Toronto	ON	2250		1	oeil	prix de depart commun SMILE, PRK, LASIK, Presbyond	https://www.herzig-eye.com/patient-information/fees/		2026-12-12
+CA	laser_surface	Uptown Eye (UltraView)	Toronto (Scarborough)	ON	2500		0	oeil	PRK; meme remise	https://uelc.ca/services/ultraview-freedom/		2026-12-12
+CA	laser_surface	Clinique Bellevue	Montreal	QC	2200		0	oeil	PRK; sans taxe	https://cliniquebellevue.com/en/vision-correction/price-financing/		2026-12-12
+CA	lens_replacement	Valley Laser Eye Centre	Vancouver	BC	5450		0	oeil	lentille monofocale premium	https://valleylasereyecentre.com/surgeries/refractive-lens-exchange/		2026-12-12
+CA	lens_replacement	Valley Laser Eye Centre	Vancouver	BC	6450		0	oeil	lentille multifocale premium	https://valleylasereyecentre.com/surgeries/refractive-lens-exchange/		2026-12-12
+CA	lens_replacement	Herzig Eye Institute	Toronto	ON	4030		1	oeil	selon intervention et lentille	https://www.herzig-eye.com/patient-information/fees/		2026-12-12
+CA	lens_replacement	LCC LASIK Cataract Centre		ON	5200		0	oeil	visites, gouttes et retouche laser eventuelle comprises	https://lasikcataractcentre.com/refractive-lens-exchange		2026-12-12
+CA	oct_scan	Stonewire Optometry	Edmonton	AB	65		0	examen	peut etre couvert par Alberta Health si medicalement necessaire	https://www.stonewire.ca/retinal-imaging-oct		2026-12-12
+CA	oct_scan	Vue Optix	Calgary	AB	25		0	examen	ecart entre examen avec OCT (125) et sans OCT (100)	https://vueoptix.com/pages/comprehensive-eye-exams		2026-12-12
+CA	oct_scan	Medical Eye Consultants		ON	85		0	examen		https://www.medicaleye.ca/oct		2026-12-12
+CA	oct_scan	Waterloo Eye Institute	Waterloo	ON	75		0	examen	en plus de l examen	https://uwaterloo.ca/waterloo-eye-institute/news/whats-test-optical-coherence-tomography-oct	2025	2026-12-12
+CA	oct_scan	Clinique Opto Belanger	Montreal	QC	60		0	examen	scan glaucome ou retine, en plus	https://www.cliniqueoptobelanger.com/en/our-fees.html		2026-12-12
+CA	root_canal_front	Blossom Family Dental	Spruce Grove	AB	795.45		1	dent	prix de depart toutes dents; couronne en plus	https://www.blossomfamilydental.ca/dental-treatment-fees/		2026-12-12
+CA	root_canal_front	Macleod Trail Dental	Calgary	AB	795.45		0	dent	1 canal; montant du guide ADA 2026 publie comme tarif de la clinique	https://macleodtraildental.ca/affordable-dental-care	2026-10	2026-12-12
+CA	root_canal_front	Redwater Dental Clinic	Redwater	AB	795.45		0	dent	1 canal; couronne en plus	https://redwaterdentalclinic.com/dental-cost-guide-alberta.html	2026	2026-12-12
+CA	root_canal_front	Simpli Dental (Alberta)		AB	715		0	dent	1 canal	https://www.simpli.dental/pricing		2026-12-12
+CA	root_canal_front	Arora Dental	Brantford	ON	750	900	0	dent	incisive	https://www.aroradental.com/dental-fee-calculator		2026-12-12
+CA	root_canal_front	Simpli Dental (Saskatchewan)	Regina	SK	600		0	dent	1 canal	https://www.simpli.dental/pricing		2026-12-12
+CA	root_canal_front	University of Saskatchewan Dental Education Clinic	Saskatoon	SK	250		0	dent	CLINIQUE-ECOLE; 1 canal	https://dentistry.usask.ca/dental-clinics/dental-education-clinic.php		2026-12-12
+CA	root_canal_molar	Macleod Trail Dental	Calgary	AB	1354.65		0	dent	3 canaux; montant du guide ADA 2026 publie comme tarif de la clinique	https://macleodtraildental.ca/affordable-dental-care	2026-10	2026-12-12
+CA	root_canal_molar	Redwater Dental Clinic	Redwater	AB	1354.65		0	dent	3 canaux; couronne en plus	https://redwaterdentalclinic.com/dental-cost-guide-alberta.html	2026	2026-12-12
+CA	root_canal_molar	Arora Dental	Brantford	ON	1000	1450	0	dent		https://www.aroradental.com/dental-fee-calculator		2026-12-12
+CA	root_canal_molar	University of Saskatchewan Dental Education Clinic	Saskatoon	SK	350	400	0	dent	CLINIQUE-ECOLE; 3 ou 4 canaux	https://dentistry.usask.ca/dental-clinics/dental-education-clinic.php		2026-12-12
+CA	root_canal_premolar	Macleod Trail Dental	Calgary	AB	1158.35		0	dent	2 canaux; montant du guide ADA 2026 publie comme tarif de la clinique	https://macleodtraildental.ca/affordable-dental-care	2026-10	2026-12-12
+CA	root_canal_premolar	Redwater Dental Clinic	Redwater	AB	1158.35		0	dent	2 canaux; couronne en plus	https://redwaterdentalclinic.com/dental-cost-guide-alberta.html	2026	2026-12-12
+CA	root_canal_premolar	Arora Dental	Brantford	ON	900	1100	0	dent		https://www.aroradental.com/dental-fee-calculator		2026-12-12
+CA	root_canal_premolar	University of Saskatchewan Dental Education Clinic	Saskatoon	SK	300		0	dent	CLINIQUE-ECOLE; 2 canaux	https://dentistry.usask.ca/dental-clinics/dental-education-clinic.php		2026-12-12
+CA	veneer_composite	Simpli Dental (Alberta)		AB	355		0	dent		https://www.simpli.dental/pricing		2026-12-12
+CA	veneer_composite	Stadium Dental	Vancouver	BC	650	750	0	dent		https://stadium-dental.com/faq/		2026-12-12
+CA	veneer_composite	Transcend Specialized Dentistry	Vancouver	BC	700	1200	0	dent		https://transcenddentistry.ca/blog/veneers-cost-vancouver	2026-07-11	2026-12-12
+CA	veneer_composite	Inspire Dental Studio	Vaughan	ON	800		1	dent		https://inspiredentalstudio.ca/		2026-12-12
+CA	veneer_composite	Pearl Dental Group	Toronto	ON	500	700	0	dent		https://pearldentalgroup.ca/toronto-cosmetic-dentistry/dentistry-cost/		2026-12-12
+CA	veneer_composite	Rompre & Martel	Montreal (Anjou)	QC	400	900	0	dent	estimation de la clinique	https://rompremartel.com/facettes-dentaires-quebec-montreal-prix-types/		2026-12-12
+CA	veneer_porcelain	Macleod Trail Dental	Calgary	AB	1051.90		0	dent	laboratoire en plus; exemple total 1450.90 avec 399 de laboratoire	https://macleodtraildental.ca/affordable-dental-care	2026-10	2026-12-12
+CA	veneer_porcelain	Redwater Dental Clinic	Redwater	AB	1500		0	dent	programme Signature	https://redwaterdentalclinic.com/dental-cost-guide-alberta.html	2026	2026-12-12
+CA	veneer_porcelain	Simpli Dental (Alberta)		AB	945		0	dent	frais de laboratoire en plus; materiau non precise	https://www.simpli.dental/pricing		2026-12-12
+CA	veneer_porcelain	Kanaka Creek Family Dental	Maple Ridge	BC	900		1	dent		https://www.kanakacreekdental.ca/site/cosmetic-dental-treatment-maple-ridge		2026-12-12
+CA	veneer_porcelain	Transcend Specialized Dentistry	Vancouver	BC	2500	3000	0	dent	laboratoire, provisoires et suivi compris	https://transcenddentistry.ca/blog/veneers-cost-vancouver	2026-07-11	2026-12-12
+CA	veneer_porcelain	Atlas Dental	Toronto	ON	1417	1517	0	dent	laboratoire non precise	https://atlasdental.ca/oda-fee-guide-dental-costs-explained/	2026-11-24	2026-12-12
+CA	veneer_porcelain	Carlton Dental	Toronto	ON	1470	1940	0	dent	environ; materiau non precise	https://www.carltondental.ca/dental-fees-toronto	2026	2026-12-12
+CA	veneer_porcelain	Inspire Dental Studio	Vaughan	ON	1500		1	dent		https://inspiredentalstudio.ca/		2026-12-12
+CA	veneer_porcelain	Pearl Dental Group	Toronto	ON	1600	2000	0	dent		https://pearldentalgroup.ca/toronto-cosmetic-dentistry/dentistry-cost/		2026-12-12
+CA	veneer_porcelain	Polaris Dental	Brampton	ON	950		0	dent		https://www.polarisdental.ca/invisalign/		2026-12-12
+CA	veneer_porcelain	Rompre & Martel	Montreal (Anjou)	QC	1500	2000	0	dent	estimation de la clinique	https://rompremartel.com/facettes-dentaires-quebec-montreal-prix-types/		2026-12-12
+CA	veneer_porcelain	Simpli Dental (Saskatchewan)	Regina	SK	700		0	dent	frais de laboratoire en plus; materiau non precise	https://www.simpli.dental/pricing		2026-12-12
+CA	whitening_clinic	Blossom Family Dental	Spruce Grove	AB	475.75		1	traitement		https://www.blossomfamilydental.ca/dental-treatment-fees/		2026-12-12
+CA	whitening_clinic	Macleod Trail Dental	Calgary	AB	395		1	traitement	methode a confirmer (cabinet ou maison)	https://macleodtraildental.ca/affordable-dental-care	2026-10	2026-12-12
+CA	whitening_clinic	Park Meadows Dental	Medicine Hat	AB	300	600	0	traitement	methode non precisee	https://parkmeadowsdental.ca/services/		2026-12-12
+CA	whitening_clinic	Simpli Dental (Alberta)		AB	300		0	traitement	methode non precisee	https://www.simpli.dental/pricing		2026-12-12
+CA	whitening_clinic	Dentists of Chimney Heights	Surrey	BC	399		0	traitement		https://www.dentistsofchimneyheights.com/		2026-12-12
+CA	whitening_clinic	Hemlock Dental Clinic	Vancouver	BC	399		0	traitement	Zoom, offre speciale	https://hemlockdentalclinic.com/services/cosmetic-dentistry/teeth-whitening/teeth-whitening-costs-in-vancouver/	2026-12-03	2026-12-12
+CA	whitening_clinic	Lincoln Dental Center	Coquitlam	BC	399		0	traitement		https://www.lincolndentalcenter.ca/		2026-12-12
+CA	whitening_clinic	Arora Dental	Brantford	ON	400		0	traitement	methode non precisee	https://www.aroradental.com/dental-fee-calculator		2026-12-12
+CA	whitening_clinic	Atlas Dental	Toronto	ON	666		0	traitement		https://atlasdental.ca/oda-fee-guide-dental-costs-explained/	2026-11-24	2026-12-12
+CA	whitening_clinic	Carlton Dental	Toronto	ON	550		0	traitement	environ	https://www.carltondental.ca/dental-fees-toronto	2026	2026-12-12
+CA	whitening_clinic	Infinity Dental Office	Toronto	ON	349		0	traitement	offre a duree limitee	https://www.infinitydentaloffice.com/		2026-12-12
+CA	whitening_clinic	Inspire Dental Studio	Vaughan	ON	675		0	traitement	gouttieres et kit de retouche maison compris	https://inspiredentalstudio.ca/		2026-12-12
+CA	whitening_clinic	Pearl Dental Group	Toronto	ON	350	600	0	traitement	1 visite	https://pearldentalgroup.ca/toronto-cosmetic-dentistry/dentistry-cost/		2026-12-12
+CA	whitening_clinic	Shimmering Smiles Dental Hygiene	Brantford	ON	180		0	traitement	1 heure	https://shimmeringsmilesdh.com/teeth-whitening		2026-12-12
+CA	whitening_clinic	Sparkleen Dental	Toronto	ON	550		0	traitement	Zoom, gouttieres maison comprises	https://sparkleendental.com/blog/no-dental-insurance-options-toronto/		2026-12-12
+CA	whitening_clinic	The Village Dentist	Toronto	ON	400	700	0	traitement	ordre de grandeur donne par le cabinet	https://thevillagedentist.com/post/teeth-whitening-cost-toronto	2026-08-18	2026-12-12
+CA	whitening_home	Atlas Dental	Toronto	ON	350		0	traitement	gouttieres haut et bas et 3 seringues de gel	https://atlasdental.ca/oda-fee-guide-dental-costs-explained/	2026-11-24	2026-12-12
+CA	wisdom_tooth	Redwater Dental Clinic	Redwater	AB	466.75	622.40	0	dent	dent incluse; sedation non precisee	https://redwaterdentalclinic.com/dental-cost-guide-alberta.html	2026	2026-12-12
+CA	wisdom_tooth	Atlas Dental	Toronto	ON	340	731	0	dent		https://atlasdental.ca/oda-fee-guide-dental-costs-explained/	2026-11-24	2026-12-12
+CA	wisdom_tooth	Carlton Dental	Toronto	ON	330	680	0	dent	environ; sedation non precisee	https://www.carltondental.ca/dental-fees-toronto	2026	2026-12-12
+CA	xray_small	Albany Dental	Edmonton	AB	110.10		0	serie	4 radios interproximales	https://www.albanydental.ca/fees/	2026	2026-12-12
+CA	xray_small	Blossom Family Dental	Spruce Grove	AB	37.60		1	serie	prix de depart	https://www.blossomfamilydental.ca/dental-treatment-fees/		2026-12-12
+CA	xray_small	Gaetz Dental	Red Deer	AB	81.80		0	serie	4 radios interproximales	https://www.gaetzdental.ca/		2026-12-12
+CA	xray_small	Macleod Trail Dental	Calgary	AB	37.60		0	serie	1 radio periapicale; montant du guide ADA 2026 publie comme tarif de la clinique	https://macleodtraildental.ca/affordable-dental-care	2026-10	2026-12-12
+CA	xray_small	Redwater Dental Clinic	Redwater	AB	37.60		0	serie	1 radio periapicale	https://redwaterdentalclinic.com/dental-cost-guide-alberta.html	2026	2026-12-12
+CA	xray_small	Smiles Dental Group	Edmonton	AB	58		0	serie	2 radios periapicales	https://smilesdentalgroup.com/our-dental-costs-and-the-alberta-dental-fee-guide/	2026-11	2026-12-12
+CA	xray_small	Atlas Dental	Toronto	ON	43		1	serie		https://atlasdental.ca/oda-fee-guide-dental-costs-explained/	2026-11-24	2026-12-12

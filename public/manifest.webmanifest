@@ -1,0 +1,21 @@
+{
+ "name": "Teeth and Eye Cost",
+ "short_name": "Teeth and Eye Cost",
+ "description": "What dental and eye treatment costs when you pay yourself in the UK, Australia, Canada, Ireland and New Zealand, from prices clinics publish.",
+ "start_url": "/en/",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#012169",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

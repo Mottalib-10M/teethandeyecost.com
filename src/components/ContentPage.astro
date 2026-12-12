@@ -1,0 +1,42 @@
+---
+/** A treatment page or a country page: H1, the answer, the bill calculator, then the text and tables. */
+import PageLayout from '../layouts/PageLayout.astro';
+import Clamp from './Clamp.astro';
+import BillTool from './cost/BillTool';
+import { route } from '../i18n/routes';
+import { PAGES, pageById } from '../lib/guides';
+import { helpers, fait } from '../lib/helpers';
+import { P } from '../lib/engine/params';
+import { sourcesDe } from '../lib/engine/index';
+import { articleSchema, faqSchema, breadcrumbSchema, webPageSchema, webApplicationSchema } from '../lib/seo';
+import type { PageDef } from '../lib/guide-types';
+interface Props { page: PageDef }
+const { page } = Astro.props;
+const lang = 'en' as const;
+const lus = new Set(page.postes.map((p) => p.soin));
+const H = helpers(page.pays, lus), path = route(page.id, lang), faqs = page.faqs(H), intro = page.intro(H), resume = page.resume(H), body = page.body(H);
+const S = P.sources as Record<string, { url: string; label: { en: string } }>;
+const hub = pageById(`${page.pays.toLowerCase()}-home`);
+const fil = page.slug && hub ? [{ label: hub.nav, href: route(hub.id, lang) }, { label: page.nav }] : [{ label: page.nav }];
+const meta = { name: page.h1, description: page.description, path, lang };
+const jsonLd = [articleSchema({ title: page.h1, description: page.description, path, lang }), webPageSchema(meta), webApplicationSchema(meta), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, ...fil.map((x) => ({ name: x.label, path: 'href' in x && x.href ? x.href : path }))]), faqSchema(faqs, lang)];
+const memes = PAGES.filter((p) => p.slug === page.slug);
+const variantes = memes.length > 1 ? memes.map((p): [string, string] => [P.pays[p.pays].locale, route(p.id, lang)]) : [];
+const related = page.related.map((id) => { const p = pageById(id); if (!p) throw new Error(`${page.id}: unknown related page ${id}`); return { href: route(id, lang), name: p.nav, description: p.card }; });
+const sources = [...(page.faits ?? []).map((id) => ({ name: fait(id).source_title, url: fait(id).url })), ...sourcesDe([...lus], page.pays).map((k) => ({ name: S[k].label.en, url: S[k].url }))].filter((s, i, a) => a.findIndex((x) => x.url === s.url) === i);
+---
+<PageLayout title={page.title} description={page.description} lang={lang} jsonLd={jsonLd} faqs={faqs} related={related} sources={sources} breadcrumbs={fil} variantes={variantes}>
+  <section slot="hero" class="hero bg-accent-500 text-white">
+    <div class="mx-auto max-w-6xl px-4 pb-6 pt-4">
+      <h1 class="text-[1.75rem] font-bold text-white max-sm:leading-tight sm:text-3xl md:text-4xl">{page.h1}</h1>
+      <p class="mt-2 text-base text-white sm:text-lg" set:html={intro} />
+      <div id="bill" data-outil class="mt-4 scroll-mt-24 rounded-xl border-t-[6px] border-[#C8102E] bg-white text-navy-900">
+        <BillTool client:load id={`bill-${page.id}`} pays={page.pays} postes={page.postes} methodHref={route('method', lang)} />
+      </div>
+    </div>
+  </section>
+  <article>
+    <Clamp text={resume} lang={lang} id={`clamp-${page.id}`} sentences={2} class="mb-8" />
+    <div class="prose prose-slate max-w-none"><Fragment set:html={body} /></div>
+  </article>
+</PageLayout>

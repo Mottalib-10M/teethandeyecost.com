@@ -1,0 +1,50 @@
+import { definePage, type Helpers } from '../../../lib/guide-types';
+const R = (h: Helpers, s: Parameters<Helpers['r']>[0]) => h.M.resume(s, 'IE')!;
+const apres = (h: Helpers, x: number) => h.eur(x * (1 - h.v('ie_med2_rate') / 100));
+const chez = (h: Helpers, qui: string) => { const l = h.M.LIGNES.filter((x) => x.pays === 'IE' && x.soin === 'crown' && x.qui.startsWith(qui)); return h.M.plage(Math.min(...l.map((x) => x.min)), Math.max(...l.map((x) => x.max)), 'IE'); };
+const note = (h: Helpers, x: Parameters<Helpers['M']['total']>[0]) => { const t = h.M.total(x, 'IE')!; return h.M.plage(t.bas, t.haut, 'IE'); };
+export default definePage({
+  id: 'ie-dental-crown-cost', pays: 'IE', slug: 'dental-crown-cost', order: 4, groupe: 'teeth',
+  nav: 'Crowns', card: 'Crown prices by clinic and material, and when a large filling or a bridge is the real question.',
+  postes: [{ soin: 'checkup_new', q: 1 }, { soin: 'xray_small', q: 1 }, { soin: 'crown', q: 1 }],
+  faits: ['ie_med2_rate', 'ie_med2_yes', 'ie_med2_no', 'ie_dc_minmax', 'ie_dc_display', 'ie_tbs_exam', 'ie_medcard_dental'],
+  related: ['ie-root-canal-cost', 'ie-dental-implants-cost', 'ie-veneers-cost', 'ie-dental-tax-relief'],
+  title: 'Dental Crown Cost Ireland 2026: Prices and Tax Relief',
+  description: 'Dental crown cost in Ireland in 2026: prices from named clinics, the gap between zirconia and metal-ceramic, what is billed apart and the cost after tax relief.',
+  h1: 'Crown prices in Ireland: what one capped tooth costs',
+  intro: (h) => `A dental crown usually costs ${h.r('crown')} in Ireland. The middle price is ${h.m('crown')}, which falls to ${apres(h, R(h, 'crown').milieu)} once tax relief is claimed.`,
+  resume: (h) => `A dental crown in Ireland usually costs ${h.r('crown')}, and the middle price is ${h.m('crown')}. The figures come from ${h.n('crown')}. Clinic averages run from ${h.bh('crown')}. Material explains part of the gap: where a practice prices both, metal with a porcelain face costs less than all-ceramic or zirconia. The crown is seldom the whole bill. You may also pay for the check-up, an X-ray, a build-up of the broken tooth or a root canal. Crowns qualify for income tax relief at ${h.v('ie_med2_rate')}%, so a crown at the middle price costs ${apres(h, R(h, 'crown').milieu)} in the end for someone who paid enough tax. Irish dentists must show both the lowest and the highest price for a crown on the fee notice in the practice. If you were told “from”, ask to see that notice and ask where your tooth fits on it.`,
+  faqs: (h) => [
+    { q: 'Is a zirconia crown dearer than porcelain on metal?', a: `Often a little. At the Cork teaching hospital the two ends of the price list are ${chez(h, 'Cork')}, with metal at the low end and zirconia at the high end. A Dublin practice shows a similar order, with ${chez(h, 'Dentaltech')}. Other clinics charge one price for any material. Ask which one your dentist advises for that tooth, and what the other would cost.` },
+    { q: 'Will PRSI pay towards a crown in Ireland?', a: `No crown payment appears in the Treatment Benefit rules we read. What PRSI gives you is a free oral exam once a calendar year (${h.src('ie_tbs_exam', 'Treatment Benefit Scheme')}), plus help with a clean. Use the free exam to get the diagnosis and a written price. Then claim tax relief on the crown itself, which is worth far more.` },
+    { q: 'How much do two crowns cost together?', a: `Twice the usual price is ${h.r('crown', 2)}, or ${apres(h, 2 * R(h, 'crown').milieu)} after tax relief at the middle price. We noted no published reduction for several crowns. Ask anyway: two teeth side by side can be prepared at the same visit, which saves the dentist time. If the answer is no, ask whether one of the two can safely wait.` },
+    { q: 'What if the crown comes off after a few months?', a: 'Ring the practice that fitted it and keep the crown. Refitting a sound crown is a small job; making a new one is not. This is why the guarantee matters on the day you sign. Ask how long the practice stands over its work, what cancels that promise, and if you would pay for the visit. Get it on the invoice.' },
+    { q: 'Can I ask for a filling when the dentist suggests a crown?', a: `Yes, ask. A white filling usually costs ${h.r('filling_white')}, so the gap is large. A filling repairs a hole; a crown covers a tooth that is too weak to hold one. The fair question is how likely the tooth is to break with a filling only. If the dentist says “not very”, waiting can be reasonable. If it splits, you may lose it.` },
+  ],
+  body: (h) => `<h2>Dental crown cost in Ireland: what clinics publish</h2>
+<details><summary>Open the crown price at each of the ${R(h, 'crown').n} clinics</summary>${h.tCliniques('crown', 'One crown, in order of each clinic’s middle price')}</details>
+<p>The middle half of these clinics sit close together, between ${h.eur(R(h, 'crown').q1)} and ${h.eur(R(h, 'crown').q3)}. That is useful to you. A crown has a clearer going rate than an implant or a course of braces, so a quote well outside that band deserves a question.</p>
+<p>Branches of one group, Smiles, appear as separate clinics because each has its own price. The group sits on the dearer side in this list. And ${R(h, 'crown').des} of the clinics say “from”, so the true middle is probably a bit higher than ours.</p>
+<h2>What changes the price of your crown</h2>
+<h3>The material</h3>
+<p>Three names come up on fee pages: metal-ceramic, zirconia and E.max, which is a glass-ceramic. In our readings the metal-ceramic version is the cheaper one wherever both have a price. For a back tooth that nobody sees, ask if it would do the job. For a front tooth, some clinics sell a hand-layered crown at a higher price, because it looks closer to a natural tooth.</p>
+<h3>The state of the tooth</h3>
+<p>A crown needs something to hold on to. If little is left, the dentist rebuilds the core first, sometimes with a post in the root. Those are separate items. Ask: “Is the build-up included, and will I need a post?” If the nerve is dead or dying, root treatment comes before the crown. With a back tooth, that pair usually costs ${note(h, [{ soin: 'root_canal_molar', q: 1 }, { soin: 'crown', q: 1 }])}; our ${h.a('ie-root-canal-cost', 'root canal page')} splits it by tooth.</p>
+<h3>Who does the work</h3>
+<p>A teaching hospital is in our list, with fees for its staff dentists of ${chez(h, 'Cork')}. A dentist working with a microscope or extra training may charge more than the same practice’s standard crown. Neither price tells you about your result. Ask who will do yours.</p>
+<h2>From the first visit to the fitted crown</h2>
+<p>Say you broke a tooth and you are new to the practice. This is the bill the calculator opens with.</p>
+${h.tSoins(['checkup_new', 'xray_small', 'crown'], 'A broken tooth at a new practice: the usual lines')}
+<p>In total, that comes to ${note(h, [{ soin: 'checkup_new', q: 1 }, { soin: 'xray_small', q: 1 }, { soin: 'crown', q: 1 }])}. Several practices include small X-rays in the check-up, so you may be able to remove that line. With enough PRSI the exam is free once a year, and the first line goes too. Then add what is special to your tooth: a build-up, a root canal, or a temporary crown if the practice charges for it.</p>
+<h2>When the crown is the wrong thing to price</h2>
+<p><strong>The damage is small.</strong> A filling may be enough. At ${h.m('filling_white')} for the middle price, it costs a fraction of a crown. It earns no tax relief, but the gap stays wide.</p>
+<p><strong>The tooth cannot be saved.</strong> Putting a crown on a tooth with a poor outlook is how people pay twice. If the dentist has doubts, ask for the odds before you spend. Removing it usually costs ${h.r('extraction_simple')}, and then you face the gap. A three-unit bridge usually costs ${h.r('bridge_unit', 3)}. An ${h.a('ie-dental-implants-cost', 'implant with its crown')} usually costs ${h.r('implant_single')}.</p>
+<p><strong>It is about looks.</strong> A crown goes all around the tooth, so more of it is cut away. If the tooth is sound and only its front bothers you, ask about a ${h.a('ie-veneers-cost', 'veneer')}. Don’t expect to save: a porcelain veneer usually costs ${h.r('veneer_porcelain')}, much the same as a crown.</p>
+<h2>Use the fee notice</h2>
+<p>Dentists in Ireland must put their private fees on a notice that patients can see before the consultation (${h.src('ie_dc_display', 'Dental Council code')}). Crowns are on the list of treatments it must cover, and the notice must give a minimum and a maximum. A minimum alone is not enough. We did not establish that the rule reaches websites, so an online “from” price is no proof of wrongdoing.</p>
+<p>It still gives you a simple move. Read the notice at reception, find the two crown prices, and compare the top one with your quote. If your quote is at the top, ask what makes your tooth a hard case. If it is higher than the notice, ask which extra item explains it.</p>
+<h2>What comes back, and what does not</h2>
+<p>Crowns qualify for relief on income tax at ${h.v('ie_med2_rate')}% (${h.src('ie_med2_yes', 'Revenue')}). The check-up and any plain filling on the same invoice are routine care, so keep them on their own lines.</p>
+${h.table(['Number of crowns', 'Middle price', 'Tax back', 'Cost after relief'], [1, 2, 4].map((q) => [String(q), h.m('crown', q), h.eur(q * R(h, 'crown').milieu * h.v('ie_med2_rate') / 100), apres(h, q * R(h, 'crown').milieu)]), 'Crowns after tax relief, when no insurer pays', ['l', 'r', 'r', 'r'])}
+<p>The refund cannot exceed the tax you paid, and anything an insurer pays is left out of the sum. Ask for Form Med 2 when you settle the bill. The medical card is a different story: crowns are not among the adult treatments it lists (${h.src('ie_medcard_dental', 'Citizens Information')}). If you hold a card and cannot pay for a crown, ask what the card would cover for that tooth instead. The page on ${h.a('ie-dental-tax-relief', 'paying for dental care')} sets out all three schemes.</p>`,
+});

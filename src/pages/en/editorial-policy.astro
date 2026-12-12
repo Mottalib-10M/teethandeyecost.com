@@ -1,0 +1,28 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import { AUTHOR_NAME, CONTACT_EMAIL, SITE_NAMES, REVIEW_CYCLE_MONTHS } from '../../data/site-config';
+import { route } from '../../i18n/routes';
+const lang = 'en' as const;
+---
+<PageLayout title={`Editorial policy – ${SITE_NAMES[lang]}`} description="Which fee pages Teeth and Eye Cost accepts, what it refuses, who answers for a wrong dental or eye price, how corrections work and how independence from clinics is kept." lang={lang} noindex={true} breadcrumbs={[{ label: 'Editorial policy' }]} showAuthor={false}>
+  <section slot="hero" class="hero bg-accent-500 text-white">
+    <div class="mx-auto max-w-6xl px-4 pb-6 pt-4">
+      <h1 class="text-[1.75rem] font-bold text-white max-sm:leading-tight sm:text-3xl md:text-4xl">Editorial policy and corrections</h1>
+    </div>
+  </section>
+  <div class="prose prose-slate max-w-none">
+    <p>People use these figures to decide whether to sign a treatment plan. These are the rules we hold ourselves to.</p>
+    <h2>Accepted</h2>
+    <ul><li>The fee page of a named dental practice, orthodontist, laser eye clinic or optician, on its own website.</li><li>Charges, refunds and income limits on the website of the government or body that sets them.</li><li>Figures published by a regulator, shown as that regulator’s and not mixed with ours.</li></ul>
+    <h2>Refused</h2>
+    <ul><li>Cost articles, directories, forums, lead sellers and agencies that send patients abroad.</li><li>A price seen only in a search result, or on a page we could not open.</li><li>A price whose contents are unclear enough to mislead, such as an implant list that does not say what the amount buys.</li></ul>
+    <h2>Who answers</h2>
+    <p>{AUTHOR_NAME} answers for every figure. Reports go to <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
+    <h2>When a figure is wrong</h2>
+    <p>We reopen the fee page, correct the price and its reading date, and rebuild the ranges that use it. When the error came from the calculation, we also add a test so that it cannot return. If the clinic has taken the price down, we take it down too.</p>
+    <h2>Review</h2>
+    <p>Public charges are checked when their start date comes round. Clinic prices are reviewed at least every {REVIEW_CYCLE_MONTHS} months, and the reading date stays next to each one so that you can judge its age.</p>
+    <h2>Independence</h2>
+    <p>No provider pays us. A clinic’s place in a list depends on its price alone, cheapest first, and is not a recommendation. How the ranges are built is on the <a href={route('method', lang)}>method page</a>.</p>
+  </div>
+</PageLayout>

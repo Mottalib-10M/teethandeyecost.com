@@ -1,0 +1,30 @@
+---
+/** Home: the treatment plan first (bill calculator), then every treatment by country, then the text (src/content/accueil.ts). */
+import PageLayout from '../layouts/PageLayout.astro';
+import BillTool from './cost/BillTool';
+import Clamp from './Clamp.astro';
+import { HOME } from '../content/accueil';
+import { route } from '../i18n/routes';
+import { navCategories } from '../i18n/nav';
+import { helpers, fait } from '../lib/helpers';
+import { faqSchema, organizationSchema, websiteSchema, webPageSchema, webApplicationSchema } from '../lib/seo';
+const lang = 'en' as const, x = HOME, H = helpers('UK'), path = route('home', lang), faqs = x.faqs(H);
+const meta = { name: x.h1, description: x.description, path, lang };
+const sources = x.faits.map((id) => ({ name: fait(id).source_title, url: fait(id).url })).filter((s, i, a) => a.findIndex((y) => y.url === s.url) === i);
+---
+<PageLayout title={x.title} description={x.description} lang={lang} faqs={faqs} sources={sources} jsonLd={[websiteSchema(lang), organizationSchema(lang), webPageSchema(meta), webApplicationSchema(meta), faqSchema(faqs, lang)]}>
+  <section slot="hero" class="hero bg-accent-500 text-white">
+    <div class="mx-auto max-w-6xl px-4 pb-6 pt-4">
+      <h1 class="text-[1.75rem] font-bold text-white max-sm:leading-tight sm:text-3xl md:text-4xl">{x.h1}</h1>
+      <p class="mt-2 text-base text-white sm:text-lg">{x.intro(H)}</p>
+      <div id="bill" data-outil class="mt-4 scroll-mt-24 rounded-xl border-t-[6px] border-[#C8102E] bg-white text-navy-900">
+        <BillTool client:load id="home" postes={[{ soin: 'root_canal_molar', q: 1 }, { soin: 'crown', q: 1 }]} methodHref={route('method', lang)} />
+      </div>
+    </div>
+  </section>
+  <nav aria-label="Prices by country" class="grid gap-x-8 gap-y-5 sm:grid-cols-2 lg:grid-cols-3">
+    {navCategories(lang).map((c) => <div><p class="font-semibold text-navy-900">{c.label}</p><ul class="mt-1">{c.links.map((l) => <li><a href={l.href} class="inline-flex min-h-9 items-center text-accent-700 underline">{l.label}</a></li>)}</ul></div>)}
+  </nav>
+  <Clamp text={x.resume(H)} lang={lang} id="clamp-home" sentences={2} class="mt-8" />
+  <div class="prose prose-slate mt-6 max-w-none"><Fragment set:html={x.body(H)} /></div>
+</PageLayout>

@@ -1,0 +1,29 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import { AUTHOR_NAME, AUTHOR_DESC, CONTACT_EMAIL } from '../../data/site-config';
+import { route } from '../../i18n/routes';
+import { personSchema, organizationSchema, breadcrumbSchema, profilePageSchema } from '../../lib/seo';
+import { P } from '../../lib/engine/params';
+import { LIGNES } from '../../lib/engine/index';
+const lang = 'en' as const, path = route('about', lang);
+---
+<PageLayout title="Teeth and Eye Cost: who runs it and how it is paid for" description="Who publishes Teeth and Eye Cost, why the dental and eye prices of five countries sit on one site, who pays for the work and what the publisher never does." lang={lang} jsonLd={[personSchema(lang), organizationSchema(lang), profilePageSchema({ path, lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'About', path }])]} breadcrumbs={[{ label: 'About' }]}>
+  <section slot="hero" class="hero bg-accent-500 text-white">
+    <div class="mx-auto max-w-6xl px-4 pb-6 pt-4">
+      <h1 class="text-[1.75rem] font-bold text-white max-sm:leading-tight sm:text-3xl md:text-4xl">About Teeth and Eye Cost</h1>
+    </div>
+  </section>
+  <div class="prose prose-slate max-w-none">
+    <p><strong>{AUTHOR_NAME}</strong> runs this site. {AUTHOR_DESC[lang]}</p>
+    <h2>The problem we started from</h2>
+    <p>A treatment plan rarely holds one line. It says root canal, then crown, then a hygienist visit, and the total is a shock. Clinics show prices one at a time, often with the word “from” in front, and leave the adding to you. Cost articles give a range with no clinic behind it, and many end with a form that sells your phone number to a practice.</p>
+    <p>We wanted a page where you enter the plan as it is written, get the usual bill, and see whose prices it is made of. Teeth and eyes are together because they share one trait in these five countries: adults pay for most of it themselves.</p>
+    <h2>What is in it today</h2>
+    <p>{LIGNES.length} prices from {Object.keys(P.sources).length} fee pages, plus the public charges and refunds that can lower the bill. The <a href={route('method', lang)}>method page</a> lists every page we opened and what we do with it.</p>
+    <h2>Money</h2>
+    <p>The site is free and has no account. No clinic, optician, insurer or finance company pays to be listed, to be left out or to be shown first. We do not book appointments or pass on contact details. If advertising is added one day, it will be labelled and kept apart from the results.</p>
+    <h2>What we cannot tell you</h2>
+    <p>Whether you need the treatment. We are not dentists, opticians or surgeons, and a price says nothing about the quality of the work. For pain, swelling or sudden loss of sight, call a clinic or an emergency service now, not a price site.</p>
+    <p>Reach us at <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. Company details are in the <a href={route('terms', lang)}>legal notice</a>.</p>
+  </div>
+</PageLayout>

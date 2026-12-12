@@ -1,0 +1,538 @@
+country	treatment	provider	city	region	price_low	price_high	is_from	unit	includes	url	page_date	read_on
+UK	checkup_regular	Ridgeway Dental Practice	Sheffield	Yorkshire and the Humber	46		1	per visit		https://www.ridgewaydental.com/fees		2026-12-12
+UK	checkup_new	Ridgeway Dental Practice	Sheffield	Yorkshire and the Humber	72		1	per visit		https://www.ridgewaydental.com/fees		2026-12-12
+UK	xray_small	Ridgeway Dental Practice	Sheffield	Yorkshire and the Humber	12		1	per x-ray	page says X-rays, size not stated	https://www.ridgewaydental.com/fees		2026-12-12
+UK	hygienist	Ridgeway Dental Practice	Sheffield	Yorkshire and the Humber	45		1	per visit		https://www.ridgewaydental.com/fees		2026-12-12
+UK	filling_white	Ridgeway Dental Practice	Sheffield	Yorkshire and the Humber	140		1	per filling		https://www.ridgewaydental.com/fees		2026-12-12
+UK	crown	Ridgeway Dental Practice	Sheffield	Yorkshire and the Humber	690		1	per tooth	ceramic or zirconia	https://www.ridgewaydental.com/fees		2026-12-12
+UK	veneer_porcelain	Ridgeway Dental Practice	Sheffield	Yorkshire and the Humber	690		1	per tooth		https://www.ridgewaydental.com/fees		2026-12-12
+UK	denture_full_arch	Ridgeway Dental Practice	Sheffield	Yorkshire and the Humber	850		1	per arch	page does not say whether one arch or both	https://www.ridgewaydental.com/fees		2026-12-12
+UK	denture_partial	Ridgeway Dental Practice	Sheffield	Yorkshire and the Humber	650		1	per denture	acrylic	https://www.ridgewaydental.com/fees		2026-12-12
+UK	extraction_simple	Ridgeway Dental Practice	Sheffield	Yorkshire and the Humber	140		1	per tooth		https://www.ridgewaydental.com/fees		2026-12-12
+UK	whitening_home	Ridgeway Dental Practice	Sheffield	Yorkshire and the Humber	345		1	per treatment	page says tooth whitening only, home or clinic not stated	https://www.ridgewaydental.com/fees		2026-12-12
+UK	checkup_new	Yorkshire Dental Suite	Leeds	Yorkshire and the Humber	65		0	per visit	includes X-rays, 3D and CBCT scans and oral health check	https://www.yorkshiredentalsuite.co.uk/plans-fees/		2026-12-12
+UK	filling_white	Yorkshire Dental Suite	Leeds	Yorkshire and the Humber	195		1	per filling		https://www.yorkshiredentalsuite.co.uk/plans-fees/		2026-12-12
+UK	crown	Yorkshire Dental Suite	Leeds	Yorkshire and the Humber	895		0	per tooth	material not stated	https://www.yorkshiredentalsuite.co.uk/plans-fees/		2026-12-12
+UK	veneer_porcelain	Yorkshire Dental Suite	Leeds	Yorkshire and the Humber	895		0	per tooth		https://www.yorkshiredentalsuite.co.uk/plans-fees/		2026-12-12
+UK	bonding	Yorkshire Dental Suite	Leeds	Yorkshire and the Humber	395		0	per tooth		https://www.yorkshiredentalsuite.co.uk/plans-fees/		2026-12-12
+UK	wisdom_tooth	Yorkshire Dental Suite	Leeds	Yorkshire and the Humber	350		1	per tooth		https://www.yorkshiredentalsuite.co.uk/plans-fees/		2026-12-12
+UK	implant_all_on_4	Yorkshire Dental Suite	Leeds	Yorkshire and the Humber	10995		1	per arch		https://www.yorkshiredentalsuite.co.uk/plans-fees/		2026-12-12
+UK	implant_single	Yorkshire Dental Suite	Leeds	Yorkshire and the Humber	2800		0	per tooth	page does not say whether crown is included	https://www.yorkshiredentalsuite.co.uk/plans-fees/		2026-12-12
+UK	braces_metal	Yorkshire Dental Suite	Leeds	Yorkshire and the Humber	2995	3995	1	both arches	page shows From 2995 to 3995, arches not stated	https://www.yorkshiredentalsuite.co.uk/plans-fees/		2026-12-12
+UK	braces_ceramic	Yorkshire Dental Suite	Leeds	Yorkshire and the Humber	2995	3995	1	both arches	page shows From 2995 to 3995, arches not stated	https://www.yorkshiredentalsuite.co.uk/plans-fees/		2026-12-12
+UK	hygienist	Yorkshire Dental Suite	Leeds	Yorkshire and the Humber	125		0	per visit		https://www.yorkshiredentalsuite.co.uk/plans-fees/		2026-12-12
+UK	checkup_new	VICI Dental	Leeds	Yorkshire and the Humber	90		0	per visit	includes 2 routine X-rays, temporary half-price offer also shown	https://vicidental.com/fees/	2026	2026-12-12
+UK	checkup_regular	VICI Dental	Leeds	Yorkshire and the Humber	60		0	per visit		https://vicidental.com/fees/	2026	2026-12-12
+UK	hygienist	VICI Dental	Leeds	Yorkshire and the Humber	85		0	per visit		https://vicidental.com/fees/	2026	2026-12-12
+UK	xray_small	VICI Dental	Leeds	Yorkshire and the Humber	20		0	per x-ray		https://vicidental.com/fees/	2026	2026-12-12
+UK	filling_white	VICI Dental	Leeds	Yorkshire and the Humber	195		1	per filling	page shows from 195 to 245 depending on size	https://vicidental.com/fees/	2026	2026-12-12
+UK	bonding	VICI Dental	Leeds	Yorkshire and the Humber	295	395	0	per tooth		https://vicidental.com/fees/	2026	2026-12-12
+UK	whitening_home	VICI Dental	Leeds	Yorkshire and the Humber	395		0	per treatment	Boutique kit	https://vicidental.com/fees/	2026	2026-12-12
+UK	crown	VICI Dental	Leeds	Yorkshire and the Humber	850		0	per tooth	porcelain	https://vicidental.com/fees/	2026	2026-12-12
+UK	bridge_unit	VICI Dental	Leeds	Yorkshire and the Humber	600		0	per unit	conventional bridge	https://vicidental.com/fees/	2026	2026-12-12
+UK	veneer_porcelain	VICI Dental	Leeds	Yorkshire and the Humber	850		1	per tooth		https://vicidental.com/fees/	2026	2026-12-12
+UK	denture_full_arch	VICI Dental	Leeds	Yorkshire and the Humber	1200		0	per arch		https://vicidental.com/fees/	2026	2026-12-12
+UK	denture_partial	VICI Dental	Leeds	Yorkshire and the Humber	950		0	per denture		https://vicidental.com/fees/	2026	2026-12-12
+UK	extraction_simple	VICI Dental	Leeds	Yorkshire and the Humber	330		1	per tooth		https://vicidental.com/fees/	2026	2026-12-12
+UK	implant_single	VICI Dental	Leeds	Yorkshire and the Humber	2800		1	per tooth	page does not say whether crown is included, implant consultation with CBCT charged separately	https://vicidental.com/fees/	2026	2026-12-12
+UK	checkup_new	Clarendon Dental Spa	Leeds	Yorkshire and the Humber	79		0	per visit	includes baseline X-rays	https://clarendondentalspa.co.uk/plans-fees		2026-12-12
+UK	checkup_regular	Clarendon Dental Spa	Leeds	Yorkshire and the Humber	69		0	per visit	includes routine small X-rays	https://clarendondentalspa.co.uk/plans-fees		2026-12-12
+UK	xray_small	Clarendon Dental Spa	Leeds	Yorkshire and the Humber	22		0	per x-ray		https://clarendondentalspa.co.uk/plans-fees		2026-12-12
+UK	wisdom_tooth	Clarendon Dental Spa	Leeds	Yorkshire and the Humber	395	495	0	per tooth	upper 395, lower 495, includes surgical procedure if needed	https://clarendondentalspa.co.uk/plans-fees		2026-12-12
+UK	bonding	Clarendon Dental Spa	Leeds	Yorkshire and the Humber	325		1	per tooth		https://clarendondentalspa.co.uk/plans-fees		2026-12-12
+UK	filling_white	Clarendon Dental Spa	Leeds	Yorkshire and the Humber	155		1	per filling		https://clarendondentalspa.co.uk/plans-fees		2026-12-12
+UK	crown	Clarendon Dental Spa	Leeds	Yorkshire and the Humber	795		1	per tooth	material not stated	https://clarendondentalspa.co.uk/plans-fees		2026-12-12
+UK	veneer_porcelain	Clarendon Dental Spa	Leeds	Yorkshire and the Humber	795		1	per tooth		https://clarendondentalspa.co.uk/plans-fees		2026-12-12
+UK	implant_all_on_4	Clarendon Dental Spa	Leeds	Yorkshire and the Humber	10500		1	per arch	page does not say per arch, but lists full mouth separately from 19000	https://clarendondentalspa.co.uk/plans-fees		2026-12-12
+UK	implant_single	Clarendon Dental Spa	Leeds	Yorkshire and the Humber	2500		1	per tooth	page does not say whether crown is included	https://clarendondentalspa.co.uk/plans-fees		2026-12-12
+UK	hygienist	Clarendon Dental Spa	Leeds	Yorkshire and the Humber	75		0	per visit	20 minutes	https://clarendondentalspa.co.uk/plans-fees		2026-12-12
+UK	whitening_home	Clarendon Dental Spa	Leeds	Yorkshire and the Humber	399		0	per treatment	Boutique kit	https://clarendondentalspa.co.uk/plans-fees		2026-12-12
+UK	braces_ceramic	Clarendon Dental Spa	Leeds	Yorkshire and the Humber	1800		1	both arches	arches not stated	https://clarendondentalspa.co.uk/plans-fees		2026-12-12
+UK	braces_metal	Clarendon Dental Spa	Leeds	Yorkshire and the Humber	1500		1	both arches	page says fixed braces, arches not stated	https://clarendondentalspa.co.uk/plans-fees		2026-12-12
+UK	checkup_new	Barnton Dental	Edinburgh	Scotland	80		0	per visit	includes all X-rays	https://www.barntondental.com/fees/		2026-12-12
+UK	checkup_regular	Barnton Dental	Edinburgh	Scotland	43		0	per visit		https://www.barntondental.com/fees/		2026-12-12
+UK	hygienist	Barnton Dental	Edinburgh	Scotland	75		0	per visit	Guided Biofilm Therapy	https://www.barntondental.com/fees/		2026-12-12
+UK	xray_small	Barnton Dental	Edinburgh	Scotland	12		0	per x-ray		https://www.barntondental.com/fees/		2026-12-12
+UK	extraction_simple	Barnton Dental	Edinburgh	Scotland	100		1	per tooth		https://www.barntondental.com/fees/		2026-12-12
+UK	extraction_surgical	Barnton Dental	Edinburgh	Scotland	350		1	per tooth	with specialist oral surgeon	https://www.barntondental.com/fees/		2026-12-12
+UK	filling_white	Barnton Dental	Edinburgh	Scotland	100		1	per filling		https://www.barntondental.com/fees/		2026-12-12
+UK	crown	Barnton Dental	Edinburgh	Scotland	600		0	per tooth	Emax or zirconia	https://www.barntondental.com/fees/		2026-12-12
+UK	bridge_unit	Barnton Dental	Edinburgh	Scotland	600		0	per unit	conventional retainer, pontics listed separately from 300	https://www.barntondental.com/fees/		2026-12-12
+UK	denture_partial	Barnton Dental	Edinburgh	Scotland	500		1	per denture	acrylic	https://www.barntondental.com/fees/		2026-12-12
+UK	denture_full_arch	Barnton Dental	Edinburgh	Scotland	650		0	per arch		https://www.barntondental.com/fees/		2026-12-12
+UK	implant_single	Barnton Dental	Edinburgh	Scotland	2675		0	per tooth	our sum of two listed prices: implant 1800 + implant retained crown 875, bone graft extra	https://www.barntondental.com/fees/		2026-12-12
+UK	veneer_porcelain	Barnton Dental	Edinburgh	Scotland	600		0	per tooth	Emax	https://www.barntondental.com/fees/		2026-12-12
+UK	bonding	Barnton Dental	Edinburgh	Scotland	200		1	per tooth		https://www.barntondental.com/fees/		2026-12-12
+UK	whitening_home	Barnton Dental	Edinburgh	Scotland	295		0	per treatment	home or clinic not stated	https://www.barntondental.com/fees/		2026-12-12
+UK	invisalign_lite	Barnton Dental	Edinburgh	Scotland	2900		0	per treatment		https://www.barntondental.com/fees/		2026-12-12
+UK	invisalign_full	Barnton Dental	Edinburgh	Scotland	3950		0	both arches	Vivera retainers listed separately at 300	https://www.barntondental.com/fees/		2026-12-12
+UK	checkup_new	City Dental Care	Edinburgh	Scotland	85		0	per visit	includes X-rays	https://citydentalcare.co.uk/pricing	2026-12-11	2026-12-12
+UK	checkup_regular	City Dental Care	Edinburgh	Scotland	55		0	per visit		https://citydentalcare.co.uk/pricing	2026-12-11	2026-12-12
+UK	hygienist	City Dental Care	Edinburgh	Scotland	65		0	per visit		https://citydentalcare.co.uk/pricing	2026-12-11	2026-12-12
+UK	xray_small	City Dental Care	Edinburgh	Scotland	10		0	per x-ray		https://citydentalcare.co.uk/pricing	2026-12-11	2026-12-12
+UK	filling_white	City Dental Care	Edinburgh	Scotland	99.75		1	per filling		https://citydentalcare.co.uk/pricing	2026-12-11	2026-12-12
+UK	bonding	City Dental Care	Edinburgh	Scotland	175		1	per tooth	edge bonding, full composite bonding from 350	https://citydentalcare.co.uk/pricing	2026-12-11	2026-12-12
+UK	veneer_composite	City Dental Care	Edinburgh	Scotland	350		1	per tooth	listed as full composite bonding	https://citydentalcare.co.uk/pricing	2026-12-11	2026-12-12
+UK	veneer_porcelain	City Dental Care	Edinburgh	Scotland	650		1	per tooth	Emax from 750	https://citydentalcare.co.uk/pricing	2026-12-11	2026-12-12
+UK	crown	City Dental Care	Edinburgh	Scotland	595		1	per tooth	material not stated	https://citydentalcare.co.uk/pricing	2026-12-11	2026-12-12
+UK	bridge_unit	City Dental Care	Edinburgh	Scotland	495		1	per unit	porcelain	https://citydentalcare.co.uk/pricing	2026-12-11	2026-12-12
+UK	extraction_simple	City Dental Care	Edinburgh	Scotland	110		1	per tooth		https://citydentalcare.co.uk/pricing	2026-12-11	2026-12-12
+UK	extraction_surgical	City Dental Care	Edinburgh	Scotland	350		1	per tooth		https://citydentalcare.co.uk/pricing	2026-12-11	2026-12-12
+UK	root_canal_front	City Dental Care	Edinburgh	Scotland	295		1	per tooth		https://citydentalcare.co.uk/pricing	2026-12-11	2026-12-12
+UK	root_canal_premolar	City Dental Care	Edinburgh	Scotland	320		1	per tooth		https://citydentalcare.co.uk/pricing	2026-12-11	2026-12-12
+UK	root_canal_molar	City Dental Care	Edinburgh	Scotland	520		1	per tooth		https://citydentalcare.co.uk/pricing	2026-12-11	2026-12-12
+UK	denture_partial	City Dental Care	Edinburgh	Scotland	450		1	per denture		https://citydentalcare.co.uk/pricing	2026-12-11	2026-12-12
+UK	implant_single	City Dental Care	Edinburgh	Scotland	1495		1	per tooth	crown included, CBCT scan and planning 149 extra	https://citydentalcare.co.uk/pricing	2026-12-11	2026-12-12
+UK	invisalign_lite	City Dental Care	Edinburgh	Scotland	1900		1	single arch		https://citydentalcare.co.uk/pricing	2026-12-11	2026-12-12
+UK	invisalign_full	City Dental Care	Edinburgh	Scotland	3499		1	both arches		https://citydentalcare.co.uk/pricing	2026-12-11	2026-12-12
+UK	whitening_home	City Dental Care	Edinburgh	Scotland	350		0	per treatment		https://citydentalcare.co.uk/pricing	2026-12-11	2026-12-12
+UK	checkup_new	Dental Express	Edinburgh	Scotland	75		1	per visit	page states all prices are from	https://www.dentalexpressedinburgh.co.uk/prices		2026-12-12
+UK	xray_small	Dental Express	Edinburgh	Scotland	10		1	per x-ray	page states all prices are from	https://www.dentalexpressedinburgh.co.uk/prices		2026-12-12
+UK	hygienist	Dental Express	Edinburgh	Scotland	75		1	per visit	page states all prices are from	https://www.dentalexpressedinburgh.co.uk/prices		2026-12-12
+UK	whitening_home	Dental Express	Edinburgh	Scotland	295		1	per treatment	home or clinic not stated, page states all prices are from	https://www.dentalexpressedinburgh.co.uk/prices		2026-12-12
+UK	bonding	Dental Express	Edinburgh	Scotland	225		1	per tooth	page states all prices are from	https://www.dentalexpressedinburgh.co.uk/prices		2026-12-12
+UK	veneer_porcelain	Dental Express	Edinburgh	Scotland	500		1	per tooth	page states all prices are from	https://www.dentalexpressedinburgh.co.uk/prices		2026-12-12
+UK	crown	Dental Express	Edinburgh	Scotland	550		1	per tooth	material not stated, page states all prices are from	https://www.dentalexpressedinburgh.co.uk/prices		2026-12-12
+UK	bridge_unit	Dental Express	Edinburgh	Scotland	500		1	per unit	page states all prices are from	https://www.dentalexpressedinburgh.co.uk/prices		2026-12-12
+UK	filling_white	Dental Express	Edinburgh	Scotland	95		1	per filling	page states all prices are from	https://www.dentalexpressedinburgh.co.uk/prices		2026-12-12
+UK	checkup_regular	Edinburgh Dental	Edinburgh	Scotland	68		0	per visit	listed as independent dental examination	https://edinburghdental.co.uk/fee-guide/		2026-12-12
+UK	hygienist	Edinburgh Dental	Edinburgh	Scotland	75		0	per visit		https://edinburghdental.co.uk/fee-guide/		2026-12-12
+UK	xray_small	Edinburgh Dental	Edinburgh	Scotland	15		0	per x-ray		https://edinburghdental.co.uk/fee-guide/		2026-12-12
+UK	filling_white	Edinburgh Dental	Edinburgh	Scotland	170		0	per filling	small filling	https://edinburghdental.co.uk/fee-guide/		2026-12-12
+UK	veneer_composite	Edinburgh Dental	Edinburgh	Scotland	240		0	per tooth		https://edinburghdental.co.uk/fee-guide/		2026-12-12
+UK	root_canal_front	Edinburgh Dental	Edinburgh	Scotland	425		0	per tooth		https://edinburghdental.co.uk/fee-guide/		2026-12-12
+UK	root_canal_premolar	Edinburgh Dental	Edinburgh	Scotland	530		0	per tooth		https://edinburghdental.co.uk/fee-guide/		2026-12-12
+UK	root_canal_molar	Edinburgh Dental	Edinburgh	Scotland	635		0	per tooth		https://edinburghdental.co.uk/fee-guide/		2026-12-12
+UK	extraction_surgical	Edinburgh Dental	Edinburgh	Scotland	240		0	per tooth		https://edinburghdental.co.uk/fee-guide/		2026-12-12
+UK	wisdom_tooth	Edinburgh Dental	Edinburgh	Scotland	295		0	per tooth		https://edinburghdental.co.uk/fee-guide/		2026-12-12
+UK	crown	Edinburgh Dental	Edinburgh	Scotland	850		0	per tooth	Emax or zirconia, porcelain fused to metal 700	https://edinburghdental.co.uk/fee-guide/		2026-12-12
+UK	bridge_unit	Edinburgh Dental	Edinburgh	Scotland	700		0	per unit	porcelain fused to metal, Emax or zirconia 850	https://edinburghdental.co.uk/fee-guide/		2026-12-12
+UK	veneer_porcelain	Edinburgh Dental	Edinburgh	Scotland	900		0	per tooth	Emax	https://edinburghdental.co.uk/fee-guide/		2026-12-12
+UK	denture_full_arch	Edinburgh Dental	Edinburgh	Scotland	1070		0	per arch	acrylic, page does not say full or partial	https://edinburghdental.co.uk/fee-guide/		2026-12-12
+UK	whitening_home	Edinburgh Dental	Edinburgh	Scotland	268		1	per treatment	home or clinic not stated	https://edinburghdental.co.uk/fee-guide/		2026-12-12
+UK	implant_single	Edinburgh Dental	Edinburgh	Scotland	2550		0	per tooth	our sum of two listed prices: fixture 1350 + implant crown 1200, CBCT 180 and grafts extra	https://edinburghdental.co.uk/fee-guide/		2026-12-12
+UK	checkup_new	The Row Dental	Edinburgh	Scotland	150		0	per visit	includes X-rays and digital scans	https://therowdental.com/prices/		2026-12-12
+UK	checkup_regular	The Row Dental	Edinburgh	Scotland	100		0	per visit	includes X-rays	https://therowdental.com/prices/		2026-12-12
+UK	hygienist	The Row Dental	Edinburgh	Scotland	120		1	per visit		https://therowdental.com/prices/		2026-12-12
+UK	filling_white	The Row Dental	Edinburgh	Scotland	210		1	per filling		https://therowdental.com/prices/		2026-12-12
+UK	crown	The Row Dental	Edinburgh	Scotland	1095		0	per tooth	ceramic, back teeth	https://therowdental.com/prices/		2026-12-12
+UK	veneer_composite	The Row Dental	Edinburgh	Scotland	500		0	per tooth	bonding and composite veneers at the same price	https://therowdental.com/prices/		2026-12-12
+UK	veneer_porcelain	The Row Dental	Edinburgh	Scotland	1295		0	per tooth	multiple teeth, single front tooth 1950	https://therowdental.com/prices/		2026-12-12
+UK	implant_single	The Row Dental	Edinburgh	Scotland	3500	6000	0	per tooth	crown included	https://therowdental.com/prices/		2026-12-12
+UK	invisalign_full	The Row Dental	Edinburgh	Scotland	3000	4995	0	not stated	package and arches not stated, complex cases from 5000	https://therowdental.com/prices/		2026-12-12
+UK	braces_metal	The Row Dental	Edinburgh	Scotland	4495		1	both arches	specialist orthodontics, bracket type and arches not stated	https://therowdental.com/prices/		2026-12-12
+UK	wisdom_tooth	The Row Dental	Edinburgh	Scotland	350	450	0	per tooth		https://therowdental.com/prices/		2026-12-12
+UK	extraction_simple	The Row Dental	Edinburgh	Scotland	250		0	per tooth		https://therowdental.com/prices/		2026-12-12
+UK	extraction_surgical	The Row Dental	Edinburgh	Scotland	350		0	per tooth		https://therowdental.com/prices/		2026-12-12
+UK	implant_single	Edinburgh Dental Specialists	Edinburgh	Scotland	3900		1	per tooth	specialist clinic	https://www.edinburghdentist.com/for-patients/patient-fees	2025-01	2026-12-12
+UK	root_canal_front	Edinburgh Dental Specialists	Edinburgh	Scotland	800		1	per tooth	specialist clinic	https://www.edinburghdentist.com/for-patients/patient-fees	2025-01	2026-12-12
+UK	root_canal_molar	Edinburgh Dental Specialists	Edinburgh	Scotland	1000		1	per tooth	specialist clinic, page says back tooth	https://www.edinburghdentist.com/for-patients/patient-fees	2025-01	2026-12-12
+UK	whitening_home	Edinburgh Dental Specialists	Edinburgh	Scotland	500		0	per treatment		https://www.edinburghdentist.com/for-patients/patient-fees	2025-01	2026-12-12
+UK	crown	Edinburgh Dental Specialists	Edinburgh	Scotland	1150		1	per tooth	specialist clinic, material not stated	https://www.edinburghdentist.com/for-patients/patient-fees	2025-01	2026-12-12
+UK	bonding	Edinburgh Dental Specialists	Edinburgh	Scotland	350		1	per tooth		https://www.edinburghdentist.com/for-patients/patient-fees	2025-01	2026-12-12
+UK	checkup_new	Skye Dental Group	Glasgow	Scotland	64.13		0	per visit		https://theglasgowdentist.com/fees/		2026-12-12
+UK	checkup_regular	Skye Dental Group	Glasgow	Scotland	52.47		0	per visit		https://theglasgowdentist.com/fees/		2026-12-12
+UK	xray_small	Skye Dental Group	Glasgow	Scotland	11.66		0	per x-ray		https://theglasgowdentist.com/fees/		2026-12-12
+UK	hygienist	Skye Dental Group	Glasgow	Scotland	77.50		0	per visit	Guided Biofilm Therapy	https://theglasgowdentist.com/fees/		2026-12-12
+UK	filling_white	Skye Dental Group	Glasgow	Scotland	116.60		1	per filling	front tooth, back tooth from 118.72	https://theglasgowdentist.com/fees/		2026-12-12
+UK	bonding	Skye Dental Group	Glasgow	Scotland	175		1	per tooth		https://theglasgowdentist.com/fees/		2026-12-12
+UK	veneer_composite	Skye Dental Group	Glasgow	Scotland	275		1	per tooth		https://theglasgowdentist.com/fees/		2026-12-12
+UK	implant_single	Skye Dental Group	Glasgow	Scotland	2528.10		0	per tooth	crown included, bone graft 561.80 extra	https://theglasgowdentist.com/fees/		2026-12-12
+UK	braces_metal	Skye Dental Group	Glasgow	Scotland	3651.70		1	both arches	retainers listed separately	https://theglasgowdentist.com/fees/		2026-12-12
+UK	braces_ceramic	Skye Dental Group	Glasgow	Scotland	4213.50		1	both arches	cosmetic brackets, retainers listed separately	https://theglasgowdentist.com/fees/		2026-12-12
+UK	crown	Skye Dental Group	Glasgow	Scotland	524.70		1	per tooth	all ceramic, porcelain bonded from 425	https://theglasgowdentist.com/fees/		2026-12-12
+UK	root_canal_front	Skye Dental Group	Glasgow	Scotland	272.25		0	per tooth		https://theglasgowdentist.com/fees/		2026-12-12
+UK	root_canal_premolar	Skye Dental Group	Glasgow	Scotland	320.65		1	per tooth		https://theglasgowdentist.com/fees/		2026-12-12
+UK	root_canal_molar	Skye Dental Group	Glasgow	Scotland	425.59		1	per tooth		https://theglasgowdentist.com/fees/		2026-12-12
+UK	extraction_simple	Skye Dental Group	Glasgow	Scotland	84.27		0	per tooth		https://theglasgowdentist.com/fees/		2026-12-12
+UK	extraction_surgical	Skye Dental Group	Glasgow	Scotland	134.83		0	per tooth		https://theglasgowdentist.com/fees/		2026-12-12
+UK	denture_full_arch	Skye Dental Group	Glasgow	Scotland	617.99		1	per arch	acrylic	https://theglasgowdentist.com/fees/		2026-12-12
+UK	denture_partial	Skye Dental Group	Glasgow	Scotland	393.26		1	per denture	acrylic	https://theglasgowdentist.com/fees/		2026-12-12
+UK	checkup_regular	Crystal Dental Care	Glasgow	Scotland	25		0	per visit		https://www.crystaldentalglasgow.co.uk/prices/		2026-12-12
+UK	hygienist	Crystal Dental Care	Glasgow	Scotland	63		0	per visit	30 minutes	https://www.crystaldentalglasgow.co.uk/prices/		2026-12-12
+UK	xray_small	Crystal Dental Care	Glasgow	Scotland	17		0	per x-ray		https://www.crystaldentalglasgow.co.uk/prices/		2026-12-12
+UK	root_canal_front	Crystal Dental Care	Glasgow	Scotland	215		0	per tooth	incisor or canine	https://www.crystaldentalglasgow.co.uk/prices/		2026-12-12
+UK	root_canal_premolar	Crystal Dental Care	Glasgow	Scotland	295		0	per tooth		https://www.crystaldentalglasgow.co.uk/prices/		2026-12-12
+UK	root_canal_molar	Crystal Dental Care	Glasgow	Scotland	360	650	0	per tooth		https://www.crystaldentalglasgow.co.uk/prices/		2026-12-12
+UK	filling_white	Crystal Dental Care	Glasgow	Scotland	55	200	0	per filling		https://www.crystaldentalglasgow.co.uk/prices/		2026-12-12
+UK	implant_single	Crystal Dental Care	Glasgow	Scotland	2500		0	per tooth	our sum of two listed prices: implant 1250 + restored tooth 1250, CBCT 175 extra	https://www.crystaldentalglasgow.co.uk/prices/		2026-12-12
+UK	veneer_porcelain	Crystal Dental Care	Glasgow	Scotland	497		0	per tooth	449 each when several are placed	https://www.crystaldentalglasgow.co.uk/prices/		2026-12-12
+UK	veneer_composite	Crystal Dental Care	Glasgow	Scotland	275		0	per tooth		https://www.crystaldentalglasgow.co.uk/prices/		2026-12-12
+UK	bonding	Crystal Dental Care	Glasgow	Scotland	55		1	per tooth	partial tooth	https://www.crystaldentalglasgow.co.uk/prices/		2026-12-12
+UK	invisalign_lite	Crystal Dental Care	Glasgow	Scotland	2000		0	per arch		https://www.crystaldentalglasgow.co.uk/prices/		2026-12-12
+UK	whitening_home	Crystal Dental Care	Glasgow	Scotland	250		0	per treatment	home or clinic not stated	https://www.crystaldentalglasgow.co.uk/prices/		2026-12-12
+UK	hygienist	Glasgow Dental Care (Complete Dental Care)	Glasgow	Scotland	79		0	per visit	includes airflow stain removal	https://www.glasgowdentalcare.co.uk/fees-offers/private/	2026-12	2026-12-12
+UK	filling_white	Glasgow Dental Care (Complete Dental Care)	Glasgow	Scotland	125		1	per filling		https://www.glasgowdentalcare.co.uk/fees-offers/private/	2026-12	2026-12-12
+UK	whitening_home	Glasgow Dental Care (Complete Dental Care)	Glasgow	Scotland	295		0	per treatment		https://www.glasgowdentalcare.co.uk/fees-offers/private/	2026-12	2026-12-12
+UK	whitening_clinic	Glasgow Dental Care (Complete Dental Care)	Glasgow	Scotland	650		0	per treatment	Philips Zoom	https://www.glasgowdentalcare.co.uk/fees-offers/private/	2026-12	2026-12-12
+UK	bonding	Glasgow Dental Care (Complete Dental Care)	Glasgow	Scotland	200		1	per tooth		https://www.glasgowdentalcare.co.uk/fees-offers/private/	2026-12	2026-12-12
+UK	crown	Glasgow Dental Care (Complete Dental Care)	Glasgow	Scotland	595		0	per tooth	Emax	https://www.glasgowdentalcare.co.uk/fees-offers/private/	2026-12	2026-12-12
+UK	veneer_porcelain	Glasgow Dental Care (Complete Dental Care)	Glasgow	Scotland	595		0	per tooth	Emax	https://www.glasgowdentalcare.co.uk/fees-offers/private/	2026-12	2026-12-12
+UK	implant_single	Glasgow Dental Care (Complete Dental Care)	Glasgow	Scotland	2400		1	per tooth	porcelain crown included, temporary 10% offer also shown, bone graft extra	https://www.glasgowdentalcare.co.uk/fees-offers/private/	2026-12	2026-12-12
+UK	implant_all_on_4	Glasgow Dental Care (Complete Dental Care)	Glasgow	Scotland	16000		0	per arch	zirconia bridge, same day teeth, page does not say per arch	https://www.glasgowdentalcare.co.uk/fees-offers/private/	2026-12	2026-12-12
+UK	checkup_new	Park Practice	Glasgow	Scotland	72		0	per visit		https://www.parkpracticehealth.co.uk/price-guide	2026-11-05	2026-12-12
+UK	checkup_regular	Park Practice	Glasgow	Scotland	46		0	per visit		https://www.parkpracticehealth.co.uk/price-guide	2026-11-05	2026-12-12
+UK	xray_small	Park Practice	Glasgow	Scotland	12.5		0	per x-ray		https://www.parkpracticehealth.co.uk/price-guide	2026-11-05	2026-12-12
+UK	hygienist	Park Practice	Glasgow	Scotland	65		1	per visit		https://www.parkpracticehealth.co.uk/price-guide	2026-11-05	2026-12-12
+UK	extraction_simple	Park Practice	Glasgow	Scotland	80		1	per tooth		https://www.parkpracticehealth.co.uk/price-guide	2026-11-05	2026-12-12
+UK	extraction_surgical	Park Practice	Glasgow	Scotland	195		1	per tooth		https://www.parkpracticehealth.co.uk/price-guide	2026-11-05	2026-12-12
+UK	crown	Park Practice	Glasgow	Scotland	350	600	0	per tooth	ceramic	https://www.parkpracticehealth.co.uk/price-guide	2026-11-05	2026-12-12
+UK	filling_white	Park Practice	Glasgow	Scotland	95	185	0	per filling		https://www.parkpracticehealth.co.uk/price-guide	2026-11-05	2026-12-12
+UK	veneer_porcelain	Park Practice	Glasgow	Scotland	495		1	per tooth	front teeth	https://www.parkpracticehealth.co.uk/price-guide	2026-11-05	2026-12-12
+UK	whitening_home	Park Practice	Glasgow	Scotland	365		0	per treatment	home or clinic not stated	https://www.parkpracticehealth.co.uk/price-guide	2026-11-05	2026-12-12
+UK	bonding	Park Practice	Glasgow	Scotland	225		1	per tooth		https://www.parkpracticehealth.co.uk/price-guide	2026-11-05	2026-12-12
+UK	implant_single	Park Practice	Glasgow	Scotland	2800		1	per tooth	our sum of two listed from prices: implant 1400 + crown 1400, bone graft extra	https://www.parkpracticehealth.co.uk/price-guide	2026-11-05	2026-12-12
+UK	checkup_new	Clifton Dental & Implant Clinic	Glasgow	Scotland	50		0	per visit		https://www.cliftondentalclinic.co.uk/plans-fees/dental-fees	2026-06-01	2026-12-12
+UK	checkup_regular	Clifton Dental & Implant Clinic	Glasgow	Scotland	109		1	per visit		https://www.cliftondentalclinic.co.uk/plans-fees/dental-fees	2026-06-01	2026-12-12
+UK	xray_small	Clifton Dental & Implant Clinic	Glasgow	Scotland	27		1	per x-ray		https://www.cliftondentalclinic.co.uk/plans-fees/dental-fees	2026-06-01	2026-12-12
+UK	hygienist	Clifton Dental & Implant Clinic	Glasgow	Scotland	99		1	per visit	30 minutes	https://www.cliftondentalclinic.co.uk/plans-fees/dental-fees	2026-06-01	2026-12-12
+UK	extraction_simple	Clifton Dental & Implant Clinic	Glasgow	Scotland	196		1	per tooth		https://www.cliftondentalclinic.co.uk/plans-fees/dental-fees	2026-06-01	2026-12-12
+UK	extraction_surgical	Clifton Dental & Implant Clinic	Glasgow	Scotland	418		1	per tooth		https://www.cliftondentalclinic.co.uk/plans-fees/dental-fees	2026-06-01	2026-12-12
+UK	wisdom_tooth	Clifton Dental & Implant Clinic	Glasgow	Scotland	392		1	per tooth		https://www.cliftondentalclinic.co.uk/plans-fees/dental-fees	2026-06-01	2026-12-12
+UK	crown	Clifton Dental & Implant Clinic	Glasgow	Scotland	1150		1	per tooth	material not stated	https://www.cliftondentalclinic.co.uk/plans-fees/dental-fees	2026-06-01	2026-12-12
+UK	bridge_unit	Clifton Dental & Implant Clinic	Glasgow	Scotland	1231		1	per unit		https://www.cliftondentalclinic.co.uk/plans-fees/dental-fees	2026-06-01	2026-12-12
+UK	denture_full_arch	Clifton Dental & Implant Clinic	Glasgow	Scotland	1486		1	per arch		https://www.cliftondentalclinic.co.uk/plans-fees/dental-fees	2026-06-01	2026-12-12
+UK	root_canal_front	Clifton Dental & Implant Clinic	Glasgow	Scotland	922		1	per tooth		https://www.cliftondentalclinic.co.uk/plans-fees/dental-fees	2026-06-01	2026-12-12
+UK	root_canal_premolar	Clifton Dental & Implant Clinic	Glasgow	Scotland	954		1	per tooth		https://www.cliftondentalclinic.co.uk/plans-fees/dental-fees	2026-06-01	2026-12-12
+UK	root_canal_molar	Clifton Dental & Implant Clinic	Glasgow	Scotland	1007		1	per tooth		https://www.cliftondentalclinic.co.uk/plans-fees/dental-fees	2026-06-01	2026-12-12
+UK	veneer_porcelain	Clifton Dental & Implant Clinic	Glasgow	Scotland	1039		1	per tooth	material not stated	https://www.cliftondentalclinic.co.uk/plans-fees/dental-fees	2026-06-01	2026-12-12
+UK	whitening_home	Clifton Dental & Implant Clinic	Glasgow	Scotland	372		1	per treatment		https://www.cliftondentalclinic.co.uk/plans-fees/dental-fees	2026-06-01	2026-12-12
+UK	braces_metal	Perla Orthodontics	Dundee	Scotland	3300		1	both arches	vacuum formed retainer listed from 75 each	https://www.perlaorthodontics.co.uk/fees		2026-12-12
+UK	braces_ceramic	Perla Orthodontics	Dundee	Scotland	3850		1	both arches	vacuum formed retainer listed from 75 each	https://www.perlaorthodontics.co.uk/fees		2026-12-12
+UK	invisalign_full	Perla Orthodontics	Dundee	Scotland	4400		1	both arches		https://www.perlaorthodontics.co.uk/fees		2026-12-12
+UK	invisalign_lite	Perla Orthodontics	Dundee	Scotland	3350		1	per treatment		https://www.perlaorthodontics.co.uk/fees		2026-12-12
+UK	checkup_new	West Grove Dental	Cardiff	Wales	88		0	per visit		https://www.westgrovedental.co.uk/fees		2026-12-12
+UK	checkup_regular	West Grove Dental	Cardiff	Wales	49.50		0	per visit		https://www.westgrovedental.co.uk/fees		2026-12-12
+UK	hygienist	West Grove Dental	Cardiff	Wales	74.50		0	per visit	listed as scale and polish	https://www.westgrovedental.co.uk/fees		2026-12-12
+UK	xray_small	West Grove Dental	Cardiff	Wales	18		0	per x-ray		https://www.westgrovedental.co.uk/fees		2026-12-12
+UK	filling_white	West Grove Dental	Cardiff	Wales	88		1	per filling		https://www.westgrovedental.co.uk/fees		2026-12-12
+UK	extraction_simple	West Grove Dental	Cardiff	Wales	100		1	per tooth		https://www.westgrovedental.co.uk/fees		2026-12-12
+UK	extraction_surgical	West Grove Dental	Cardiff	Wales	200		1	per tooth		https://www.westgrovedental.co.uk/fees		2026-12-12
+UK	root_canal_front	West Grove Dental	Cardiff	Wales	205		1	per tooth		https://www.westgrovedental.co.uk/fees		2026-12-12
+UK	root_canal_premolar	West Grove Dental	Cardiff	Wales	320		1	per tooth		https://www.westgrovedental.co.uk/fees		2026-12-12
+UK	crown	West Grove Dental	Cardiff	Wales	587		1	per tooth	porcelain	https://www.westgrovedental.co.uk/fees		2026-12-12
+UK	veneer_porcelain	West Grove Dental	Cardiff	Wales	450		1	per tooth		https://www.westgrovedental.co.uk/fees		2026-12-12
+UK	bridge_unit	West Grove Dental	Cardiff	Wales	587		1	per unit	bonded	https://www.westgrovedental.co.uk/fees		2026-12-12
+UK	whitening_home	West Grove Dental	Cardiff	Wales	300		0	per treatment	home or clinic not stated	https://www.westgrovedental.co.uk/fees		2026-12-12
+UK	implant_single	West Grove Dental	Cardiff	Wales	2737		1	per tooth	page does not say whether crown is included	https://www.westgrovedental.co.uk/fees		2026-12-12
+UK	denture_full_arch	West Grove Dental	Cardiff	Wales	829		0	per arch	acrylic	https://www.westgrovedental.co.uk/fees		2026-12-12
+UK	denture_partial	West Grove Dental	Cardiff	Wales	697		0	per denture	acrylic	https://www.westgrovedental.co.uk/fees		2026-12-12
+UK	checkup_new	Holmes Dental Care	Cardiff	Wales	90		0	per visit		https://holmesdentalcare.co.uk/fees/	2026-12	2026-12-12
+UK	checkup_regular	Holmes Dental Care	Cardiff	Wales	52.95		0	per visit		https://holmesdentalcare.co.uk/fees/	2026-12	2026-12-12
+UK	hygienist	Holmes Dental Care	Cardiff	Wales	90		1	per visit	listed as scale and polish	https://holmesdentalcare.co.uk/fees/	2026-12	2026-12-12
+UK	xray_small	Holmes Dental Care	Cardiff	Wales	31.50		1	per x-ray		https://holmesdentalcare.co.uk/fees/	2026-12	2026-12-12
+UK	filling_white	Holmes Dental Care	Cardiff	Wales	166		1	per filling		https://holmesdentalcare.co.uk/fees/	2026-12	2026-12-12
+UK	whitening_clinic	Holmes Dental Care	Cardiff	Wales	615		0	per treatment	Enlighten, in surgery plus home kit	https://holmesdentalcare.co.uk/fees/	2026-12	2026-12-12
+UK	whitening_home	Holmes Dental Care	Cardiff	Wales	350		0	per treatment		https://holmesdentalcare.co.uk/fees/	2026-12	2026-12-12
+UK	bonding	Holmes Dental Care	Cardiff	Wales	295		1	per tooth	assessment 80 listed separately	https://holmesdentalcare.co.uk/fees/	2026-12	2026-12-12
+UK	crown	Holmes Dental Care	Cardiff	Wales	715		0	per tooth	Emax, porcelain bonded 515	https://holmesdentalcare.co.uk/fees/	2026-12	2026-12-12
+UK	veneer_porcelain	Holmes Dental Care	Cardiff	Wales	835		1	per tooth		https://holmesdentalcare.co.uk/fees/	2026-12	2026-12-12
+UK	denture_full_arch	Holmes Dental Care	Cardiff	Wales	1790		1	per arch	page does not say whether one arch or both	https://holmesdentalcare.co.uk/fees/	2026-12	2026-12-12
+UK	denture_partial	Holmes Dental Care	Cardiff	Wales	555		1	per denture	acrylic, page lists full dentures separately	https://holmesdentalcare.co.uk/fees/	2026-12	2026-12-12
+UK	implant_single	Holmes Dental Care	Cardiff	Wales	2860		1	per tooth	page does not say whether crown is included, lists placement 1465 and implant crown 1475 separately	https://holmesdentalcare.co.uk/fees/	2026-12	2026-12-12
+UK	implant_all_on_4	Holmes Dental Care	Cardiff	Wales	17860		1	per arch	includes the final definitive prosthesis	https://holmesdentalcare.co.uk/fees/	2026-12	2026-12-12
+UK	extraction_simple	Holmes Dental Care	Cardiff	Wales	168		1	per tooth		https://holmesdentalcare.co.uk/fees/	2026-12	2026-12-12
+UK	extraction_surgical	Holmes Dental Care	Cardiff	Wales	345		1	per tooth	extraction involving bone removal from 268	https://holmesdentalcare.co.uk/fees/	2026-12	2026-12-12
+UK	wisdom_tooth	Holmes Dental Care	Cardiff	Wales	275		1	per tooth		https://holmesdentalcare.co.uk/fees/	2026-12	2026-12-12
+UK	braces_ceramic	Holmes Dental Care	Cardiff	Wales	2695		1	both arches	arches not stated, ceramic single arch also listed from 2595	https://holmesdentalcare.co.uk/fees/	2026-12	2026-12-12
+UK	braces_metal	Holmes Dental Care	Cardiff	Wales	2725		1	both arches		https://holmesdentalcare.co.uk/fees/	2026-12	2026-12-12
+UK	invisalign_lite	Holmes Dental Care	Cardiff	Wales	3580		1	single arch		https://holmesdentalcare.co.uk/fees/	2026-12	2026-12-12
+UK	invisalign_full	Holmes Dental Care	Cardiff	Wales	4635		1	both arches		https://holmesdentalcare.co.uk/fees/	2026-12	2026-12-12
+UK	checkup_regular	Dental Lounge	Cardiff	Wales	70		0	per visit	page does not say new or existing patient	https://dentalloungecardiff.co.uk/private-fees/	2026-12	2026-12-12
+UK	xray_small	Dental Lounge	Cardiff	Wales	10		0	per x-ray		https://dentalloungecardiff.co.uk/private-fees/	2026-12	2026-12-12
+UK	hygienist	Dental Lounge	Cardiff	Wales	75		0	per visit		https://dentalloungecardiff.co.uk/private-fees/	2026-12	2026-12-12
+UK	filling_white	Dental Lounge	Cardiff	Wales	100	115	0	per filling	1 surface	https://dentalloungecardiff.co.uk/private-fees/	2026-12	2026-12-12
+UK	root_canal_front	Dental Lounge	Cardiff	Wales	380		0	per tooth		https://dentalloungecardiff.co.uk/private-fees/	2026-12	2026-12-12
+UK	root_canal_premolar	Dental Lounge	Cardiff	Wales	480		0	per tooth		https://dentalloungecardiff.co.uk/private-fees/	2026-12	2026-12-12
+UK	root_canal_molar	Dental Lounge	Cardiff	Wales	600		0	per tooth		https://dentalloungecardiff.co.uk/private-fees/	2026-12	2026-12-12
+UK	invisalign_full	Dental Lounge	Cardiff	Wales	3750		1	both arches	scans and ClinCheck 175 listed separately	https://dentalloungecardiff.co.uk/private-fees/	2026-12	2026-12-12
+UK	braces_ceramic	Dental Lounge	Cardiff	Wales	3000		0	both arches	orthodontic assessment 80 and fixed retainers 200 per arch listed separately	https://dentalloungecardiff.co.uk/private-fees/	2026-12	2026-12-12
+UK	braces_metal	Dental Lounge	Cardiff	Wales	2500		0	both arches	orthodontic assessment 80 and fixed retainers 200 per arch listed separately	https://dentalloungecardiff.co.uk/private-fees/	2026-12	2026-12-12
+UK	extraction_simple	Dental Lounge	Cardiff	Wales	200		0	per tooth		https://dentalloungecardiff.co.uk/private-fees/	2026-12	2026-12-12
+UK	extraction_surgical	Dental Lounge	Cardiff	Wales	450		0	per tooth		https://dentalloungecardiff.co.uk/private-fees/	2026-12	2026-12-12
+UK	crown	Dental Lounge	Cardiff	Wales	680		0	per tooth	Emax, lab fee included, zirconia 560	https://dentalloungecardiff.co.uk/private-fees/	2026-12	2026-12-12
+UK	veneer_porcelain	Dental Lounge	Cardiff	Wales	490		0	per tooth	lab fee included, Emax 600	https://dentalloungecardiff.co.uk/private-fees/	2026-12	2026-12-12
+UK	bonding	Dental Lounge	Cardiff	Wales	185		1	per tooth		https://dentalloungecardiff.co.uk/private-fees/	2026-12	2026-12-12
+UK	denture_full_arch	Dental Lounge	Cardiff	Wales	720		0	per arch	acrylic, lab fee included	https://dentalloungecardiff.co.uk/private-fees/	2026-12	2026-12-12
+UK	denture_partial	Dental Lounge	Cardiff	Wales	620		0	per denture	acrylic, 1 to 3 teeth, lab fee included	https://dentalloungecardiff.co.uk/private-fees/	2026-12	2026-12-12
+UK	whitening_clinic	Dental Lounge	Cardiff	Wales	499		0	per treatment		https://dentalloungecardiff.co.uk/private-fees/	2026-12	2026-12-12
+UK	whitening_home	Dental Lounge	Cardiff	Wales	299		0	per treatment	Boutique kit	https://dentalloungecardiff.co.uk/private-fees/	2026-12	2026-12-12
+UK	checkup_new	Thornhill Dental Centre	Cardiff	Wales	75		0	per visit		https://www.thornhilldentalcentre.co.uk/prices-plans	2025-07-11	2026-12-12
+UK	checkup_regular	Thornhill Dental Centre	Cardiff	Wales	50		0	per visit		https://www.thornhilldentalcentre.co.uk/prices-plans	2025-07-11	2026-12-12
+UK	xray_small	Thornhill Dental Centre	Cardiff	Wales	10		1	per x-ray		https://www.thornhilldentalcentre.co.uk/prices-plans	2025-07-11	2026-12-12
+UK	hygienist	Thornhill Dental Centre	Cardiff	Wales	60		0	per visit	30 minutes	https://www.thornhilldentalcentre.co.uk/prices-plans	2025-07-11	2026-12-12
+UK	filling_white	Thornhill Dental Centre	Cardiff	Wales	75		1	per filling		https://www.thornhilldentalcentre.co.uk/prices-plans	2025-07-11	2026-12-12
+UK	extraction_simple	Thornhill Dental Centre	Cardiff	Wales	90		1	per tooth		https://www.thornhilldentalcentre.co.uk/prices-plans	2025-07-11	2026-12-12
+UK	extraction_surgical	Thornhill Dental Centre	Cardiff	Wales	150		1	per tooth		https://www.thornhilldentalcentre.co.uk/prices-plans	2025-07-11	2026-12-12
+UK	root_canal_front	Thornhill Dental Centre	Cardiff	Wales	300		1	per tooth		https://www.thornhilldentalcentre.co.uk/prices-plans	2025-07-11	2026-12-12
+UK	root_canal_molar	Thornhill Dental Centre	Cardiff	Wales	600		1	per tooth	page says posterior teeth	https://www.thornhilldentalcentre.co.uk/prices-plans	2025-07-11	2026-12-12
+UK	crown	Thornhill Dental Centre	Cardiff	Wales	500		1	per tooth	Emax, zirconia from 600, porcelain bonded from 400	https://www.thornhilldentalcentre.co.uk/prices-plans	2025-07-11	2026-12-12
+UK	bridge_unit	Thornhill Dental Centre	Cardiff	Wales	400		1	per unit		https://www.thornhilldentalcentre.co.uk/prices-plans	2025-07-11	2026-12-12
+UK	veneer_porcelain	Thornhill Dental Centre	Cardiff	Wales	500		1	per tooth		https://www.thornhilldentalcentre.co.uk/prices-plans	2025-07-11	2026-12-12
+UK	veneer_composite	Thornhill Dental Centre	Cardiff	Wales	400		1	per tooth		https://www.thornhilldentalcentre.co.uk/prices-plans	2025-07-11	2026-12-12
+UK	bonding	Thornhill Dental Centre	Cardiff	Wales	200		1	per tooth		https://www.thornhilldentalcentre.co.uk/prices-plans	2025-07-11	2026-12-12
+UK	whitening_home	Thornhill Dental Centre	Cardiff	Wales	250		0	per treatment		https://www.thornhilldentalcentre.co.uk/prices-plans	2025-07-11	2026-12-12
+UK	whitening_clinic	Thornhill Dental Centre	Cardiff	Wales	600		0	per treatment		https://www.thornhilldentalcentre.co.uk/prices-plans	2025-07-11	2026-12-12
+UK	implant_single	Thornhill Dental Centre	Cardiff	Wales	2750		1	per tooth	page does not say whether crown is included	https://www.thornhilldentalcentre.co.uk/prices-plans	2025-07-11	2026-12-12
+UK	checkup_new	Cranmore Excellence in Dentistry (Bupa)	Belfast	Northern Ireland	130		0	per visit		https://www.cosmeticdentistrybelfast.co.uk/dental-fees/	2025-01	2026-12-12
+UK	checkup_regular	Cranmore Excellence in Dentistry (Bupa)	Belfast	Northern Ireland	78		0	per visit		https://www.cosmeticdentistrybelfast.co.uk/dental-fees/	2025-01	2026-12-12
+UK	xray_small	Cranmore Excellence in Dentistry (Bupa)	Belfast	Northern Ireland	23		1	per x-ray		https://www.cosmeticdentistrybelfast.co.uk/dental-fees/	2025-01	2026-12-12
+UK	hygienist	Cranmore Excellence in Dentistry (Bupa)	Belfast	Northern Ireland	95		1	per visit		https://www.cosmeticdentistrybelfast.co.uk/dental-fees/	2025-01	2026-12-12
+UK	whitening_home	Cranmore Excellence in Dentistry (Bupa)	Belfast	Northern Ireland	395		1	per treatment		https://www.cosmeticdentistrybelfast.co.uk/dental-fees/	2025-01	2026-12-12
+UK	whitening_clinic	Cranmore Excellence in Dentistry (Bupa)	Belfast	Northern Ireland	400		1	per treatment		https://www.cosmeticdentistrybelfast.co.uk/dental-fees/	2025-01	2026-12-12
+UK	invisalign_full	Cranmore Excellence in Dentistry (Bupa)	Belfast	Northern Ireland	5400		1	not stated	package and arches not stated	https://www.cosmeticdentistrybelfast.co.uk/dental-fees/	2025-01	2026-12-12
+UK	bridge_unit	Cranmore Excellence in Dentistry (Bupa)	Belfast	Northern Ireland	903		1	per unit	ceramic bonded	https://www.cosmeticdentistrybelfast.co.uk/dental-fees/	2025-01	2026-12-12
+UK	implant_single	Cranmore Excellence in Dentistry (Bupa)	Belfast	Northern Ireland	2875		1	per tooth	page does not say whether crown is included	https://www.cosmeticdentistrybelfast.co.uk/dental-fees/	2025-01	2026-12-12
+UK	denture_full_arch	Cranmore Excellence in Dentistry (Bupa)	Belfast	Northern Ireland	1385		1	per arch	acrylic, page does not say whether one arch or both	https://www.cosmeticdentistrybelfast.co.uk/dental-fees/	2025-01	2026-12-12
+UK	denture_partial	Cranmore Excellence in Dentistry (Bupa)	Belfast	Northern Ireland	740		1	per denture	acrylic	https://www.cosmeticdentistrybelfast.co.uk/dental-fees/	2025-01	2026-12-12
+UK	root_canal_molar	Cranmore Excellence in Dentistry (Bupa)	Belfast	Northern Ireland	560		1	per tooth	page says back teeth	https://www.cosmeticdentistrybelfast.co.uk/dental-fees/	2025-01	2026-12-12
+UK	root_canal_front	Cranmore Excellence in Dentistry (Bupa)	Belfast	Northern Ireland	380		1	per tooth		https://www.cosmeticdentistrybelfast.co.uk/dental-fees/	2025-01	2026-12-12
+UK	crown	Cranmore Excellence in Dentistry (Bupa)	Belfast	Northern Ireland	783		1	per tooth	ceramic	https://www.cosmeticdentistrybelfast.co.uk/dental-fees/	2025-01	2026-12-12
+UK	filling_white	Cranmore Excellence in Dentistry (Bupa)	Belfast	Northern Ireland	150		1	per filling	small filling	https://www.cosmeticdentistrybelfast.co.uk/dental-fees/	2025-01	2026-12-12
+UK	extraction_surgical	Cranmore Excellence in Dentistry (Bupa)	Belfast	Northern Ireland	250		1	per tooth		https://www.cosmeticdentistrybelfast.co.uk/dental-fees/	2025-01	2026-12-12
+UK	extraction_simple	Cranmore Excellence in Dentistry (Bupa)	Belfast	Northern Ireland	160		1	per tooth		https://www.cosmeticdentistrybelfast.co.uk/dental-fees/	2025-01	2026-12-12
+UK	checkup_new	Bachelors Walk Dental & Implant Clinic	Lisburn	Northern Ireland	85		0	per visit	includes X-rays	https://www.bachelorswalk.co.uk/fees		2026-12-12
+UK	checkup_regular	Bachelors Walk Dental & Implant Clinic	Lisburn	Northern Ireland	55		0	per visit		https://www.bachelorswalk.co.uk/fees		2026-12-12
+UK	xray_small	Bachelors Walk Dental & Implant Clinic	Lisburn	Northern Ireland	15		1	per x-ray		https://www.bachelorswalk.co.uk/fees		2026-12-12
+UK	hygienist	Bachelors Walk Dental & Implant Clinic	Lisburn	Northern Ireland	80		1	per visit		https://www.bachelorswalk.co.uk/fees		2026-12-12
+UK	filling_white	Bachelors Walk Dental & Implant Clinic	Lisburn	Northern Ireland	90		1	per filling		https://www.bachelorswalk.co.uk/fees		2026-12-12
+UK	crown	Bachelors Walk Dental & Implant Clinic	Lisburn	Northern Ireland	650		1	per tooth	material not stated	https://www.bachelorswalk.co.uk/fees		2026-12-12
+UK	bridge_unit	Bachelors Walk Dental & Implant Clinic	Lisburn	Northern Ireland	600		1	per unit	page does not say per unit	https://www.bachelorswalk.co.uk/fees		2026-12-12
+UK	whitening_home	Bachelors Walk Dental & Implant Clinic	Lisburn	Northern Ireland	350		1	per treatment	home or clinic not stated	https://www.bachelorswalk.co.uk/fees		2026-12-12
+UK	implant_single	Bachelors Walk Dental & Implant Clinic	Lisburn	Northern Ireland	2500		1	per tooth	crown included	https://www.bachelorswalk.co.uk/fees		2026-12-12
+UK	bonding	Bachelors Walk Dental & Implant Clinic	Lisburn	Northern Ireland	200		1	per tooth		https://www.bachelorswalk.co.uk/fees		2026-12-12
+UK	checkup_new	The Dental Centre Belfast	Belfast	Northern Ireland	75		0	per visit		https://thedentalcentrebelfast.com/fees/		2026-12-12
+UK	hygienist	The Dental Centre Belfast	Belfast	Northern Ireland	85		0	per visit	includes Airflow	https://thedentalcentrebelfast.com/fees/		2026-12-12
+UK	filling_white	The Dental Centre Belfast	Belfast	Northern Ireland	105		1	per filling		https://thedentalcentrebelfast.com/fees/		2026-12-12
+UK	bonding	The Dental Centre Belfast	Belfast	Northern Ireland	325		0	per tooth	edge bonding	https://thedentalcentrebelfast.com/fees/		2026-12-12
+UK	veneer_composite	The Dental Centre Belfast	Belfast	Northern Ireland	365		0	per tooth		https://thedentalcentrebelfast.com/fees/		2026-12-12
+UK	veneer_porcelain	The Dental Centre Belfast	Belfast	Northern Ireland	695		0	per tooth		https://thedentalcentrebelfast.com/fees/		2026-12-12
+UK	crown	The Dental Centre Belfast	Belfast	Northern Ireland	695		0	per tooth	Emax or zirconia	https://thedentalcentrebelfast.com/fees/		2026-12-12
+UK	implant_single	The Dental Centre Belfast	Belfast	Northern Ireland	2700		1	per tooth	crown included, implant consultation 50	https://thedentalcentrebelfast.com/fees/		2026-12-12
+UK	invisalign_lite	The Dental Centre Belfast	Belfast	Northern Ireland	3450		0	per treatment	includes scans, X-rays, whitening and 3 sets of Vivera retainers	https://thedentalcentrebelfast.com/fees/		2026-12-12
+UK	invisalign_full	The Dental Centre Belfast	Belfast	Northern Ireland	4450		0	both arches	includes scans, X-rays, whitening and 3 sets of Vivera retainers	https://thedentalcentrebelfast.com/fees/		2026-12-12
+UK	checkup_new	Sandown Dental & Implant Clinic	Belfast	Northern Ireland	88		0	per visit	includes X-rays	https://www.sandowndental.com/dental-fees/	2026-09	2026-12-12
+UK	checkup_regular	Sandown Dental & Implant Clinic	Belfast	Northern Ireland	62		0	per visit	listed as dental consultation	https://www.sandowndental.com/dental-fees/	2026-09	2026-12-12
+UK	crown	Sandown Dental & Implant Clinic	Belfast	Northern Ireland	760		1	per tooth	material not stated	https://www.sandowndental.com/dental-fees/	2026-09	2026-12-12
+UK	bridge_unit	Sandown Dental & Implant Clinic	Belfast	Northern Ireland	760		1	per unit		https://www.sandowndental.com/dental-fees/	2026-09	2026-12-12
+UK	filling_white	Sandown Dental & Implant Clinic	Belfast	Northern Ireland	125		1	per filling		https://www.sandowndental.com/dental-fees/	2026-09	2026-12-12
+UK	hygienist	Sandown Dental & Implant Clinic	Belfast	Northern Ireland	88		0	per visit		https://www.sandowndental.com/dental-fees/	2026-09	2026-12-12
+UK	whitening_home	Sandown Dental & Implant Clinic	Belfast	Northern Ireland	370		0	per treatment		https://www.sandowndental.com/dental-fees/	2026-09	2026-12-12
+UK	bonding	Sandown Dental & Implant Clinic	Belfast	Northern Ireland	320		0	per tooth	page does not say per tooth	https://www.sandowndental.com/dental-fees/	2026-09	2026-12-12
+UK	invisalign_full	Sandown Dental & Implant Clinic	Belfast	Northern Ireland	4080	4745	0	both arches	two arches, one arch 2700 to 3335	https://www.sandowndental.com/dental-fees/	2026-09	2026-12-12
+UK	veneer_porcelain	Sandown Dental & Implant Clinic	Belfast	Northern Ireland	800		1	per tooth	material not stated	https://www.sandowndental.com/dental-fees/	2026-09	2026-12-12
+UK	checkup_new	Braden Dental Care	Belfast	Northern Ireland	85		0	per visit		https://www.bradendentalcare.co.uk/fees-finance/	2026-12	2026-12-12
+UK	checkup_regular	Braden Dental Care	Belfast	Northern Ireland	65		0	per visit		https://www.bradendentalcare.co.uk/fees-finance/	2026-12	2026-12-12
+UK	hygienist	Braden Dental Care	Belfast	Northern Ireland	90		1	per visit		https://www.bradendentalcare.co.uk/fees-finance/	2026-12	2026-12-12
+UK	veneer_porcelain	Braden Dental Care	Belfast	Northern Ireland	700		1	per tooth	material not stated	https://www.bradendentalcare.co.uk/fees-finance/	2026-12	2026-12-12
+UK	crown	Braden Dental Care	Belfast	Northern Ireland	739		1	per tooth	material not stated	https://www.bradendentalcare.co.uk/fees-finance/	2026-12	2026-12-12
+UK	bridge_unit	Braden Dental Care	Belfast	Northern Ireland	600		1	per unit		https://www.bradendentalcare.co.uk/fees-finance/	2026-12	2026-12-12
+UK	whitening_home	Braden Dental Care	Belfast	Northern Ireland	395		0	per treatment		https://www.bradendentalcare.co.uk/fees-finance/	2026-12	2026-12-12
+UK	filling_white	Braden Dental Care	Belfast	Northern Ireland	135		1	per filling		https://www.bradendentalcare.co.uk/fees-finance/	2026-12	2026-12-12
+UK	checkup_new	Morrison Dental Clinic	Belfast	Northern Ireland	85		0	per visit	includes 2 X-rays, 55 without	https://morrisondental.co.uk/fees/	2026-12-09	2026-12-12
+UK	checkup_regular	Morrison Dental Clinic	Belfast	Northern Ireland	52		0	per visit		https://morrisondental.co.uk/fees/	2026-12-09	2026-12-12
+UK	xray_small	Morrison Dental Clinic	Belfast	Northern Ireland	15		0	per x-ray		https://morrisondental.co.uk/fees/	2026-12-09	2026-12-12
+UK	hygienist	Morrison Dental Clinic	Belfast	Northern Ireland	75		0	per visit		https://morrisondental.co.uk/fees/	2026-12-09	2026-12-12
+UK	filling_white	Morrison Dental Clinic	Belfast	Northern Ireland	105		0	per filling	1 surface	https://morrisondental.co.uk/fees/	2026-12-09	2026-12-12
+UK	crown	Morrison Dental Clinic	Belfast	Northern Ireland	600		0	per tooth	standard, multi-layer porcelain 680	https://morrisondental.co.uk/fees/	2026-12-09	2026-12-12
+UK	implant_single	Morrison Dental Clinic	Belfast	Northern Ireland	2600		0	per tooth	crown included, guided placement	https://morrisondental.co.uk/fees/	2026-12-09	2026-12-12
+UK	veneer_porcelain	Morrison Dental Clinic	Belfast	Northern Ireland	680		0	per tooth		https://morrisondental.co.uk/fees/	2026-12-09	2026-12-12
+UK	veneer_composite	Morrison Dental Clinic	Belfast	Northern Ireland	300		0	per tooth		https://morrisondental.co.uk/fees/	2026-12-09	2026-12-12
+UK	bonding	Morrison Dental Clinic	Belfast	Northern Ireland	200		0	per tooth	edge bonding	https://morrisondental.co.uk/fees/	2026-12-09	2026-12-12
+UK	whitening_home	Morrison Dental Clinic	Belfast	Northern Ireland	375		0	per treatment	home or clinic not stated, temporary offer 295 also shown	https://morrisondental.co.uk/fees/	2026-12-09	2026-12-12
+UK	invisalign_full	Morrison Dental Clinic	Belfast	Northern Ireland	3500	4500	0	both arches	package not stated, retainer 100 per arch listed separately	https://morrisondental.co.uk/fees/	2026-12-09	2026-12-12
+UK	denture_full_arch	Morrison Dental Clinic	Belfast	Northern Ireland	625		0	per arch	1250 for both arches, halved as on the page	https://morrisondental.co.uk/fees/	2026-12-09	2026-12-12
+UK	denture_partial	Morrison Dental Clinic	Belfast	Northern Ireland	625		0	per denture	1 to 3 teeth	https://morrisondental.co.uk/fees/	2026-12-09	2026-12-12
+UK	root_canal_front	Morrison Dental Clinic	Belfast	Northern Ireland	315		0	per tooth	includes X-rays, canine 367	https://morrisondental.co.uk/fees/	2026-12-09	2026-12-12
+UK	root_canal_premolar	Morrison Dental Clinic	Belfast	Northern Ireland	420		0	per tooth	includes X-rays	https://morrisondental.co.uk/fees/	2026-12-09	2026-12-12
+UK	root_canal_molar	Morrison Dental Clinic	Belfast	Northern Ireland	525		0	per tooth	includes X-rays	https://morrisondental.co.uk/fees/	2026-12-09	2026-12-12
+UK	bridge_unit	Morrison Dental Clinic	Belfast	Northern Ireland	550	675	0	per unit		https://morrisondental.co.uk/fees/	2026-12-09	2026-12-12
+UK	extraction_simple	Morrison Dental Clinic	Belfast	Northern Ireland	110	180	0	per tooth	depending on complexity	https://morrisondental.co.uk/fees/	2026-12-09	2026-12-12
+UK	extraction_surgical	Morrison Dental Clinic	Belfast	Northern Ireland	250		0	per tooth	same price for impacted wisdom tooth	https://morrisondental.co.uk/fees/	2026-12-09	2026-12-12
+UK	wisdom_tooth	Morrison Dental Clinic	Belfast	Northern Ireland	250		0	per tooth	impacted or surgical	https://morrisondental.co.uk/fees/	2026-12-09	2026-12-12
+UK	braces_metal	Mulgrew Orthodontics	Derry-Londonderry	Northern Ireland	2600		1	both arches	consultation 90, retainers 70 each	https://mulgreworthodontics.co.uk/cost-of-braces/		2026-12-12
+UK	invisalign_lite	Mulgrew Orthodontics	Derry-Londonderry	Northern Ireland	2200		1	single arch	consultation 90, retainers 70 each	https://mulgreworthodontics.co.uk/cost-of-braces/		2026-12-12
+UK	invisalign_full	Mulgrew Orthodontics	Derry-Londonderry	Northern Ireland	3800		1	both arches	consultation 90, retainers 70 each	https://mulgreworthodontics.co.uk/cost-of-braces/		2026-12-12
+UK	checkup_regular	Lodge Causeway Dental Centre	Bristol	South West	50		0	per visit	page does not say new or existing patient	https://lodgecausewaydentalcentre.com/our-prices/		2026-12-12
+UK	hygienist	Lodge Causeway Dental Centre	Bristol	South West	69		0	per visit		https://lodgecausewaydentalcentre.com/our-prices/		2026-12-12
+UK	extraction_simple	Lodge Causeway Dental Centre	Bristol	South West	245		0	per tooth		https://lodgecausewaydentalcentre.com/our-prices/		2026-12-12
+UK	filling_white	Lodge Causeway Dental Centre	Bristol	South West	95		1	per filling		https://lodgecausewaydentalcentre.com/our-prices/		2026-12-12
+UK	crown	Lodge Causeway Dental Centre	Bristol	South West	545		1	per tooth	zirconia, porcelain bonded from 485	https://lodgecausewaydentalcentre.com/our-prices/		2026-12-12
+UK	veneer_porcelain	Lodge Causeway Dental Centre	Bristol	South West	550		1	per tooth	material not stated	https://lodgecausewaydentalcentre.com/our-prices/		2026-12-12
+UK	bonding	Lodge Causeway Dental Centre	Bristol	South West	350		1	per tooth		https://lodgecausewaydentalcentre.com/our-prices/		2026-12-12
+UK	implant_single	Lodge Causeway Dental Centre	Bristol	South West	3300		1	per tooth	our sum of two listed prices: fixture 1500 + crown 1800	https://lodgecausewaydentalcentre.com/our-prices/		2026-12-12
+UK	invisalign_full	Lodge Causeway Dental Centre	Bristol	South West	2500		1	both arches	package not stated	https://lodgecausewaydentalcentre.com/our-prices/		2026-12-12
+UK	whitening_clinic	Lodge Causeway Dental Centre	Bristol	South West	700		0	per treatment		https://lodgecausewaydentalcentre.com/our-prices/		2026-12-12
+UK	whitening_home	Lodge Causeway Dental Centre	Bristol	South West	400		0	per treatment		https://lodgecausewaydentalcentre.com/our-prices/		2026-12-12
+UK	denture_full_arch	Lodge Causeway Dental Centre	Bristol	South West	500		1	per arch	page does not say full or partial	https://lodgecausewaydentalcentre.com/our-prices/		2026-12-12
+UK	checkup_new	Bristol Dental Suite	Bristol	South West	100		0	per visit		https://www.bristoldentalsuite.co.uk/fees/	2026-12-09	2026-12-12
+UK	checkup_regular	Bristol Dental Suite	Bristol	South West	65		0	per visit		https://www.bristoldentalsuite.co.uk/fees/	2026-12-09	2026-12-12
+UK	filling_white	Bristol Dental Suite	Bristol	South West	175		1	per filling		https://www.bristoldentalsuite.co.uk/fees/	2026-12-09	2026-12-12
+UK	crown	Bristol Dental Suite	Bristol	South West	895		1	per tooth	material not stated	https://www.bristoldentalsuite.co.uk/fees/	2026-12-09	2026-12-12
+UK	extraction_simple	Bristol Dental Suite	Bristol	South West	175		1	per tooth		https://www.bristoldentalsuite.co.uk/fees/	2026-12-09	2026-12-12
+UK	extraction_surgical	Bristol Dental Suite	Bristol	South West	350		1	per tooth		https://www.bristoldentalsuite.co.uk/fees/	2026-12-09	2026-12-12
+UK	bridge_unit	Bristol Dental Suite	Bristol	South West	895		1	per unit		https://www.bristoldentalsuite.co.uk/fees/	2026-12-09	2026-12-12
+UK	denture_partial	Bristol Dental Suite	Bristol	South West	695		1	per denture	acrylic, page does not say full or partial	https://www.bristoldentalsuite.co.uk/fees/	2026-12-09	2026-12-12
+UK	hygienist	Bristol Dental Suite	Bristol	South West	80		0	per visit		https://www.bristoldentalsuite.co.uk/fees/	2026-12-09	2026-12-12
+UK	whitening_home	Bristol Dental Suite	Bristol	South West	450		0	per treatment		https://www.bristoldentalsuite.co.uk/fees/	2026-12-09	2026-12-12
+UK	bonding	Bristol Dental Suite	Bristol	South West	350		1	per tooth	page does not say per tooth	https://www.bristoldentalsuite.co.uk/fees/	2026-12-09	2026-12-12
+UK	veneer_porcelain	Bristol Dental Suite	Bristol	South West	895		1	per tooth		https://www.bristoldentalsuite.co.uk/fees/	2026-12-09	2026-12-12
+UK	braces_ceramic	Bristol Dental Suite	Bristol	South West	3995		1	both arches	arches not stated	https://www.bristoldentalsuite.co.uk/fees/	2026-12-09	2026-12-12
+UK	checkup_new	Oakfield Dental	Bristol	South West	105		0	per visit	includes necessary X-rays	https://www.oakfielddental.co.uk/dental-prices-clifton-bristol/	2026-12-10	2026-12-12
+UK	checkup_regular	Oakfield Dental	Bristol	South West	69		0	per visit		https://www.oakfielddental.co.uk/dental-prices-clifton-bristol/	2026-12-10	2026-12-12
+UK	xray_small	Oakfield Dental	Bristol	South West	18		0	per x-ray		https://www.oakfielddental.co.uk/dental-prices-clifton-bristol/	2026-12-10	2026-12-12
+UK	filling_white	Oakfield Dental	Bristol	South West	225	350	1	per filling	page shows from 225 to 350 depending on size	https://www.oakfielddental.co.uk/dental-prices-clifton-bristol/	2026-12-10	2026-12-12
+UK	crown	Oakfield Dental	Bristol	South West	950		1	per tooth	material not stated	https://www.oakfielddental.co.uk/dental-prices-clifton-bristol/	2026-12-10	2026-12-12
+UK	veneer_porcelain	Oakfield Dental	Bristol	South West	920		1	per tooth	ceramic	https://www.oakfielddental.co.uk/dental-prices-clifton-bristol/	2026-12-10	2026-12-12
+UK	extraction_simple	Oakfield Dental	Bristol	South West	230		1	per tooth		https://www.oakfielddental.co.uk/dental-prices-clifton-bristol/	2026-12-10	2026-12-12
+UK	extraction_surgical	Oakfield Dental	Bristol	South West	275		1	per tooth		https://www.oakfielddental.co.uk/dental-prices-clifton-bristol/	2026-12-10	2026-12-12
+UK	wisdom_tooth	Oakfield Dental	Bristol	South West	475		1	per tooth	impacted, local anaesthetic only	https://www.oakfielddental.co.uk/dental-prices-clifton-bristol/	2026-12-10	2026-12-12
+UK	root_canal_front	Oakfield Dental	Bristol	South West	595		1	per tooth	general dentist, specialist from 1250	https://www.oakfielddental.co.uk/dental-prices-clifton-bristol/	2026-12-10	2026-12-12
+UK	root_canal_premolar	Oakfield Dental	Bristol	South West	595		1	per tooth	general dentist, specialist from 1250	https://www.oakfielddental.co.uk/dental-prices-clifton-bristol/	2026-12-10	2026-12-12
+UK	root_canal_molar	Oakfield Dental	Bristol	South West	795		1	per tooth	general dentist, specialist from 1250	https://www.oakfielddental.co.uk/dental-prices-clifton-bristol/	2026-12-10	2026-12-12
+UK	hygienist	Oakfield Dental	Bristol	South West	80		0	per visit	30 minutes, without Airflow	https://www.oakfielddental.co.uk/dental-prices-clifton-bristol/	2026-12-10	2026-12-12
+UK	denture_partial	Oakfield Dental	Bristol	South West	985		1	per denture	acrylic	https://www.oakfielddental.co.uk/dental-prices-clifton-bristol/	2026-12-10	2026-12-12
+UK	denture_full_arch	Oakfield Dental	Bristol	South West	1300		1	per arch	acrylic	https://www.oakfielddental.co.uk/dental-prices-clifton-bristol/	2026-12-10	2026-12-12
+UK	whitening_home	Oakfield Dental	Bristol	South West	399		0	per treatment		https://www.oakfielddental.co.uk/dental-prices-clifton-bristol/	2026-12-10	2026-12-12
+UK	implant_single	Oakfield Dental	Bristol	South West	3000		1	per tooth	crown included, CBCT, grafts and consultation listed separately	https://www.oakfielddental.co.uk/dental-prices-clifton-bristol/	2026-12-10	2026-12-12
+UK	implant_all_on_4	Oakfield Dental	Bristol	South West	18000		1	per arch	depends on final material, page does not say per arch	https://www.oakfielddental.co.uk/dental-prices-clifton-bristol/	2026-12-10	2026-12-12
+UK	bonding	Oakfield Dental	Bristol	South West	350		0	per tooth		https://www.oakfielddental.co.uk/dental-prices-clifton-bristol/	2026-12-10	2026-12-12
+UK	checkup_new	BST Dental Care	Birmingham	West Midlands	91		0	per visit		https://www.bstdental.co.uk/private-fees.html		2026-12-12
+UK	checkup_regular	BST Dental Care	Birmingham	West Midlands	66		0	per visit	includes 2 routine X-rays	https://www.bstdental.co.uk/private-fees.html		2026-12-12
+UK	hygienist	BST Dental Care	Birmingham	West Midlands	103		0	per visit	30 minutes	https://www.bstdental.co.uk/private-fees.html		2026-12-12
+UK	xray_small	BST Dental Care	Birmingham	West Midlands	18		0	per x-ray		https://www.bstdental.co.uk/private-fees.html		2026-12-12
+UK	filling_white	BST Dental Care	Birmingham	West Midlands	245		0	per filling	1 surface	https://www.bstdental.co.uk/private-fees.html		2026-12-12
+UK	crown	BST Dental Care	Birmingham	West Midlands	1052		0	per tooth	Emax, bonded crown 827	https://www.bstdental.co.uk/private-fees.html		2026-12-12
+UK	root_canal_front	BST Dental Care	Birmingham	West Midlands	550		1	per tooth		https://www.bstdental.co.uk/private-fees.html		2026-12-12
+UK	root_canal_premolar	BST Dental Care	Birmingham	West Midlands	620		1	per tooth		https://www.bstdental.co.uk/private-fees.html		2026-12-12
+UK	root_canal_molar	BST Dental Care	Birmingham	West Midlands	720		1	per tooth		https://www.bstdental.co.uk/private-fees.html		2026-12-12
+UK	extraction_simple	BST Dental Care	Birmingham	West Midlands	123		1	per tooth		https://www.bstdental.co.uk/private-fees.html		2026-12-12
+UK	wisdom_tooth	BST Dental Care	Birmingham	West Midlands	246		1	per tooth		https://www.bstdental.co.uk/private-fees.html		2026-12-12
+UK	braces_metal	BST Dental Care	Birmingham	West Midlands	2646		1	both arches	bracket type and arches not stated, consultation 100	https://www.bstdental.co.uk/private-fees.html		2026-12-12
+UK	invisalign_full	BST Dental Care	Birmingham	West Midlands	4300		1	not stated	package and arches not stated, consultation 100	https://www.bstdental.co.uk/private-fees.html		2026-12-12
+UK	veneer_porcelain	BST Dental Care	Birmingham	West Midlands	927		1	per tooth	Emax from 1045	https://www.bstdental.co.uk/private-fees.html		2026-12-12
+UK	denture_partial	BST Dental Care	Birmingham	West Midlands	1125		1	per denture	acrylic	https://www.bstdental.co.uk/private-fees.html		2026-12-12
+UK	denture_full_arch	BST Dental Care	Birmingham	West Midlands	1125		1	per arch	acrylic, page does not say whether one arch or both	https://www.bstdental.co.uk/private-fees.html		2026-12-12
+UK	implant_single	BST Dental Care	Birmingham	West Midlands	2756		1	per tooth	page does not say whether crown is included, consultation 122	https://www.bstdental.co.uk/private-fees.html		2026-12-12
+UK	whitening_home	BST Dental Care	Birmingham	West Midlands	492		1	per treatment	Optident, home or clinic not stated	https://www.bstdental.co.uk/private-fees.html		2026-12-12
+UK	checkup_new	St John's Dental Practice	Birmingham	West Midlands	75		1	per visit	includes X-rays	https://www.stjohnsdentalpractice.com/fees	2025-04	2026-12-12
+UK	checkup_regular	St John's Dental Practice	Birmingham	West Midlands	49		0	per visit		https://www.stjohnsdentalpractice.com/fees	2025-04	2026-12-12
+UK	xray_small	St John's Dental Practice	Birmingham	West Midlands	15		0	per x-ray		https://www.stjohnsdentalpractice.com/fees	2025-04	2026-12-12
+UK	hygienist	St John's Dental Practice	Birmingham	West Midlands	72		0	per visit	30 minutes	https://www.stjohnsdentalpractice.com/fees	2025-04	2026-12-12
+UK	filling_white	St John's Dental Practice	Birmingham	West Midlands	145		1	per filling		https://www.stjohnsdentalpractice.com/fees	2025-04	2026-12-12
+UK	crown	St John's Dental Practice	Birmingham	West Midlands	750		1	per tooth	Emax	https://www.stjohnsdentalpractice.com/fees	2025-04	2026-12-12
+UK	bridge_unit	St John's Dental Practice	Birmingham	West Midlands	595		1	per unit		https://www.stjohnsdentalpractice.com/fees	2025-04	2026-12-12
+UK	veneer_porcelain	St John's Dental Practice	Birmingham	West Midlands	620		1	per tooth	material not stated	https://www.stjohnsdentalpractice.com/fees	2025-04	2026-12-12
+UK	denture_partial	St John's Dental Practice	Birmingham	West Midlands	450		1	per denture	acrylic	https://www.stjohnsdentalpractice.com/fees	2025-04	2026-12-12
+UK	denture_full_arch	St John's Dental Practice	Birmingham	West Midlands	600		1	per arch	acrylic	https://www.stjohnsdentalpractice.com/fees	2025-04	2026-12-12
+UK	root_canal_front	St John's Dental Practice	Birmingham	West Midlands	395		1	per tooth		https://www.stjohnsdentalpractice.com/fees	2025-04	2026-12-12
+UK	root_canal_premolar	St John's Dental Practice	Birmingham	West Midlands	395		1	per tooth		https://www.stjohnsdentalpractice.com/fees	2025-04	2026-12-12
+UK	root_canal_molar	St John's Dental Practice	Birmingham	West Midlands	495		1	per tooth		https://www.stjohnsdentalpractice.com/fees	2025-04	2026-12-12
+UK	whitening_home	St John's Dental Practice	Birmingham	West Midlands	295		1	per treatment	home or clinic not stated	https://www.stjohnsdentalpractice.com/fees	2025-04	2026-12-12
+UK	checkup_new	Harborne Dental Practice	Birmingham	West Midlands	100		0	per visit		https://www.harbornedental.co.uk/fees-plans/fees	2026-10	2026-12-12
+UK	checkup_regular	Harborne Dental Practice	Birmingham	West Midlands	65		0	per visit		https://www.harbornedental.co.uk/fees-plans/fees	2026-10	2026-12-12
+UK	xray_small	Harborne Dental Practice	Birmingham	West Midlands	19		0	per x-ray		https://www.harbornedental.co.uk/fees-plans/fees	2026-10	2026-12-12
+UK	hygienist	Harborne Dental Practice	Birmingham	West Midlands	94		0	per visit		https://www.harbornedental.co.uk/fees-plans/fees	2026-10	2026-12-12
+UK	whitening_home	Harborne Dental Practice	Birmingham	West Midlands	435		0	per treatment		https://www.harbornedental.co.uk/fees-plans/fees	2026-10	2026-12-12
+UK	filling_white	Harborne Dental Practice	Birmingham	West Midlands	134		1	per filling		https://www.harbornedental.co.uk/fees-plans/fees	2026-10	2026-12-12
+UK	bonding	Harborne Dental Practice	Birmingham	West Midlands	225		1	per tooth		https://www.harbornedental.co.uk/fees-plans/fees	2026-10	2026-12-12
+UK	veneer_porcelain	Harborne Dental Practice	Birmingham	West Midlands	783		0	per tooth	material not stated	https://www.harbornedental.co.uk/fees-plans/fees	2026-10	2026-12-12
+UK	crown	Harborne Dental Practice	Birmingham	West Midlands	856		0	per tooth	material not stated	https://www.harbornedental.co.uk/fees-plans/fees	2026-10	2026-12-12
+UK	bridge_unit	Harborne Dental Practice	Birmingham	West Midlands	730		1	per unit	page does not say per unit	https://www.harbornedental.co.uk/fees-plans/fees	2026-10	2026-12-12
+UK	extraction_simple	Harborne Dental Practice	Birmingham	West Midlands	150		1	per tooth		https://www.harbornedental.co.uk/fees-plans/fees	2026-10	2026-12-12
+UK	implant_single	Harborne Dental Practice	Birmingham	West Midlands	2950		0	per tooth	page does not say whether crown is included, consultation 189	https://www.harbornedental.co.uk/fees-plans/fees	2026-10	2026-12-12
+UK	checkup_new	Walmsley Dental	Manchester (Droylsden)	North West	75		0	per visit	includes X-rays if required	https://walmsleydental.com/fees/	2026	2026-12-12
+UK	checkup_regular	Walmsley Dental	Manchester (Droylsden)	North West	55		0	per visit	includes X-rays if required	https://walmsleydental.com/fees/	2026	2026-12-12
+UK	hygienist	Walmsley Dental	Manchester (Droylsden)	North West	85		0	per visit	maintenance visit 55	https://walmsleydental.com/fees/	2026	2026-12-12
+UK	filling_white	Walmsley Dental	Manchester (Droylsden)	North West	150		1	per filling		https://walmsleydental.com/fees/	2026	2026-12-12
+UK	crown	Walmsley Dental	Manchester (Droylsden)	North West	750		1	per tooth	material not stated	https://walmsleydental.com/fees/	2026	2026-12-12
+UK	extraction_simple	Walmsley Dental	Manchester (Droylsden)	North West	150		1	per tooth		https://walmsleydental.com/fees/	2026	2026-12-12
+UK	extraction_surgical	Walmsley Dental	Manchester (Droylsden)	North West	250		1	per tooth		https://walmsleydental.com/fees/	2026	2026-12-12
+UK	denture_partial	Walmsley Dental	Manchester (Droylsden)	North West	850		1	per denture	acrylic	https://walmsleydental.com/fees/	2026	2026-12-12
+UK	denture_full_arch	Walmsley Dental	Manchester (Droylsden)	North West	1250		1	per arch	acrylic, page does not say whether one arch or both	https://walmsleydental.com/fees/	2026	2026-12-12
+UK	whitening_home	Walmsley Dental	Manchester (Droylsden)	North West	350		0	per treatment	Boutique home whitening	https://walmsleydental.com/fees/	2026	2026-12-12
+UK	veneer_composite	Walmsley Dental	Manchester (Droylsden)	North West	350		1	per tooth	listed as composite bonding, edge bonding listed separately	https://walmsleydental.com/fees/	2026	2026-12-12
+UK	bonding	Walmsley Dental	Manchester (Droylsden)	North West	300		1	per tooth	edge bonding	https://walmsleydental.com/fees/	2026	2026-12-12
+UK	veneer_porcelain	Walmsley Dental	Manchester (Droylsden)	North West	750		1	per tooth		https://walmsleydental.com/fees/	2026	2026-12-12
+UK	braces_ceramic	Walmsley Dental	Manchester (Droylsden)	North West	4000		1	both arches	adult tooth-coloured fixed braces	https://walmsleydental.com/fees/	2026	2026-12-12
+UK	braces_metal	Walmsley Dental	Manchester (Droylsden)	North West	3500		1	both arches	adult	https://walmsleydental.com/fees/	2026	2026-12-12
+UK	implant_single	Walmsley Dental	Manchester (Droylsden)	North West	2750		1	per tooth	crown included, CBCT for planning listed at 300	https://walmsleydental.com/fees/	2026	2026-12-12
+UK	implant_all_on_4	Walmsley Dental	Manchester (Droylsden)	North West	10000		1	per arch		https://walmsleydental.com/fees/	2026	2026-12-12
+UK	braces_metal	Braceplace Orthodontics	London	London	3500		1	both arches	adult, includes removable retainers and 12 months supervision	https://www.braceplace.co.uk/about/fees/	2026-12-04	2026-12-12
+UK	braces_ceramic	Braceplace Orthodontics	London	London	4000		1	both arches	adult, includes removable retainers and 12 months supervision	https://www.braceplace.co.uk/about/fees/	2026-12-04	2026-12-12
+UK	invisalign_lite	Braceplace Orthodontics	London	London	2750		1	single arch	includes removable retainers and 12 months supervision, dual arch from 3750	https://www.braceplace.co.uk/about/fees/	2026-12-04	2026-12-12
+UK	invisalign_full	Braceplace Orthodontics	London	London	4750		1	both arches	includes removable retainers and 12 months supervision	https://www.braceplace.co.uk/about/fees/	2026-12-04	2026-12-12
+UK	invisalign_full	Orthosmile	London	London	3800		1	not stated	includes X-rays, scan, visits and retainers, arches not stated	https://www.orthosmile.co.uk/costs		2026-12-12
+UK	invisalign_lite	Orthosmile	London	London	2500		1	per treatment	includes X-rays, scan, visits and retainers	https://www.orthosmile.co.uk/costs		2026-12-12
+UK	braces_metal	Orthosmile	London	London	1990	4000	1	both arches	includes X-rays, scan, visits and retainers, arches not stated	https://www.orthosmile.co.uk/costs		2026-12-12
+UK	braces_ceramic	Orthosmile	London	London	2490	4500	1	both arches	includes X-rays, scan, visits and retainers, arches not stated	https://www.orthosmile.co.uk/costs		2026-12-12
+UK	checkup_regular	Dental Clinic London	London	London	95		0	per visit	new patient offer 30 also shown	https://www.dentalclinic.london/fee-guide		2026-12-12
+UK	xray_small	Dental Clinic London	London	London	20		0	per x-ray		https://www.dentalclinic.london/fee-guide		2026-12-12
+UK	hygienist	Dental Clinic London	London	London	89		0	per visit		https://www.dentalclinic.london/fee-guide		2026-12-12
+UK	filling_white	Dental Clinic London	London	London	185		1	per filling		https://www.dentalclinic.london/fee-guide		2026-12-12
+UK	bonding	Dental Clinic London	London	London	395		1	per tooth	page does not say per tooth	https://www.dentalclinic.london/fee-guide		2026-12-12
+UK	veneer_composite	Dental Clinic London	London	London	595		1	per tooth		https://www.dentalclinic.london/fee-guide		2026-12-12
+UK	veneer_porcelain	Dental Clinic London	London	London	1095		1	per tooth		https://www.dentalclinic.london/fee-guide		2026-12-12
+UK	crown	Dental Clinic London	London	London	995		1	per tooth	material not stated	https://www.dentalclinic.london/fee-guide		2026-12-12
+UK	bridge_unit	Dental Clinic London	London	London	995		1	per unit		https://www.dentalclinic.london/fee-guide		2026-12-12
+UK	implant_single	Dental Clinic London	London	London	2950		1	per tooth	crown included	https://www.dentalclinic.london/fee-guide		2026-12-12
+UK	root_canal_front	Dental Clinic London	London	London	695		1	per tooth		https://www.dentalclinic.london/fee-guide		2026-12-12
+UK	root_canal_molar	Dental Clinic London	London	London	895		1	per tooth		https://www.dentalclinic.london/fee-guide		2026-12-12
+UK	denture_partial	Dental Clinic London	London	London	795		1	per denture	acrylic	https://www.dentalclinic.london/fee-guide		2026-12-12
+UK	denture_full_arch	Dental Clinic London	London	London	1095		1	per arch	acrylic, page does not say whether one arch or both	https://www.dentalclinic.london/fee-guide		2026-12-12
+UK	extraction_simple	Dental Clinic London	London	London	250		1	per tooth		https://www.dentalclinic.london/fee-guide		2026-12-12
+UK	extraction_surgical	Dental Clinic London	London	London	650		1	per tooth	complicated extraction from 450	https://www.dentalclinic.london/fee-guide		2026-12-12
+UK	xray_small	London City Smiles	London	London	15		1	per x-ray	column headed cost (from)	https://www.londoncitysmiles.com/treatment-fees/	2026-12	2026-12-12
+UK	hygienist	London City Smiles	London	London	75		1	per visit	column headed cost (from), new patients 90	https://www.londoncitysmiles.com/treatment-fees/	2026-12	2026-12-12
+UK	checkup_new	London City Smiles	London	London	105		1	per visit	includes 2 small X-rays, temporary offer 75 until 31 January 2027	https://www.londoncitysmiles.com/treatment-fees/	2026-12	2026-12-12
+UK	checkup_regular	London City Smiles	London	London	105		1	per visit	includes 2 small X-rays, temporary offer 75 until 31 January 2027	https://www.londoncitysmiles.com/treatment-fees/	2026-12	2026-12-12
+UK	extraction_simple	London City Smiles	London	London	200		1	per tooth	column headed cost (from)	https://www.londoncitysmiles.com/treatment-fees/	2026-12	2026-12-12
+UK	extraction_surgical	London City Smiles	London	London	350		1	per tooth	column headed cost (from)	https://www.londoncitysmiles.com/treatment-fees/	2026-12	2026-12-12
+UK	wisdom_tooth	London City Smiles	London	London	450		1	per tooth	column headed cost (from)	https://www.londoncitysmiles.com/treatment-fees/	2026-12	2026-12-12
+UK	filling_white	London City Smiles	London	London	200		1	per filling	column headed cost (from)	https://www.londoncitysmiles.com/treatment-fees/	2026-12	2026-12-12
+UK	crown	London City Smiles	London	London	1050		1	per tooth	zirconia or Emax, porcelain fused to metal 850	https://www.londoncitysmiles.com/treatment-fees/	2026-12	2026-12-12
+UK	whitening_clinic	London City Smiles	London	London	615		1	per treatment	Philips Zoom, special offer 550	https://www.londoncitysmiles.com/treatment-fees/	2026-12	2026-12-12
+UK	whitening_home	London City Smiles	London	London	450		1	per treatment	includes trays	https://www.londoncitysmiles.com/treatment-fees/	2026-12	2026-12-12
+UK	bonding	London City Smiles	London	London	400		1	per tooth	column headed cost (from)	https://www.londoncitysmiles.com/treatment-fees/	2026-12	2026-12-12
+UK	veneer_composite	London City Smiles	London	London	450		1	per tooth	column headed cost (from)	https://www.londoncitysmiles.com/treatment-fees/	2026-12	2026-12-12
+UK	veneer_porcelain	London City Smiles	London	London	1050		1	per tooth	column headed cost (from)	https://www.londoncitysmiles.com/treatment-fees/	2026-12	2026-12-12
+UK	invisalign_full	London City Smiles	London	London	4900		1	both arches	temporary offer 3995 until 31 January 2027	https://www.londoncitysmiles.com/treatment-fees/	2026-12	2026-12-12
+UK	braces_metal	London City Smiles	London	London	5250		1	both arches	consultation with orthodontist 100	https://www.londoncitysmiles.com/treatment-fees/	2026-12	2026-12-12
+UK	braces_ceramic	London City Smiles	London	London	5250		1	both arches	consultation with orthodontist 100	https://www.londoncitysmiles.com/treatment-fees/	2026-12	2026-12-12
+UK	implant_single	London City Smiles	London	London	2500		1	per tooth	page does not say whether crown is included	https://www.londoncitysmiles.com/treatment-fees/	2026-12	2026-12-12
+UK	implant_all_on_4	London City Smiles	London	London	15000		1	per arch	temporary offer 12000 until 31 January 2027, page does not say per arch	https://www.londoncitysmiles.com/treatment-fees/	2026-12	2026-12-12
+UK	root_canal_front	London City Smiles	London	London	900		1	per tooth	consultation 150	https://www.londoncitysmiles.com/treatment-fees/	2026-12	2026-12-12
+UK	root_canal_premolar	London City Smiles	London	London	1000		1	per tooth	consultation 150	https://www.londoncitysmiles.com/treatment-fees/	2026-12	2026-12-12
+UK	root_canal_molar	London City Smiles	London	London	1100		1	per tooth	consultation 150	https://www.londoncitysmiles.com/treatment-fees/	2026-12	2026-12-12
+UK	checkup_new	Harley Street Dental Studio	London	London	150		0	per visit	includes X-rays and treatment planning	https://harleystreetdentalstudio.com/html/fees.html	2026-12	2026-12-12
+UK	hygienist	Harley Street Dental Studio	London	London	140		1	per visit		https://harleystreetdentalstudio.com/html/fees.html	2026-12	2026-12-12
+UK	whitening_home	Harley Street Dental Studio	London	London	495		0	per treatment		https://harleystreetdentalstudio.com/html/fees.html	2026-12	2026-12-12
+UK	filling_white	Harley Street Dental Studio	London	London	375		1	per filling		https://harleystreetdentalstudio.com/html/fees.html	2026-12	2026-12-12
+UK	bonding	Harley Street Dental Studio	London	London	550		1	per tooth	front teeth	https://harleystreetdentalstudio.com/html/fees.html	2026-12	2026-12-12
+UK	crown	Harley Street Dental Studio	London	London	1400		1	per tooth	all ceramic, price for 4 teeth or more	https://harleystreetdentalstudio.com/html/fees.html	2026-12	2026-12-12
+UK	veneer_porcelain	Harley Street Dental Studio	London	London	1400		1	per tooth	price for 4 teeth or more	https://harleystreetdentalstudio.com/html/fees.html	2026-12	2026-12-12
+UK	extraction_simple	Harley Street Dental Studio	London	London	450		1	per tooth		https://harleystreetdentalstudio.com/html/fees.html	2026-12	2026-12-12
+UK	invisalign_lite	Harley Street Dental Studio	London	London	3250		0	per treatment		https://harleystreetdentalstudio.com/html/fees.html	2026-12	2026-12-12
+UK	invisalign_full	Harley Street Dental Studio	London	London	4250		0	both arches	retainers 350 per jaw listed separately	https://harleystreetdentalstudio.com/html/fees.html	2026-12	2026-12-12
+UK	braces_metal	Harley Street Dental Studio	London	London	6550		1	both arches	includes retainers	https://harleystreetdentalstudio.com/html/fees.html	2026-12	2026-12-12
+UK	braces_ceramic	Harley Street Dental Studio	London	London	7550		1	both arches	includes retainers	https://harleystreetdentalstudio.com/html/fees.html	2026-12	2026-12-12
+UK	implant_single	Harley Street Dental Studio	London	London	3790		1	per tooth	our sum of two listed prices: implant 1895 + crown from 1895, the page finance table also shows 3790	https://harleystreetdentalstudio.com/html/fees.html	2026-12	2026-12-12
+UK	implant_all_on_4	Harley Street Dental Studio	London	London	14000		1	per arch		https://harleystreetdentalstudio.com/html/fees.html	2026-12	2026-12-12
+UK	xray_small	Bayswater Dental Clinic	London	London	20		0	per x-ray		https://www.bayswaterdental.co.uk/dental-fees-and-finance-options/dental-fees-london		2026-12-12
+UK	hygienist	Bayswater Dental Clinic	London	London	82		0	per visit		https://www.bayswaterdental.co.uk/dental-fees-and-finance-options/dental-fees-london		2026-12-12
+UK	filling_white	Bayswater Dental Clinic	London	London	195	395	0	per filling		https://www.bayswaterdental.co.uk/dental-fees-and-finance-options/dental-fees-london		2026-12-12
+UK	crown	Bayswater Dental Clinic	London	London	790		1	per tooth	metal-free ceramic	https://www.bayswaterdental.co.uk/dental-fees-and-finance-options/dental-fees-london		2026-12-12
+UK	bridge_unit	Bayswater Dental Clinic	London	London	790		1	per unit	ceramic	https://www.bayswaterdental.co.uk/dental-fees-and-finance-options/dental-fees-london		2026-12-12
+UK	implant_single	Bayswater Dental Clinic	London	London	2100	2999	0	per tooth	final crown included, 2100 or 2999 depending on implant type	https://www.bayswaterdental.co.uk/dental-fees-and-finance-options/dental-fees-london		2026-12-12
+UK	whitening_home	Bayswater Dental Clinic	London	London	250		0	per treatment		https://www.bayswaterdental.co.uk/dental-fees-and-finance-options/dental-fees-london		2026-12-12
+UK	whitening_clinic	Bayswater Dental Clinic	London	London	350		0	per treatment	Zoom, up to 4 cycles	https://www.bayswaterdental.co.uk/dental-fees-and-finance-options/dental-fees-london		2026-12-12
+UK	bonding	Bayswater Dental Clinic	London	London	285		0	per tooth	edge bonding	https://www.bayswaterdental.co.uk/dental-fees-and-finance-options/dental-fees-london		2026-12-12
+UK	veneer_composite	Bayswater Dental Clinic	London	London	395		0	per tooth		https://www.bayswaterdental.co.uk/dental-fees-and-finance-options/dental-fees-london		2026-12-12
+UK	veneer_porcelain	Bayswater Dental Clinic	London	London	895		1	per tooth		https://www.bayswaterdental.co.uk/dental-fees-and-finance-options/dental-fees-london		2026-12-12
+UK	invisalign_lite	Bayswater Dental Clinic	London	London	2599		0	per treatment	1 to 14 aligners, arches not stated	https://www.bayswaterdental.co.uk/dental-fees-and-finance-options/dental-fees-london		2026-12-12
+UK	invisalign_full	Bayswater Dental Clinic	London	London	3999		0	not stated	21 aligners or more, arches not stated	https://www.bayswaterdental.co.uk/dental-fees-and-finance-options/dental-fees-london		2026-12-12
+UK	extraction_simple	Bayswater Dental Clinic	London	London	150	395	0	per tooth		https://www.bayswaterdental.co.uk/dental-fees-and-finance-options/dental-fees-london		2026-12-12
+UK	extraction_surgical	Bayswater Dental Clinic	London	London	395	795	0	per tooth		https://www.bayswaterdental.co.uk/dental-fees-and-finance-options/dental-fees-london		2026-12-12
+UK	wisdom_tooth	Bayswater Dental Clinic	London	London	795		1	per tooth	impacted, specialist oral surgeon	https://www.bayswaterdental.co.uk/dental-fees-and-finance-options/dental-fees-london		2026-12-12
+UK	denture_partial	Bayswater Dental Clinic	London	London	395		1	per denture	acrylic	https://www.bayswaterdental.co.uk/dental-fees-and-finance-options/dental-fees-london		2026-12-12
+UK	denture_full_arch	Bayswater Dental Clinic	London	London	895		0	per arch	acrylic	https://www.bayswaterdental.co.uk/dental-fees-and-finance-options/dental-fees-london		2026-12-12

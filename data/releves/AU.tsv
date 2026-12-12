@@ -1,0 +1,214 @@
+country	treatment	provider	city	region	price_low	price_high	is_from	unit	includes	url	page_date	read_on
+AU	checkup_new	Fix Dental	Brisbane	QLD	199		0	per visit	Check-up and clean, x-rays included	https://www.fixdental.com.au/?p=2106		2026-12-12
+AU	hygienist	Fix Dental	Brisbane	QLD	199		0	per visit	Clean only	https://www.fixdental.com.au/?p=2106		2026-12-12
+AU	filling_white	Fix Dental	Brisbane	QLD	199		0	per filling	One surface; same price up to five surfaces	https://www.fixdental.com.au/?p=2106		2026-12-12
+AU	root_canal_front	Fix Dental	Brisbane	QLD	990		0	per tooth	Front tooth; crown not mentioned	https://www.fixdental.com.au/?p=2106		2026-12-12
+AU	root_canal_molar	Fix Dental	Brisbane	QLD	1390		0	per tooth	Page says "back root canal", premolar/molar not split	https://www.fixdental.com.au/?p=2106		2026-12-12
+AU	extraction_simple	Fix Dental	Brisbane	QLD	199		0	per tooth	Non-surgical, wisdom teeth excluded	https://www.fixdental.com.au/?p=2106		2026-12-12
+AU	extraction_surgical	Fix Dental	Brisbane	QLD	329		0	per tooth	Surgical	https://www.fixdental.com.au/?p=2106		2026-12-12
+AU	wisdom_tooth	Fix Dental	Brisbane	QLD	650		0	per tooth	Single tooth; four teeth $1,990	https://www.fixdental.com.au/?p=2106		2026-12-12
+AU	crown	Fix Dental	Brisbane	QLD	999	1390	0	per tooth	$999 back tooth, $1,390 front tooth (premium)	https://www.fixdental.com.au/?p=2106		2026-12-12
+AU	veneer_composite	Fix Dental	Brisbane	QLD	590		0	per tooth	Single; $2,394 for six	https://www.fixdental.com.au/?p=2106		2026-12-12
+AU	veneer_porcelain	Fix Dental	Brisbane	QLD	999		0	per tooth	Package only: six for $5,994, divided by 6	https://www.fixdental.com.au/?p=2106		2026-12-12
+AU	invisalign_full	Fix Dental	Brisbane	QLD	6590		0	full treatment	Page says "full invisible aligners", brand not stated	https://www.fixdental.com.au/?p=2106		2026-12-12
+AU	invisalign_lite	Fix Dental	Brisbane	QLD	3490		0	full treatment	Page says "light invisible aligners", brand not stated	https://www.fixdental.com.au/?p=2106		2026-12-12
+AU	implant_single	Fix Dental	Brisbane	QLD	3999	4799	0	per tooth	Implant and crown, no bone grafting; $3,999 back tooth, $4,799 front tooth	https://www.fixdental.com.au/?p=2106		2026-12-12
+AU	implant_all_on_4	Fix Dental	Brisbane	QLD	19900		0	per arch	Zirconia upgrade $8,100 extra	https://www.fixdental.com.au/?p=2106		2026-12-12
+AU	denture_partial	Fix Dental	Brisbane	QLD	1100	1800	0	per denture	$1,100 acrylic, $1,800 chrome	https://www.fixdental.com.au/?p=2106		2026-12-12
+AU	denture_full_arch	Fix Dental	Brisbane	QLD	1600		0	per arch	Single arch; both arches $3,000	https://www.fixdental.com.au/?p=2106		2026-12-12
+AU	whitening_home	Fix Dental	Brisbane	QLD	399		0	per treatment	Kit	https://www.fixdental.com.au/?p=2106		2026-12-12
+AU	whitening_clinic	Fix Dental	Brisbane	QLD	649		0	per treatment	In-chair	https://www.fixdental.com.au/?p=2106		2026-12-12
+AU	implant_single	Smile Solutions	Melbourne	VIC	7350	8150	0	per tooth	Surgery $3,300-3,600 + crown from $2,750; grafting quoted separately	https://directory.smilesolutions.com.au/pricing-payment/smile-solutions-pricing-guide-dental-treatment-costs-melbourne-2026/	2026-11-24	2026-12-12
+AU	implant_all_on_4	Smile Solutions	Melbourne	VIC	31000		0	per arch	Acrylic, single arch; CT scan $350, hospital and anaesthetist excluded; ceramic upgrade $3,000	https://directory.smilesolutions.com.au/pricing-payment/smile-solutions-pricing-guide-dental-treatment-costs-melbourne-2026/	2026-11-24	2026-12-12
+AU	veneer_porcelain	Smile Solutions	Melbourne	VIC	2650		0	per tooth	Individual veneer, specialist prosthodontist	https://directory.smilesolutions.com.au/pricing-payment/smile-solutions-pricing-guide-dental-treatment-costs-melbourne-2026/	2026-11-24	2026-12-12
+AU	veneer_composite	Smile Solutions	Melbourne	VIC	950		1	per tooth		https://directory.smilesolutions.com.au/pricing-payment/smile-solutions-pricing-guide-dental-treatment-costs-melbourne-2026/	2026-11-24	2026-12-12
+AU	bonding	Smile Solutions	Melbourne	VIC	490		1	per tooth		https://directory.smilesolutions.com.au/pricing-payment/smile-solutions-pricing-guide-dental-treatment-costs-melbourne-2026/	2026-11-24	2026-12-12
+AU	crown	Smile Solutions	Melbourne	VIC	2650		1	per tooth	Porcelain; CEREC crown $1,795-2,650	https://directory.smilesolutions.com.au/pricing-payment/smile-solutions-pricing-guide-dental-treatment-costs-melbourne-2026/	2026-11-24	2026-12-12
+AU	root_canal_front	Smile Solutions	Melbourne	VIC	2300	2500	0	per tooth	General dentist; temporary restoration included, crown excluded	https://directory.smilesolutions.com.au/pricing-payment/smile-solutions-pricing-guide-dental-treatment-costs-melbourne-2026/	2026-11-24	2026-12-12
+AU	root_canal_premolar	Smile Solutions	Melbourne	VIC	2500	2750	0	per tooth	General dentist; temporary restoration included, crown excluded	https://directory.smilesolutions.com.au/pricing-payment/smile-solutions-pricing-guide-dental-treatment-costs-melbourne-2026/	2026-11-24	2026-12-12
+AU	root_canal_molar	Smile Solutions	Melbourne	VIC	2800	3000	0	per tooth	General dentist; temporary restoration included, crown excluded	https://directory.smilesolutions.com.au/pricing-payment/smile-solutions-pricing-guide-dental-treatment-costs-melbourne-2026/	2026-11-24	2026-12-12
+AU	root_canal_front	Smile Solutions	Melbourne	VIC	2900	3100	0	per tooth	SPECIALIST endodontist; crown excluded	https://directory.smilesolutions.com.au/pricing-payment/smile-solutions-pricing-guide-dental-treatment-costs-melbourne-2026/	2026-11-24	2026-12-12
+AU	root_canal_premolar	Smile Solutions	Melbourne	VIC	3100	3300	0	per tooth	SPECIALIST endodontist; crown excluded	https://directory.smilesolutions.com.au/pricing-payment/smile-solutions-pricing-guide-dental-treatment-costs-melbourne-2026/	2026-11-24	2026-12-12
+AU	root_canal_molar	Smile Solutions	Melbourne	VIC	3400	3600	0	per tooth	SPECIALIST endodontist; crown excluded	https://directory.smilesolutions.com.au/pricing-payment/smile-solutions-pricing-guide-dental-treatment-costs-melbourne-2026/	2026-11-24	2026-12-12
+AU	wisdom_tooth	Smile Solutions	Melbourne	VIC	475	725	0	per tooth	Single tooth; sedation and general anaesthesia excluded	https://directory.smilesolutions.com.au/pricing-payment/smile-solutions-pricing-guide-dental-treatment-costs-melbourne-2026/	2026-11-24	2026-12-12
+AU	denture_full_arch	Smile Solutions	Melbourne	VIC	3850		0	per arch	Specialist prosthodontist; both arches $7,400	https://directory.smilesolutions.com.au/pricing-payment/smile-solutions-pricing-guide-dental-treatment-costs-melbourne-2026/	2026-11-24	2026-12-12
+AU	invisalign_full	Smile Solutions	Melbourne	VIC	11800		0	full treatment	Invisalign Comprehensive, specialist orthodontist, retainers included; $11,210 paid in full	https://directory.smilesolutions.com.au/pricing-payment/smile-solutions-pricing-guide-dental-treatment-costs-melbourne-2026/	2026-11-24	2026-12-12
+AU	invisalign_lite	Smile Solutions	Melbourne	VIC	8300		0	full treatment	Up to 14 aligners; Express (7 aligners) $4,900	https://directory.smilesolutions.com.au/pricing-payment/smile-solutions-pricing-guide-dental-treatment-costs-melbourne-2026/	2026-11-24	2026-12-12
+AU	whitening_clinic	Smile Solutions	Melbourne	VIC	475		0	per treatment	Zoom	https://directory.smilesolutions.com.au/pricing-payment/smile-solutions-pricing-guide-dental-treatment-costs-melbourne-2026/	2026-11-24	2026-12-12
+AU	whitening_home	Smile Solutions	Melbourne	VIC	395		0	per treatment	Pola	https://directory.smilesolutions.com.au/pricing-payment/smile-solutions-pricing-guide-dental-treatment-costs-melbourne-2026/	2026-11-24	2026-12-12
+AU	implant_single	Gorgeous Smiles	Melbourne	VIC	6000		1	per tooth	Surgery and abutment $3,500 + crown $2,500. Same clinic's bridge page gives $4,500-5,550	https://www.gorgeoussmiles.com.au/how-much-do-dental-implants-cost-in-melbourne/		2026-12-12
+AU	implant_all_on_4	Gorgeous Smiles	Melbourne	VIC	20000	45000	0	per arch	Per jaw, All-on-4 / full arch	https://www.gorgeoussmiles.com.au/how-much-do-dental-implants-cost-in-melbourne/		2026-12-12
+AU	braces_metal	Gorgeous Smiles	Melbourne	VIC	5500	9500	0	full treatment	Same clinic's Invisalign page gives $2,000-8,000	https://www.gorgeoussmiles.com.au/how-much-do-braces-cost-in-melbourne/		2026-12-12
+AU	braces_ceramic	Gorgeous Smiles	Melbourne	VIC	6000	10000	0	full treatment		https://www.gorgeoussmiles.com.au/how-much-do-braces-cost-in-melbourne/		2026-12-12
+AU	invisalign_full	Gorgeous Smiles	Melbourne	VIC	7500	9500	0	full treatment	Invisalign Comprehensive	https://www.gorgeoussmiles.com.au/how-much-does-invisalign-cost-in-melbourne/		2026-12-12
+AU	invisalign_lite	Gorgeous Smiles	Melbourne	VIC	4500	6950	0	full treatment	Invisalign Lite; Express/Go $3,500-4,800	https://www.gorgeoussmiles.com.au/how-much-does-invisalign-cost-in-melbourne/		2026-12-12
+AU	root_canal_front	Gorgeous Smiles	Melbourne	VIC	1500	1850	0	per tooth	X-rays, visits, temporary filling included; final filling or crown excluded	https://www.gorgeoussmiles.com.au/how-much-does-a-root-canal-cost-in-melbourne/		2026-12-12
+AU	root_canal_premolar	Gorgeous Smiles	Melbourne	VIC	1850	2000	0	per tooth	Same inclusions	https://www.gorgeoussmiles.com.au/how-much-does-a-root-canal-cost-in-melbourne/		2026-12-12
+AU	root_canal_molar	Gorgeous Smiles	Melbourne	VIC	2000	3000	0	per tooth	Same inclusions	https://www.gorgeoussmiles.com.au/how-much-does-a-root-canal-cost-in-melbourne/		2026-12-12
+AU	crown	Gorgeous Smiles	Melbourne	VIC	1000	2500	0	per tooth	Other pages of the clinic use $2,500	https://www.gorgeoussmiles.com.au/dental-crowns-melbourne/		2026-12-12
+AU	bridge_unit	Gorgeous Smiles	Melbourne	VIC	2166.67	2500	0	per unit	3-unit porcelain bridge $6,500-7,500 divided by 3	https://www.gorgeoussmiles.com.au/how-much-does-a-dental-bridge-cost-in-melbourne/		2026-12-12
+AU	filling_white	Gorgeous Smiles	Melbourne	VIC	220	284	0	per filling	1 surface	https://www.gorgeoussmiles.com.au/how-much-does-a-dental-filling-cost-in-melbourne/		2026-12-12
+AU	extraction_simple	Gorgeous Smiles	Melbourne	VIC	350	450	0	per tooth	Examination $95 excluded	https://www.gorgeoussmiles.com.au/how-much-does-a-tooth-extraction-cost-in-melbourne/		2026-12-12
+AU	extraction_surgical	Gorgeous Smiles	Melbourne	VIC	450	700	0	per tooth	In-chair; examination $95 excluded	https://www.gorgeoussmiles.com.au/how-much-does-a-tooth-extraction-cost-in-melbourne/		2026-12-12
+AU	wisdom_tooth	Gorgeous Smiles	Melbourne	VIC	300	700	0	per tooth	In-chair, local anaesthetic included; $300 is a "from" price	https://www.gorgeoussmiles.com.au/how-much-does-wisdom-tooth-removal-cost-in-melbourne/		2026-12-12
+AU	bonding	Gorgeous Smiles	Melbourne	VIC	450	850	0	per tooth		https://www.gorgeoussmiles.com.au/how-much-does-dental-bonding-cost-in-melbourne/		2026-12-12
+AU	veneer_composite	Gorgeous Smiles	Melbourne	VIC	850		0	per tooth		https://www.gorgeoussmiles.com.au/how-much-do-dental-veneers-cost-in-melbourne/		2026-12-12
+AU	veneer_porcelain	Gorgeous Smiles	Melbourne	VIC	1850	2500	0	per tooth	Temporary veneers, fittings and 6-month review included	https://www.gorgeoussmiles.com.au/how-much-do-dental-veneers-cost-in-melbourne/		2026-12-12
+AU	whitening_clinic	Gorgeous Smiles	Melbourne	VIC	450		0	per treatment	In-chair only	https://www.gorgeoussmiles.com.au/how-much-does-teeth-whitening-cost-in-melbourne/		2026-12-12
+AU	whitening_home	Gorgeous Smiles	Melbourne	VIC	350		0	per treatment	Custom trays and gel	https://www.gorgeoussmiles.com.au/how-much-does-teeth-whitening-cost-in-melbourne/		2026-12-12
+AU	checkup_new	Gorgeous Smiles	Melbourne	VIC	239		0	per visit	Exam, x-rays, scale and clean	https://www.gorgeoussmiles.com.au/how-much-does-teeth-cleaning-cost-in-melbourne/		2026-12-12
+AU	checkup_regular	Gorgeous Smiles	Melbourne	VIC	230		0	per visit	Check-up and clean without x-rays	https://www.gorgeoussmiles.com.au/how-much-does-teeth-cleaning-cost-in-melbourne/		2026-12-12
+AU	filling_white	Melbourne Dental Studio	Melbourne	VIC	229		1	per filling	Package	https://melbournedentalstudio.com.au/heres-how-much-dentistry-actually-costs-exact-prices-inside/		2026-12-12
+AU	implant_single	Melbourne Dental Studio	Melbourne	VIC	6499		1	per tooth	Typical starting price, components not itemised on the line	https://melbournedentalstudio.com.au/heres-how-much-dentistry-actually-costs-exact-prices-inside/		2026-12-12
+AU	implant_all_on_4	Melbourne Dental Studio	Melbourne	VIC	23999		1	per arch	Consultation, four implants and bridge	https://melbournedentalstudio.com.au/heres-how-much-dentistry-actually-costs-exact-prices-inside/		2026-12-12
+AU	invisalign_full	Melbourne Dental Studio	Melbourne	VIC	7999		1	full treatment	Average comprehensive plan; diagnostics and one set of retainers included; plans start at $2,999	https://melbournedentalstudio.com.au/heres-how-much-dentistry-actually-costs-exact-prices-inside/		2026-12-12
+AU	crown	Melbourne Dental Studio	Melbourne	VIC	1919		1	per tooth		https://melbournedentalstudio.com.au/heres-how-much-dentistry-actually-costs-exact-prices-inside/		2026-12-12
+AU	checkup_new	Seddon Dental	Melbourne	VIC	65		0	per visit	Exam only (item 011), clean and x-rays excluded	https://www.seddondental.com.au/fees	2026-07-01	2026-12-12
+AU	xray_small	Seddon Dental	Melbourne	VIC	45		0	per film	Item 022	https://www.seddondental.com.au/fees	2026-07-01	2026-12-12
+AU	hygienist	Seddon Dental	Melbourne	VIC	150		0	per visit	Scale, clean and polish (item 114)	https://www.seddondental.com.au/fees	2026-07-01	2026-12-12
+AU	whitening_home	Seddon Dental	Melbourne	VIC	400		0	per treatment	Kit with custom trays	https://www.seddondental.com.au/fees	2026-07-01	2026-12-12
+AU	filling_white	Seddon Dental	Melbourne	VIC	205	280	0	per filling	Small to medium	https://www.seddondental.com.au/fees	2026-07-01	2026-12-12
+AU	crown	Seddon Dental	Melbourne	VIC	1600		0	per tooth	Full porcelain (item 613)	https://www.seddondental.com.au/fees	2026-07-01	2026-12-12
+AU	denture_partial	Seddon Dental	Melbourne	VIC	1500		0	per denture	Metal-backed, page says approx.	https://www.seddondental.com.au/fees	2026-07-01	2026-12-12
+AU	invisalign_full	Seddon Dental	Melbourne	VIC	6500	7500	0	full treatment	Both arches, 12-24 months, page says approx.	https://www.seddondental.com.au/fees	2026-07-01	2026-12-12
+AU	invisalign_lite	Seddon Dental	Melbourne	VIC	5000	6500	0	full treatment	Both arches, 9-12 months, page says approx.	https://www.seddondental.com.au/fees	2026-07-01	2026-12-12
+AU	braces_metal	Seddon Dental	Melbourne	VIC	7000		0	full treatment	Both arches (item 881), page says approx.	https://www.seddondental.com.au/fees	2026-07-01	2026-12-12
+AU	checkup_regular	Modern Dentistry	Canberra	ACT	430		0	per visit	Periodic exam, clean, fluoride, 2 x-rays; $315 without x-rays	https://www.moderndentistry.com.au/fees	2026-05	2026-12-12
+AU	hygienist	Modern Dentistry	Canberra	ACT	290		0	per visit	Clean and fluoride	https://www.moderndentistry.com.au/fees	2026-05	2026-12-12
+AU	filling_white	Modern Dentistry	Canberra	ACT	275	475	0	per filling	Range for all filling sizes	https://www.moderndentistry.com.au/fees	2026-05	2026-12-12
+AU	crown	Modern Dentistry	Canberra	ACT	2150		0	per tooth		https://www.moderndentistry.com.au/fees	2026-05	2026-12-12
+AU	extraction_simple	Modern Dentistry	Canberra	ACT	340	600	0	per tooth	Item 311	https://www.moderndentistry.com.au/fees	2026-05	2026-12-12
+AU	whitening_home	Modern Dentistry	Canberra	ACT	530		0	per treatment	Items 926, 119 (home gel and tray)	https://www.moderndentistry.com.au/fees	2026-05	2026-12-12
+AU	checkup_new	Dental Embassy	Canberra	ACT	189	449	0	per visit	$189 30-minute first visit, $259 check-up and clean, $449 full assessment	https://dentalembassy.com.au/fees/		2026-12-12
+AU	root_canal_front	Civic Gentle Dental Care	Canberra	ACT	1200	1300	0	per tooth	Final filling or crown excluded	https://www.civicgentledentalcare.com.au/root-canal-fees-canberra-by-tooth/		2026-12-12
+AU	root_canal_premolar	Civic Gentle Dental Care	Canberra	ACT	1500	1600	0	per tooth	Final filling or crown excluded	https://www.civicgentledentalcare.com.au/root-canal-fees-canberra-by-tooth/		2026-12-12
+AU	root_canal_molar	Civic Gentle Dental Care	Canberra	ACT	1800	2000	0	per tooth	Final filling or crown excluded	https://www.civicgentledentalcare.com.au/root-canal-fees-canberra-by-tooth/		2026-12-12
+AU	xray_small	Civic Gentle Dental Care	Canberra	ACT	52		0	per film		https://www.civicgentledentalcare.com.au/root-canal-fees-canberra-by-tooth/		2026-12-12
+AU	checkup_new	Civic Gentle Dental Care	Canberra	ACT	219		0	per visit	Exam, scale and clean, fluoride, 2 bitewing x-rays	https://www.civicgentledentalcare.com.au/teeth-cleaning-canberra/		2026-12-12
+AU	implant_single	Civic Gentle Dental Care	Canberra	ACT	5500		1	per tooth	CBCT scan, implant, abutment and porcelain crown; grafting excluded	https://www.civicgentledentalcare.com.au/dental-implants/		2026-12-12
+AU	implant_all_on_4	Civic Gentle Dental Care	Canberra	ACT	24990		1	per arch	Page says "all teeth on implants"	https://www.civicgentledentalcare.com.au/all-on-4-dental-implants/		2026-12-12
+AU	filling_white	Civic Gentle Dental Care	Canberra	ACT	209	450	0	per filling	Range for all filling sizes	https://www.civicgentledentalcare.com.au/dental-fillings-and-restorations/		2026-12-12
+AU	veneer_composite	Civic Gentle Dental Care	Canberra	ACT	700		1	per tooth		https://www.civicgentledentalcare.com.au/composite-veneers/		2026-12-12
+AU	veneer_porcelain	Civic Gentle Dental Care	Canberra	ACT	1490		1	per tooth		https://www.civicgentledentalcare.com.au/porcelain-veneers/		2026-12-12
+AU	invisalign_full	Civic Gentle Dental Care	Canberra	ACT	4200	8990	0	full treatment	RANGE FOR ALL PACKAGES (Express to Comprehensive); scans, retainers and take-home whitening included	https://www.civicgentledentalcare.com.au/invisalign/		2026-12-12
+AU	whitening_home	Civic Gentle Dental Care	Canberra	ACT	489		0	per treatment	Custom trays and gels	https://www.civicgentledentalcare.com.au/teeth-whitening/		2026-12-12
+AU	whitening_clinic	Civic Gentle Dental Care	Canberra	ACT	699		1	per treatment	Philips Zoom	https://www.civicgentledentalcare.com.au/teeth-whitening/		2026-12-12
+AU	wisdom_tooth	Civic Gentle Dental Care	Canberra	ACT	275	600	0	per tooth		https://www.civicgentledentalcare.com.au/wisdom-teeth-removal/		2026-12-12
+AU	crown	Civic Gentle Dental Care	Canberra	ACT	1800		1	per tooth	Porcelain	https://www.civicgentledentalcare.com.au/dental-crowns/		2026-12-12
+AU	xray_small	Value Dental Centres	Brisbane, Gold Coast, Sydney, Melbourne	QLD/NSW/VIC	29		0	per film	Members price; membership $79 a year required	https://valuedentalcentres.com.au/pricing/		2026-12-12
+AU	crown	Value Dental Centres	Brisbane, Gold Coast, Sydney, Melbourne	QLD/NSW/VIC	1200		0	per tooth	Members price ($79 a year); core build-up $90 extra	https://valuedentalcentres.com.au/pricing/		2026-12-12
+AU	veneer_porcelain	Value Dental Centres	Brisbane, Gold Coast, Sydney, Melbourne	QLD/NSW/VIC	1200		0	per tooth	Members price ($79 a year); page says "veneer (556)"	https://valuedentalcentres.com.au/pricing/		2026-12-12
+AU	bridge_unit	Value Dental Centres	Brisbane, Gold Coast, Sydney, Melbourne	QLD/NSW/VIC	999.67		0	per unit	Members price ($79 a year); 3-unit bridge $2,999 divided by 3	https://valuedentalcentres.com.au/pricing/		2026-12-12
+AU	wisdom_tooth	Value Dental Centres	Brisbane, Gold Coast, Sydney, Melbourne	QLD/NSW/VIC	399		0	per tooth	Members price ($79 a year); four teeth $999	https://valuedentalcentres.com.au/pricing/		2026-12-12
+AU	implant_single	Value Dental Centres	Brisbane, Gold Coast, Sydney, Melbourne	QLD/NSW/VIC	3250		0	per tooth	Members price ($79 a year); implant, abutment and crown (661, 672, 688); grafting $575-750 extra	https://valuedentalcentres.com.au/pricing/		2026-12-12
+AU	implant_all_on_4	Value Dental Centres	Brisbane, Gold Coast, Sydney, Melbourne	QLD/NSW/VIC	14999		0	per arch	Members price ($79 a year); zirconia bridge on 4 implants; surgical guide $1,200 extra	https://valuedentalcentres.com.au/pricing/		2026-12-12
+AU	checkup_new	Smile More Dental	Pacific Pines (Gold Coast)	QLD	170		0	per visit	New patient offer, check-up and clean	https://www.smilemoredental.com.au/dental-treatment-costs-gold-coast/		2026-12-12
+AU	hygienist	Smile More Dental	Pacific Pines (Gold Coast)	QLD	156		0	per visit	Regular hygiene appointment	https://www.smilemoredental.com.au/dental-treatment-costs-gold-coast/		2026-12-12
+AU	xray_small	Smile More Dental	Pacific Pines (Gold Coast)	QLD	44		0	per film		https://www.smilemoredental.com.au/dental-treatment-costs-gold-coast/		2026-12-12
+AU	filling_white	Smile More Dental	Pacific Pines (Gold Coast)	QLD	130	295	0	per filling	Range for all filling sizes	https://www.smilemoredental.com.au/dental-treatment-costs-gold-coast/		2026-12-12
+AU	extraction_simple	Smile More Dental	Pacific Pines (Gold Coast)	QLD	187	395	0	per tooth	Simple/surgical not split	https://www.smilemoredental.com.au/dental-treatment-costs-gold-coast/		2026-12-12
+AU	wisdom_tooth	Smile More Dental	Pacific Pines (Gold Coast)	QLD	450		0	per tooth		https://www.smilemoredental.com.au/dental-treatment-costs-gold-coast/		2026-12-12
+AU	veneer_composite	Smile More Dental	Pacific Pines (Gold Coast)	QLD	350		0	per tooth		https://www.smilemoredental.com.au/dental-treatment-costs-gold-coast/		2026-12-12
+AU	veneer_porcelain	Smile More Dental	Pacific Pines (Gold Coast)	QLD	1150		0	per tooth	Six for $5,400	https://www.smilemoredental.com.au/dental-treatment-costs-gold-coast/		2026-12-12
+AU	whitening_clinic	Smile More Dental	Pacific Pines (Gold Coast)	QLD	455		0	per treatment		https://www.smilemoredental.com.au/dental-treatment-costs-gold-coast/		2026-12-12
+AU	whitening_home	Smile More Dental	Pacific Pines (Gold Coast)	QLD	199		0	per treatment	Trays	https://www.smilemoredental.com.au/dental-treatment-costs-gold-coast/		2026-12-12
+AU	invisalign_full	Smile More Dental	Pacific Pines (Gold Coast)	QLD	4600	6500	0	full treatment	Page says "dental aligners", brand not stated; retainers $220 each excluded	https://www.smilemoredental.com.au/dental-treatment-costs-gold-coast/		2026-12-12
+AU	denture_full_arch	Smile More Dental	Pacific Pines (Gold Coast)	QLD	2100		0	per arch	Acrylic	https://www.smilemoredental.com.au/dental-treatment-costs-gold-coast/		2026-12-12
+AU	denture_partial	Smile More Dental	Pacific Pines (Gold Coast)	QLD	1950		0	per denture	Chrome	https://www.smilemoredental.com.au/dental-treatment-costs-gold-coast/		2026-12-12
+AU	crown	Smile More Dental	Pacific Pines (Gold Coast)	QLD	1350		0	per tooth	Porcelain	https://www.smilemoredental.com.au/dental-treatment-costs-gold-coast/		2026-12-12
+AU	implant_single	Winthrop Village Dental	Perth	WA	3999		1	per tooth	Implant, abutment and crown; CBCT scan $220, grafting and sedation excluded	https://www.winthropvillagedental.com.au/dental-implants-perth/		2026-12-12
+AU	implant_all_on_4	Winthrop Village Dental	Perth	WA	19000		1	per arch	Acrylic titanium bridge; CBCT scan $220 excluded	https://www.winthropvillagedental.com.au/dental-implants-perth/		2026-12-12
+AU	implant_single	Perth Prime Dental	Perth	WA	4500		1	per tooth	Implant, abutment and crown; graft from $500	https://perthprimedental.com.au/dental-implants-cost-perth/		2026-12-12
+AU	implant_all_on_4	Perth Prime Dental	Perth	WA	20000		1	per arch	Acrylic bridge, page says about; zirconia $28,000-35,000	https://perthprimedental.com.au/dental-implants-cost-perth/		2026-12-12
+AU	crown	Perth Prime Dental	Perth	WA	1600		1	per tooth	Porcelain / ceramic	https://perthprimedental.com.au/services/crowns-and-bridges/		2026-12-12
+AU	bridge_unit	Perth Prime Dental	Perth	WA	1500		1	per unit	3-tooth bridge from $4,500 divided by 3	https://perthprimedental.com.au/services/crowns-and-bridges/		2026-12-12
+AU	filling_white	Perth Prime Dental	Perth	WA	200		1	per filling		https://perthprimedental.com.au/services/dental-fillings-perth/		2026-12-12
+AU	whitening_clinic	Perth Prime Dental	Perth	WA	650		1	per treatment		https://perthprimedental.com.au/services/teeth-whitening/		2026-12-12
+AU	whitening_home	Perth Prime Dental	Perth	WA	250		1	per treatment	Kit	https://perthprimedental.com.au/services/teeth-whitening/		2026-12-12
+AU	extraction_simple	Perth Prime Dental	Perth	WA	250		1	per tooth		https://perthprimedental.com.au/services/tooth-extraction-perth-cbd/		2026-12-12
+AU	wisdom_tooth	Perth Prime Dental	Perth	WA	350		1	per tooth	In chair	https://perthprimedental.com.au/services/tooth-extraction-perth-cbd/		2026-12-12
+AU	veneer_porcelain	Perth Prime Dental	Perth	WA	1400		1	per tooth		https://perthprimedental.com.au/composite-veneers-perth-cost-vs-porcelain/		2026-12-12
+AU	veneer_composite	Perth Prime Dental	Perth	WA	600		1	per tooth		https://perthprimedental.com.au/composite-veneers-perth-cost-vs-porcelain/		2026-12-12
+AU	checkup_regular	Churchill Dental Studio	Adelaide	SA	189		0	per visit	Check-up, clean and polish	https://churchilldentalstudio.com.au/pricing-payment-options/		2026-12-12
+AU	checkup_new	Churchill Dental Studio	Adelaide	SA	239		0	per visit	Check-up, x-rays, clean and polish	https://churchilldentalstudio.com.au/pricing-payment-options/		2026-12-12
+AU	filling_white	Churchill Dental Studio	Adelaide	SA	190	250	0	per filling	Range for all filling sizes	https://churchilldentalstudio.com.au/pricing-payment-options/		2026-12-12
+AU	crown	Churchill Dental Studio	Adelaide	SA	1600	2500	0	per tooth		https://churchilldentalstudio.com.au/pricing-payment-options/		2026-12-12
+AU	veneer_composite	Churchill Dental Studio	Adelaide	SA	500		0	per tooth		https://churchilldentalstudio.com.au/pricing-payment-options/		2026-12-12
+AU	veneer_porcelain	Churchill Dental Studio	Adelaide	SA	1500		0	per tooth		https://churchilldentalstudio.com.au/pricing-payment-options/		2026-12-12
+AU	whitening_home	Churchill Dental Studio	Adelaide	SA	350		0	per treatment		https://churchilldentalstudio.com.au/pricing-payment-options/		2026-12-12
+AU	whitening_clinic	Churchill Dental Studio	Adelaide	SA	550		0	per treatment		https://churchilldentalstudio.com.au/pricing-payment-options/		2026-12-12
+AU	checkup_new	The Dentist at 70 Pitt Street	Sydney	NSW	380		0	per visit	Exam, x-rays, clean, fluoride; listed at $557 without the offer	https://thedentist.net.au/billing/		2026-12-12
+AU	hygienist	The Dentist at 70 Pitt Street	Sydney	NSW	221		0	per visit	Clean only	https://thedentist.net.au/billing/		2026-12-12
+AU	xray_small	The Dentist at 70 Pitt Street	Sydney	NSW	48		0	per film	Booking widget of the same page still says $44	https://thedentist.net.au/billing/		2026-12-12
+AU	filling_white	The Dentist at 70 Pitt Street	Sydney	NSW	287	400	0	per filling	Range for all filling sizes	https://thedentist.net.au/billing/		2026-12-12
+AU	invisalign_full	The Dentist at 70 Pitt Street	Sydney	NSW	4500	6000	0	full treatment	ALL CASES; average $5,500; retainers excluded	https://thedentist.net.au/billing/		2026-12-12
+AU	crown	The Dentist at 70 Pitt Street	Sydney	NSW	2350		0	per tooth	All types; booking widget still says $2,100	https://thedentist.net.au/billing/		2026-12-12
+AU	veneer_composite	The Dentist at 70 Pitt Street	Sydney	NSW	600	1000	0	per tooth		https://thedentist.net.au/billing/		2026-12-12
+AU	veneer_porcelain	The Dentist at 70 Pitt Street	Sydney	NSW	1500	1800	0	per tooth		https://thedentist.net.au/billing/		2026-12-12
+AU	implant_single	The Dentist at 70 Pitt Street	Sydney	NSW	6500		1	per tooth	Implant placement and crown; booking widget still says $6,000	https://thedentist.net.au/billing/		2026-12-12
+AU	extraction_simple	The Dentist at 70 Pitt Street	Sydney	NSW	400	714	0	per tooth	Simple/surgical not split	https://thedentist.net.au/billing/		2026-12-12
+AU	whitening_home	The Dentist at 70 Pitt Street	Sydney	NSW	300		0	per treatment	Zoom, current offer	https://thedentist.net.au/billing/		2026-12-12
+AU	whitening_clinic	The Dentist at 70 Pitt Street	Sydney	NSW	600		0	per treatment	Zoom, current offer	https://thedentist.net.au/billing/		2026-12-12
+AU	checkup_new	Sydney Smile Centre	Pagewood (Sydney)	NSW	190		1	per visit	Exam, scale and clean; x-rays $65 each excluded	https://www.sydneysmilecentre.com.au/dental-fees-pagewood/	2026-07-06	2026-12-12
+AU	xray_small	Sydney Smile Centre	Pagewood (Sydney)	NSW	65		0	per film		https://www.sydneysmilecentre.com.au/dental-fees-pagewood/	2026-07-06	2026-12-12
+AU	filling_white	Sydney Smile Centre	Pagewood (Sydney)	NSW	190		1	per filling	Standard filling	https://www.sydneysmilecentre.com.au/dental-fees-pagewood/	2026-07-06	2026-12-12
+AU	extraction_simple	Sydney Smile Centre	Pagewood (Sydney)	NSW	300		1	per tooth	Simple or surgical	https://www.sydneysmilecentre.com.au/dental-fees-pagewood/	2026-07-06	2026-12-12
+AU	wisdom_tooth	Sydney Smile Centre	Pagewood (Sydney)	NSW	800		1	per tooth		https://www.sydneysmilecentre.com.au/dental-fees-pagewood/	2026-07-06	2026-12-12
+AU	veneer_porcelain	Sydney Smile Centre	Pagewood (Sydney)	NSW	1200		1	per tooth		https://www.sydneysmilecentre.com.au/dental-fees-pagewood/	2026-07-06	2026-12-12
+AU	crown	Sydney Smile Centre	Pagewood (Sydney)	NSW	1900		1	per tooth		https://www.sydneysmilecentre.com.au/dental-fees-pagewood/	2026-07-06	2026-12-12
+AU	whitening_clinic	Sydney Smile Centre	Pagewood (Sydney)	NSW	450		1	per treatment		https://www.sydneysmilecentre.com.au/dental-fees-pagewood/	2026-07-06	2026-12-12
+AU	whitening_home	Sydney Smile Centre	Pagewood (Sydney)	NSW	300		1	per treatment		https://www.sydneysmilecentre.com.au/dental-fees-pagewood/	2026-07-06	2026-12-12
+AU	implant_single	Sydney Smile Centre	Pagewood (Sydney)	NSW	5000		1	per tooth	Implant, abutment and crown	https://www.sydneysmilecentre.com.au/dental-fees-pagewood/	2026-07-06	2026-12-12
+AU	invisalign_full	Sydney Smile Centre	Pagewood (Sydney)	NSW	6500		1	full treatment	Invisalign or Angel; $350 retainers and wire excluded	https://www.sydneysmilecentre.com.au/dental-fees-pagewood/	2026-07-06	2026-12-12
+AU	veneer_porcelain	Sydney Dental Veneers (Cosmetique Dental)	Sydney	NSW	1490		1	per tooth		https://www.sydneydentalveneer.com.au/cosmetic-dentistry-sydney/		2026-12-12
+AU	veneer_composite	Sydney Dental Veneers (Cosmetique Dental)	Sydney	NSW	700		1	per tooth		https://www.sydneydentalveneer.com.au/cosmetic-dentistry-sydney/		2026-12-12
+AU	whitening_clinic	Sydney Dental Veneers (Cosmetique Dental)	Sydney	NSW	499		1	per treatment		https://www.sydneydentalveneer.com.au/cosmetic-dentistry-sydney/		2026-12-12
+AU	invisalign_full	Sydney Dental Veneers (Cosmetique Dental)	Sydney	NSW	4200	8990	0	full treatment	RANGE FOR ALL CASES	https://www.sydneydentalveneer.com.au/cosmetic-dentistry-sydney/		2026-12-12
+AU	crown	Sydney Dental Veneers (Cosmetique Dental)	Sydney	NSW	1800		1	per tooth		https://www.sydneydentalveneer.com.au/cosmetic-dentistry-sydney/		2026-12-12
+AU	implant_single	Sydney Dental Veneers (Cosmetique Dental)	Sydney	NSW	4500	5500	0	per tooth	Components not itemised on the page	https://www.sydneydentalveneer.com.au/cosmetic-dentistry-sydney/		2026-12-12
+AU	extraction_simple	Paramount Dental Sydney	Sydney	NSW	250		1	per tooth		https://www.paramountdentalsydney.com.au/costs-payment-options		2026-12-12
+AU	hygienist	Paramount Dental Sydney	Sydney	NSW	280		1	per visit	Teeth cleaning	https://www.paramountdentalsydney.com.au/costs-payment-options		2026-12-12
+AU	wisdom_tooth	Paramount Dental Sydney	Sydney	NSW	500		1	per tooth		https://www.paramountdentalsydney.com.au/costs-payment-options		2026-12-12
+AU	whitening_clinic	Paramount Dental Sydney	Sydney	NSW	790		1	per treatment		https://www.paramountdentalsydney.com.au/costs-payment-options		2026-12-12
+AU	whitening_home	Paramount Dental Sydney	Sydney	NSW	450		1	per treatment		https://www.paramountdentalsydney.com.au/costs-payment-options		2026-12-12
+AU	filling_white	Paramount Dental Sydney	Sydney	NSW	200		1	per filling		https://www.paramountdentalsydney.com.au/costs-payment-options		2026-12-12
+AU	veneer_porcelain	Paramount Dental Sydney	Sydney	NSW	1800		1	per tooth		https://www.paramountdentalsydney.com.au/costs-payment-options		2026-12-12
+AU	crown	Paramount Dental Sydney	Sydney	NSW	1500		1	per tooth		https://www.paramountdentalsydney.com.au/costs-payment-options		2026-12-12
+AU	braces_ceramic	Paramount Dental Sydney	Sydney	NSW	2500		1	full treatment	Floor price, very low	https://www.paramountdentalsydney.com.au/costs-payment-options		2026-12-12
+AU	braces_metal	Paramount Dental Sydney	Sydney	NSW	2500		1	full treatment	Floor price, very low	https://www.paramountdentalsydney.com.au/costs-payment-options		2026-12-12
+AU	checkup_new	Hobart Dental & Implant Centre (Napol Dental)	Hobart	TAS	249		0	per visit	Exam, bitewing x-rays, fluoride, scale and clean	https://www.napoldental.com.au/price/		2026-12-12
+AU	implant_single	Hobart Dental & Implant Centre (Napol Dental)	Hobart	TAS	4099		0	per tooth	Implant $2,400 + crown $1,699; CBCT scan billed separately	https://www.napoldental.com.au/price/		2026-12-12
+AU	crown	Hobart Dental & Implant Centre (Napol Dental)	Hobart	TAS	1699		0	per tooth	Porcelain	https://www.napoldental.com.au/price/		2026-12-12
+AU	wisdom_tooth	Hobart Dental & Implant Centre (Napol Dental)	Hobart	TAS	399		0	per tooth		https://www.napoldental.com.au/price/		2026-12-12
+AU	denture_full_arch	Oak Park Denture Clinic	Melbourne	VIC	1100	1850	0	per arch	Standard; premium $1,800-2,800	https://oakpark-dentureclinic.com.au/blog/denture-cost-melbourne-price-guide-2026/	2026-12-01	2026-12-12
+AU	denture_partial	Oak Park Denture Clinic	Melbourne	VIC	399	2500	0	per denture	Acrylic $399-1,650, flexible $990-1,850, chrome $1,095-2,500	https://oakpark-dentureclinic.com.au/blog/denture-cost-melbourne-price-guide-2026/	2026-12-01	2026-12-12
+AU	denture_full_arch	Kenmore Denture Clinic	Brisbane	QLD	1300		0	per arch	Upper or lower; both $2,400	https://www.kenmoredentureclinic.com.au/denture-cost		2026-12-12
+AU	denture_partial	Kenmore Denture Clinic	Brisbane	QLD	650		1	per denture	Acrylic; chrome from $1,300	https://www.kenmoredentureclinic.com.au/denture-cost		2026-12-12
+AU	denture_full_arch	The Denture Hub	Illawarra, Nowra (several clinics)	NSW	1700		1	per arch	Both arches from $3,400	https://thedenturehub.com.au/blog-how-much-do-dentures-cost-australia-2026/	2026-08-13	2026-12-12
+AU	denture_partial	The Denture Hub	Illawarra, Nowra (several clinics)	NSW	1000		1	per denture	Flexible; acrylic from $1,300, chrome from $1,900	https://thedenturehub.com.au/blog-how-much-do-dentures-cost-australia-2026/	2026-08-13	2026-12-12
+AU	laser_smile	LaserVision SA	Adelaide	SA	3400		0	per eye	SMILE Pro; 5-year enhancement guarantee	https://laservisionsa.com.au/cost		2026-12-12
+AU	laser_lasik	LaserVision SA	Adelaide	SA	3200		0	per eye	Page says all-inclusive	https://laservisionsa.com.au/cost		2026-12-12
+AU	laser_lasik	personalEYES	Sydney, Canberra and NSW clinics	NSW/ACT	3425		1	per eye	WaveLight Plus; first assessment, follow-ups and drops included	https://personaleyes.com.au/costs/lasiklaser-eye-surgery-cost		2026-12-12
+AU	laser_surface	personalEYES	Sydney, Canberra and NSW clinics	NSW/ACT	2775		0	per eye	TransPRK; same inclusions	https://personaleyes.com.au/costs/lasiklaser-eye-surgery-cost		2026-12-12
+AU	laser_smile	personalEYES	Sydney, Canberra and NSW clinics	NSW/ACT	3525		0	per eye	Same inclusions	https://personaleyes.com.au/costs/lasiklaser-eye-surgery-cost		2026-12-12
+AU	laser_lasik	Vision Eye Institute	Sydney, Melbourne	NSW/VIC	3250	3950	0	per eye	One range for LASIK, PRK and SMILE, depending on the state; Sydney page says about $3,950	https://visioneyeinstitute.com.au/clinics/melbourne/laser-eye-surgery/	2026-10	2026-12-12
+AU	laser_surface	Vision Eye Institute	Sydney, Melbourne	NSW/VIC	3250	3950	0	per eye	One range for LASIK, PRK and SMILE, depending on the state; Sydney page says about $3,950	https://visioneyeinstitute.com.au/clinics/melbourne/laser-eye-surgery/	2026-10	2026-12-12
+AU	laser_smile	Vision Eye Institute	Sydney, Melbourne	NSW/VIC	3250	3950	0	per eye	One range for LASIK, PRK and SMILE, depending on the state; Sydney page says about $3,950	https://visioneyeinstitute.com.au/clinics/melbourne/laser-eye-surgery/	2026-10	2026-12-12
+AU	laser_lasik	Focus Vision	Brisbane	QLD	4250		0	per eye	Assessments, 12 months aftercare, enhancements for 2 years; eye drops excluded	https://www.focusvision.com.au/costs/	2026-11-08	2026-12-12
+AU	laser_surface	Focus Vision	Brisbane	QLD	3500		0	per eye	TransPRK; same inclusions	https://www.focusvision.com.au/costs/	2026-11-08	2026-12-12
+AU	laser_smile	Focus Vision	Brisbane	QLD	4250		0	per eye	CLEAR lenticule extraction; same inclusions	https://www.focusvision.com.au/costs/	2026-11-08	2026-12-12
+AU	icl	Focus Vision	Brisbane	QLD	7000		0	per eye	Anaesthetist included; eye drops excluded	https://www.focusvision.com.au/costs/	2026-11-08	2026-12-12
+AU	lens_replacement	Focus Vision	Brisbane	QLD	6000		0	per eye	Anaesthetist included; eye drops excluded	https://www.focusvision.com.au/costs/	2026-11-08	2026-12-12
+AU	icl	Insight Eye Clinic	Perth	WA	6100		0	per eye	Typical price, page says no additional fees	https://insighteye.com.au/implantable-contact-lens/		2026-12-12
+AU	eye_test	Options Eyecare	Noosaville	QLD	99		0	per visit	Fee before Medicare rebate	https://optionseyecare.com.au/consultation-fees/		2026-12-12
+AU	oct_scan	Options Eyecare	Noosaville	QLD	89		0	per visit	Both eyes; one eye $55; no Medicare rebate	https://optionseyecare.com.au/consultation-fees/		2026-12-12
+AU	eye_test	Look of Australia	Hobart	TAS	99.9		0	per visit	Fee before Medicare rebate; retinal photo included	https://www.lookofaustralia.com/schedule		2026-12-12
+AU	oct_scan	Look of Australia	Hobart	TAS	85		0	per visit	No Medicare rebate	https://www.lookofaustralia.com/schedule		2026-12-12
+AU	eye_test	Holland Park Eyecare	Brisbane	QLD	100		0	per visit	Fee before Medicare rebate of $67.85; children bulk billed	https://hollandparkeyecare.com.au/eye-test-cost		2026-12-12
+AU	oct_scan	Holland Park Eyecare	Brisbane	QLD	60		0	per visit	With retinal photo, both eyes; no Medicare rebate	https://hollandparkeyecare.com.au/eye-test-cost		2026-12-12
+AU	glasses_single	Oscar Wylee	National chain	AU	169		1	per pair	Frame and standard lenses; two pairs from $199	https://www.oscarwylee.com.au/price-guide/		2026-12-12
+AU	glasses_varifocal	Oscar Wylee	National chain	AU	169		1	per pair	Page: standard multifocal "included" for 1 pair; premium +$130, elite +$235	https://www.oscarwylee.com.au/price-guide/		2026-12-12
+AU	glasses_single	Dresden Vision	National chain	AU	80		1	per pair	Offer: 2 pairs from $160, divided by 2; not sold singly at this price	https://www.dresden.vision/au/		2026-12-12
+AU	glasses_varifocal	Dresden Vision	National chain	AU	200		1	per pair	Offer: 2 pairs from $400, divided by 2; not sold singly at this price	https://www.dresden.vision/au/		2026-12-12
+AU	contacts_monthly	Quicklens Australia	Online	AU	41.8		0	per month	Qieto1day daily lenses: two 30-packs at $20.90 (reduced from $22.90), both eyes, 30 days; shipping excluded	https://www.quicklens.com.au/	2026-12-12	2026-12-12
+AU	contacts_monthly	Quicklens Australia	Online	AU	105.8		0	per month	Acuvue Oasys 1-Day: two 30-packs at $52.90, both eyes, 30 days; shipping excluded	https://www.quicklens.com.au/	2026-12-12	2026-12-12

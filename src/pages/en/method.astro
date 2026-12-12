@@ -1,0 +1,52 @@
+---
+/** Method and sources: how a published price becomes a usual range, then a bill. */
+import PageLayout from '../../layouts/PageLayout.astro';
+import { route } from '../../i18n/routes';
+import { P } from '../../lib/engine/params';
+import * as M from '../../lib/engine/index';
+import { displayDate } from '../../lib/format';
+import { breadcrumbSchema, webPageSchema } from '../../lib/seo';
+import { CONTACT_EMAIL } from '../../data/site-config';
+const lang = 'en' as const, h1 = 'How we work out a usual bill', path = route('method', lang);
+const title = 'Teeth and Eye Cost method: from fee pages to a bill';
+const description = 'How published dental and eye prices become a usual bill: what counts as one clinic, how “from” prices are treated, how the range is set and what we leave out.';
+const S = P.sources as Record<string, { url: string; label: { en: string }; published: string | null; retrieved: string }>;
+const T = P.soins as Record<M.Soin, { label: string }>;
+const pays = M.PAYS.map((p) => { const l = M.LIGNES.filter((x) => x.pays === p); return { p, n: l.length, c: new Set(l.map((x) => `${x.qui}|${x.ville}`)).size, v: new Set(l.map((x) => x.ville)).size }; }).filter((x) => x.n);
+const des = Math.round(100 * M.LIGNES.filter((l) => l.des).length / M.LIGNES.length);
+const ex = M.resume('crown', 'UK')!, deux = M.total([{ soin: 'crown', q: 2 }], 'UK')!;
+---
+<PageLayout title={title} description={description} lang={lang} jsonLd={[webPageSchema({ name: h1, description, path, lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: h1, path }])]} breadcrumbs={[{ label: h1 }]}>
+  <section slot="hero" class="hero bg-accent-500 text-white">
+    <div class="mx-auto max-w-6xl px-4 pb-6 pt-4">
+      <h1 class="text-[1.75rem] font-bold text-white max-sm:leading-tight sm:text-3xl md:text-4xl">{h1}</h1>
+    </div>
+  </section>
+  <div class="prose prose-slate max-w-none">
+    <p>A dentist or an eye clinic sets its own private fees in all five countries. What can be checked is what they print on their own fee page. We open those pages, write each price down, and add the prices up the way a clinic does on its quote. All of them sit in one file that the calculator and every article read: no amount in the text is typed separately.</p>
+    <h2>What we read</h2>
+    <p>{M.LIGNES.length} prices, last read on {displayDate(P.retrieved_at, 'en-GB')}. A price enters the list only if the clinic is named, the town is known and the page could be opened. Directories, lead sellers, foreign treatment agencies and search results are not used.</p>
+    <table><thead><tr><th>Country</th><th>Prices</th><th>Clinics and opticians</th><th>Towns</th></tr></thead><tbody>{pays.map((x) => <tr><td>{P.pays[x.p].nom}</td><td>{x.n}</td><td>{x.c}</td><td>{x.v}</td></tr>)}</tbody></table>
+    <p>These clinics were found by searching, not drawn at random. Some regions are thin or missing. The figures describe the fee pages we read, not every practice in a country.</p>
+    <h2>One clinic, one voice</h2>
+    <p>A practice with three kinds of crown on its list would weigh three times as much as a practice with one. So for each treatment we take the middle of a clinic’s lowest and highest price, and the clinic counts once. A chain that prints one price for all its branches counts once too; when its price changes from town to town, each price counts.</p>
+    <h2>The usual range and the middle price</h2>
+    <p>Line the clinics up from cheapest to dearest. The middle price is the one halfway along. The usual range drops the cheapest quarter and the dearest quarter. Below {M.SEUIL_QUARTS} clinics a quarter means nothing, so the range then runs from the cheapest to the dearest and the page says how few there are.</p>
+    <p>Worked example, a private crown in the United Kingdom: {M.base(ex)}. Cheapest {M.prix(ex.bas, 'UK')}, dearest {M.prix(ex.haut, 'UK')}. The middle price is {M.prix(ex.milieu, 'UK')} and the usual range {M.plage(ex.q1, ex.q3, 'UK')}.</p>
+    <h2>“From” prices</h2>
+    <p>{des}% of the prices we read are written “from”. That is the least a clinic charges, not what most people pay. We keep them, because leaving them out would remove most clinics, and we always show how many there are. Read the range as a floor when that number is high.</p>
+    <h2>From a price to a bill</h2>
+    <p>The calculator multiplies each treatment’s range by the number you need and adds the lines. Two crowns in the United Kingdom give {M.plage(deux.bas, deux.haut, 'UK')}. It applies no discount for several teeth, because few clinics publish one. A quote below the sum is “below the usual range”, a quote above it is “above”, anything between is “in the usual range”.</p>
+    <p>If you enter insurance, we take the share you typed from the quote, or from the middle price when there is no quote, and stop at the yearly limit you typed. Waiting periods, excesses and item limits are in your policy, not in our sum.</p>
+    <h2>Same treatment, same contents</h2>
+    <p>An implant price may or may not include the crown on top. A brace may cover one arch or both. We keep apart prices that do not buy the same thing, and note what the clinic says is included beside its name. Prices for two eyes are halved, since ours are per eye. Cataract surgery is not covered.</p>
+    <h2>Public schemes</h2>
+    <p>Charges, refunds and income limits set by a government are read on the page of the body that runs them, with their start date. They are never mixed with private prices.</p>
+    <h2>Currency and tax</h2>
+    <p>Amounts stay in the country’s own money, as the clinic shows them. Nothing is converted.</p>
+    <h2>Corrections</h2>
+    <p>Write to <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> with the address of the fee page. The steps we follow are in the <a href={route('editorial', lang)}>editorial policy</a>.</p>
+    <h2>Every fee page</h2>
+    <details><summary>Open the list of {Object.keys(S).length} pages</summary><ul>{Object.values(S).map((s) => <li><a href={s.url} rel="nofollow noopener" target="_blank">{s.label.en}</a>, {s.published ? `dated ${s.published}, ` : ''}read on {displayDate(s.retrieved, 'en-GB')}</li>)}</ul></details>
+  </div>
+</PageLayout>

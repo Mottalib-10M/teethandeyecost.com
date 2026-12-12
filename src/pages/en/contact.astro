@@ -1,0 +1,25 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import LegalIdentity from '../../components/LegalIdentity.astro';
+import { CONTACT_EMAIL, SITE_NAMES } from '../../data/site-config';
+import { route } from '../../i18n/routes';
+const lang = 'en' as const;
+---
+<PageLayout title={`Contact – ${SITE_NAMES[lang]}`} description="Write to Teeth and Eye Cost about a fee page that has changed, a price we misread or the calculator on your own site. One address, no form and no sales calls." lang={lang} noindex={true} breadcrumbs={[{ label: 'Contact' }]} showAuthor={false}>
+  <section slot="hero" class="hero bg-accent-500 text-white">
+    <div class="mx-auto max-w-6xl px-4 pb-6 pt-4">
+      <h1 class="text-[1.75rem] font-bold text-white max-sm:leading-tight sm:text-3xl md:text-4xl">Contact</h1>
+    </div>
+  </section>
+  <div class="prose prose-slate max-w-none">
+    <p>Email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. There is no form to fill in and we will not call you.</p>
+    <h2>If a price is wrong</h2>
+    <p>Tell us the treatment, the clinic and the address of its fee page. Clinics can write too: we correct your price, or remove it if your page no longer shows one.</p>
+    <h2>Please leave out</h2>
+    <p>Medical records, X-rays and anything that identifies you. We cannot advise on treatment or judge a clinic. Complaints go first to the practice, then to the body that registers its professionals in your country.</p>
+    <h2>The calculator on your site</h2>
+    <p>Patient groups, unions and local papers can add it at no cost: see <a href={route('widget', lang)}>the code to copy</a>.</p>
+    <h2>Publisher</h2>
+    <LegalIdentity lang={lang} />
+  </div>
+</PageLayout>

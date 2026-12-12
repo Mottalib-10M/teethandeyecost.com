@@ -1,0 +1,132 @@
+country	treatment	provider	city	region	price_low	price_high	is_from	unit	includes	url	page_date	read_on
+NZ	checkup_new	Tam Dental Group	Auckland	Auckland	330		0	per visit	Photos, x-rays and separate planning appointment included; GST included	https://www.clarencetam.co.nz/about-the-practice/standard-pricing/	2026-11	2026-12-12
+NZ	checkup_regular	Tam Dental Group	Auckland	Auckland	197		0	per visit	Six-monthly check-up, x-rays if required	https://www.clarencetam.co.nz/about-the-practice/standard-pricing/	2026-11	2026-12-12
+NZ	hygienist	Tam Dental Group	Auckland	Auckland	242		0	per visit	1 hour	https://www.clarencetam.co.nz/about-the-practice/standard-pricing/	2026-11	2026-12-12
+NZ	whitening_home	Tam Dental Group	Auckland	Auckland	895		0	per treatment	Custom trays and 8 syringes	https://www.clarencetam.co.nz/about-the-practice/standard-pricing/	2026-11	2026-12-12
+NZ	whitening_clinic	Tam Dental Group	Auckland	Auckland	950		0	per treatment		https://www.clarencetam.co.nz/about-the-practice/standard-pricing/	2026-11	2026-12-12
+NZ	filling_white	Tam Dental Group	Auckland	Auckland	551		0	per filling	1 surface	https://www.clarencetam.co.nz/about-the-practice/standard-pricing/	2026-11	2026-12-12
+NZ	crown	Tam Dental Group	Auckland	Auckland	2450		0	per tooth	Porcelain, zirconia or gold; one-visit composite crown $1,450	https://www.clarencetam.co.nz/about-the-practice/standard-pricing/	2026-11	2026-12-12
+NZ	veneer_porcelain	Tam Dental Group	Auckland	Auckland	2450		0	per tooth		https://www.clarencetam.co.nz/about-the-practice/standard-pricing/	2026-11	2026-12-12
+NZ	veneer_composite	Tam Dental Group	Auckland	Auckland	1450		0	per tooth		https://www.clarencetam.co.nz/about-the-practice/standard-pricing/	2026-11	2026-12-12
+NZ	invisalign_full	Tam Dental Group	Auckland	Auckland	8500	10000	0	full treatment	SureSmile / Invisalign	https://www.clarencetam.co.nz/about-the-practice/standard-pricing/	2026-11	2026-12-12
+NZ	invisalign_lite	Tam Dental Group	Auckland	Auckland	6500		0	full treatment	14 aligners maximum	https://www.clarencetam.co.nz/about-the-practice/standard-pricing/	2026-11	2026-12-12
+NZ	bridge_unit	Tam Dental Group	Auckland	Auckland	2450		0	per unit	3-unit porcelain bridge $7,350 divided by 3	https://www.clarencetam.co.nz/about-the-practice/standard-pricing/	2026-11	2026-12-12
+NZ	extraction_simple	Tam Dental Group	Auckland	Auckland	480		0	per tooth		https://www.clarencetam.co.nz/about-the-practice/standard-pricing/	2026-11	2026-12-12
+NZ	extraction_surgical	Tam Dental Group	Auckland	Auckland	550	950	0	per tooth		https://www.clarencetam.co.nz/about-the-practice/standard-pricing/	2026-11	2026-12-12
+NZ	wisdom_tooth	Tam Dental Group	Auckland	Auckland	950		0	per tooth	Surgical	https://www.clarencetam.co.nz/about-the-practice/standard-pricing/	2026-11	2026-12-12
+NZ	checkup_new	The Dentist NZ	Highbrook (Auckland)	Auckland	0		0	per visit	Free examination; x-rays excluded ($40 each)	https://thedentistnz.nz/price-list/		2026-12-12
+NZ	xray_small	The Dentist NZ	Highbrook (Auckland)	Auckland	40		0	per film	Two bitewings $80	https://thedentistnz.nz/price-list/		2026-12-12
+NZ	hygienist	The Dentist NZ	Highbrook (Auckland)	Auckland	175		1	per visit	Scale and polish	https://thedentistnz.nz/price-list/		2026-12-12
+NZ	filling_white	The Dentist NZ	Highbrook (Auckland)	Auckland	295	450	0	per filling	Range for all filling sizes	https://thedentistnz.nz/price-list/		2026-12-12
+NZ	extraction_simple	The Dentist NZ	Highbrook (Auckland)	Auckland	290		1	per tooth	Up to $675 for surgical	https://thedentistnz.nz/price-list/		2026-12-12
+NZ	crown	The Dentist NZ	Highbrook (Auckland)	Auckland	1600	1800	0	per tooth		https://thedentistnz.nz/price-list/		2026-12-12
+NZ	denture_partial	The Dentist NZ	Highbrook (Auckland)	Auckland	1450	2900	0	per denture	Depends on type	https://thedentistnz.nz/price-list/		2026-12-12
+NZ	denture_full_arch	The Dentist NZ	Highbrook (Auckland)	Auckland	1950		0	per arch	Upper or lower; full set $3,000	https://thedentistnz.nz/price-list/		2026-12-12
+NZ	whitening_clinic	The Dentist NZ	Highbrook (Auckland)	Auckland	750		0	per treatment	Zoom	https://thedentistnz.nz/price-list/		2026-12-12
+NZ	whitening_home	The Dentist NZ	Highbrook (Auckland)	Auckland	750		0	per treatment	Custom trays	https://thedentistnz.nz/price-list/		2026-12-12
+NZ	denture_partial	Marina Dentists	Half Moon Bay and Pine Harbour (Auckland)	Auckland	2700		1	per denture	Plastic; metal from $4,800	https://marinadentists.co.nz/		2026-12-12
+NZ	denture_full_arch	Marina Dentists	Half Moon Bay and Pine Harbour (Auckland)	Auckland	2700		1	per arch	Complete removable denture	https://marinadentists.co.nz/		2026-12-12
+NZ	veneer_porcelain	Marina Dentists	Half Moon Bay and Pine Harbour (Auckland)	Auckland	1800		1	per tooth	Page shows $2,100 then $1,800 (apparent reduction)	https://marinadentists.co.nz/		2026-12-12
+NZ	veneer_composite	Marina Dentists	Half Moon Bay and Pine Harbour (Auckland)	Auckland	800		1	per tooth		https://marinadentists.co.nz/		2026-12-12
+NZ	crown	Marina Dentists	Half Moon Bay and Pine Harbour (Auckland)	Auckland	1800	1980	0	per tooth	Metal-ceramic from $1,800, all-ceramic $1,980	https://marinadentists.co.nz/		2026-12-12
+NZ	filling_white	Marina Dentists	Half Moon Bay and Pine Harbour (Auckland)	Auckland	290		1	per filling	Caries treatment	https://marinadentists.co.nz/		2026-12-12
+NZ	whitening_home	Marina Dentists	Half Moon Bay and Pine Harbour (Auckland)	Auckland	450		0	per treatment		https://marinadentists.co.nz/		2026-12-12
+NZ	extraction_simple	Marina Dentists	Half Moon Bay and Pine Harbour (Auckland)	Auckland	390		1	per tooth	Anaesthesia included	https://marinadentists.co.nz/		2026-12-12
+NZ	extraction_surgical	Marina Dentists	Half Moon Bay and Pine Harbour (Auckland)	Auckland	520		1	per tooth	Impacted tooth, anaesthesia included	https://marinadentists.co.nz/		2026-12-12
+NZ	implant_single	Cosmetic Dental	Remuera (Auckland)	Auckland	4995		0	per tooth	Implant and crown, page says "normally"; bone graft excluded	https://www.cosmeticdental.co.nz/cosmetic-dentistry/implant-costs		2026-12-12
+NZ	checkup_new	The Wellington Dental Practice	Wellington	Wellington	180	200	0	per visit	New/regular not split; extra x-rays $20-40	https://www.wellingtondental.co.nz/fees		2026-12-12
+NZ	hygienist	The Wellington Dental Practice	Wellington	Wellington	245	270	0	per visit		https://www.wellingtondental.co.nz/fees		2026-12-12
+NZ	filling_white	The Wellington Dental Practice	Wellington	Wellington	180	600	0	per filling	Range for all filling sizes	https://www.wellingtondental.co.nz/fees		2026-12-12
+NZ	crown	The Wellington Dental Practice	Wellington	Wellington	1900	2500	0	per tooth		https://www.wellingtondental.co.nz/fees		2026-12-12
+NZ	extraction_simple	The Wellington Dental Practice	Wellington	Wellington	450	700	0	per tooth		https://www.wellingtondental.co.nz/fees		2026-12-12
+NZ	extraction_surgical	The Wellington Dental Practice	Wellington	Wellington	700	1000	0	per tooth		https://www.wellingtondental.co.nz/fees		2026-12-12
+NZ	invisalign_full	The Wellington Dental Practice	Wellington	Wellington	6500	12000	0	full treatment	ALL CASES; retainers $500-900 listed separately	https://www.wellingtondental.co.nz/fees		2026-12-12
+NZ	veneer_porcelain	The Wellington Dental Practice	Wellington	Wellington	1900	2200	0	per tooth		https://www.wellingtondental.co.nz/fees		2026-12-12
+NZ	veneer_composite	The Wellington Dental Practice	Wellington	Wellington	600	950	0	per tooth		https://www.wellingtondental.co.nz/fees		2026-12-12
+NZ	veneer_composite	Wellington Dentists	Wellington	Wellington	880		0	per tooth	Consultation $179 extra	https://www.wellingtondentist.co.nz/cosmetic-dentistry/		2026-12-12
+NZ	bridge_unit	Wellington Dentists	Wellington	Wellington	1403.33		0	per unit	3-unit porcelain bridge $4,210 divided by 3; gold surcharge extra	https://www.wellingtondentist.co.nz/cosmetic-dentistry/		2026-12-12
+NZ	filling_white	Wellington Dentists	Wellington	Wellington	170	621	0	per filling	Range for all filling sizes, page says about	https://www.wellingtondentist.co.nz/cosmetic-dentistry/		2026-12-12
+NZ	whitening_home	Wellington Dentists	Wellington	Wellington	780		0	per treatment		https://www.wellingtondentist.co.nz/cosmetic-dentistry/		2026-12-12
+NZ	hygienist	Wellington Dentists	Wellington	Wellington	243	283	0	per visit		https://www.wellingtondentist.co.nz/cosmetic-dentistry/		2026-12-12
+NZ	hygienist	Chew Dental	Dunedin	Otago	149		0	per visit	Clean and polish	https://www.chewdental.co.nz/pricing		2026-12-12
+NZ	checkup_new	Chew Dental	Dunedin	Otago	160		0	per visit	30 minutes, x-rays and photos included	https://www.chewdental.co.nz/pricing		2026-12-12
+NZ	whitening_home	Chew Dental	Dunedin	Otago	299		1	per treatment		https://www.chewdental.co.nz/pricing		2026-12-12
+NZ	whitening_clinic	Chew Dental	Dunedin	Otago	599		1	per treatment		https://www.chewdental.co.nz/pricing		2026-12-12
+NZ	extraction_simple	Chew Dental	Dunedin	Otago	350		0	per tooth		https://www.chewdental.co.nz/pricing		2026-12-12
+NZ	extraction_surgical	Chew Dental	Dunedin	Otago	450		1	per tooth	Wisdom teeth included in this line	https://www.chewdental.co.nz/pricing		2026-12-12
+NZ	wisdom_tooth	Chew Dental	Dunedin	Otago	450		1	per tooth	Same line as surgical extraction	https://www.chewdental.co.nz/pricing		2026-12-12
+NZ	filling_white	Chew Dental	Dunedin	Otago	169		1	per filling		https://www.chewdental.co.nz/pricing		2026-12-12
+NZ	veneer_porcelain	Chew Dental	Dunedin	Otago	1200		1	per tooth		https://www.chewdental.co.nz/pricing		2026-12-12
+NZ	root_canal_front	Chew Dental	Dunedin	Otago	1300		0	per tooth		https://www.chewdental.co.nz/pricing		2026-12-12
+NZ	root_canal_molar	Chew Dental	Dunedin	Otago	1600		0	per tooth	X-rays and final filling included	https://www.chewdental.co.nz/pricing		2026-12-12
+NZ	crown	Chew Dental	Dunedin	Otago	1650		0	per tooth	Porcelain; gold $1,950	https://www.chewdental.co.nz/pricing		2026-12-12
+NZ	implant_single	Chew Dental	Dunedin	Otago	5500		1	per tooth	With crown	https://www.chewdental.co.nz/pricing		2026-12-12
+NZ	denture_partial	Chew Dental	Dunedin	Otago	1200		1	per denture	After-care included	https://www.chewdental.co.nz/pricing		2026-12-12
+NZ	denture_full_arch	Chew Dental	Dunedin	Otago	1600		1	per arch	After-care included	https://www.chewdental.co.nz/pricing		2026-12-12
+NZ	checkup_regular	Synergy Dental	Dunedin	Otago	200		0	per visit	30 minutes, survey x-rays included	https://www.synergydental.co.nz/pricing		2026-12-12
+NZ	checkup_new	Synergy Dental	Dunedin	Otago	260		0	per visit	40-60 minutes, survey x-rays included	https://www.synergydental.co.nz/pricing		2026-12-12
+NZ	hygienist	Synergy Dental	Dunedin	Otago	179		0	per visit	Airflow clean $249	https://www.synergydental.co.nz/pricing		2026-12-12
+NZ	whitening_home	Synergy Dental	Dunedin	Otago	699		0	per treatment	Custom trays and 4 syringes	https://www.synergydental.co.nz/pricing		2026-12-12
+NZ	filling_white	Synergy Dental	Dunedin	Otago	325		1	per filling	Preventive fillings from $105	https://www.synergydental.co.nz/pricing		2026-12-12
+NZ	extraction_simple	Synergy Dental	Dunedin	Otago	500		1	per tooth		https://www.synergydental.co.nz/pricing		2026-12-12
+NZ	extraction_surgical	Synergy Dental	Dunedin	Otago	680		1	per tooth		https://www.synergydental.co.nz/pricing		2026-12-12
+NZ	wisdom_tooth	Synergy Dental	Dunedin	Otago	800		1	per tooth		https://www.synergydental.co.nz/pricing		2026-12-12
+NZ	root_canal_front	Synergy Dental	Dunedin	Otago	1320		1	per tooth		https://www.synergydental.co.nz/pricing		2026-12-12
+NZ	root_canal_premolar	Synergy Dental	Dunedin	Otago	1590		1	per tooth		https://www.synergydental.co.nz/pricing		2026-12-12
+NZ	root_canal_molar	Synergy Dental	Dunedin	Otago	2500		1	per tooth	3-4 roots	https://www.synergydental.co.nz/pricing		2026-12-12
+NZ	crown	Synergy Dental	Dunedin	Otago	1800		1	per tooth		https://www.synergydental.co.nz/pricing		2026-12-12
+NZ	denture_partial	Synergy Dental	Dunedin	Otago	1200		1	per denture	Plastic; metal from $2,600	https://www.synergydental.co.nz/pricing		2026-12-12
+NZ	checkup_new	Smart Dental Care	Dunedin	Otago	170		0	per visit	Exam, scale and polish, x-rays	https://dunedin-dentist.co.nz/SmartDental/fees/		2026-12-12
+NZ	checkup_regular	Smart Dental Care	Dunedin	Otago	163		0	per visit	Exam and hygienist clean	https://dunedin-dentist.co.nz/SmartDental/fees/		2026-12-12
+NZ	hygienist	Smart Dental Care	Dunedin	Otago	125		0	per visit	40 minutes	https://dunedin-dentist.co.nz/SmartDental/fees/		2026-12-12
+NZ	filling_white	Smart Dental Care	Dunedin	Otago	233		1	per filling		https://dunedin-dentist.co.nz/SmartDental/fees/		2026-12-12
+NZ	crown	Smart Dental Care	Dunedin	Otago	1800		0	per tooth	Ceramic	https://dunedin-dentist.co.nz/SmartDental/fees/		2026-12-12
+NZ	extraction_simple	Smart Dental Care	Dunedin	Otago	300		1	per tooth	Wisdom teeth included in this line	https://dunedin-dentist.co.nz/SmartDental/fees/		2026-12-12
+NZ	checkup_new	Remarkables Dental	Queenstown	Otago	145		1	per visit	Basic x-rays included	https://www.remarkablesdental.co.nz/pricing		2026-12-12
+NZ	filling_white	Remarkables Dental	Queenstown	Otago	320		1	per filling		https://www.remarkablesdental.co.nz/pricing		2026-12-12
+NZ	extraction_simple	Remarkables Dental	Queenstown	Otago	410		1	per tooth		https://www.remarkablesdental.co.nz/pricing		2026-12-12
+NZ	crown	Remarkables Dental	Queenstown	Otago	1860		1	per tooth	Porcelain or gold	https://www.remarkablesdental.co.nz/pricing		2026-12-12
+NZ	hygienist	Remarkables Dental	Queenstown	Otago	190	335	0	per visit	First visit longer	https://www.remarkablesdental.co.nz/pricing		2026-12-12
+NZ	whitening_clinic	Remarkables Dental	Queenstown	Otago	650		0	per treatment	Take-home trays included	https://www.remarkablesdental.co.nz/pricing		2026-12-12
+NZ	whitening_home	Remarkables Dental	Queenstown	Otago	350		0	per treatment	Custom trays	https://www.remarkablesdental.co.nz/pricing		2026-12-12
+NZ	checkup_new	Aspiring Dental	Wanaka	Otago	95	155	0	per visit	Page also says from $85, $140 with x-rays	https://aspiring-dental.squarespace.com/services		2026-12-12
+NZ	filling_white	Aspiring Dental	Wanaka	Otago	220		1	per filling		https://aspiring-dental.squarespace.com/services		2026-12-12
+NZ	hygienist	Aspiring Dental	Wanaka	Otago	175	210	0	per visit	First visit dearer	https://aspiring-dental.squarespace.com/services		2026-12-12
+NZ	whitening_home	Aspiring Dental	Wanaka	Otago	480		0	per treatment	Custom trays	https://aspiring-dental.squarespace.com/services		2026-12-12
+NZ	crown	Aspiring Dental	Wanaka	Otago	1600		1	per tooth	Porcelain, made in clinic	https://aspiring-dental.squarespace.com/services		2026-12-12
+NZ	extraction_simple	Aspiring Dental	Wanaka	Otago	320		1	per tooth		https://aspiring-dental.squarespace.com/services		2026-12-12
+NZ	xray_small	Aspiring Dental	Wanaka	Otago	30		1	per film		https://aspiring-dental.squarespace.com/services		2026-12-12
+NZ	checkup_new	Team Dental	Whangarei, Papamoa, Christchurch (Riccarton)	Northland/Bay of Plenty/Canterbury	114		0	per visit	2 x-rays included; Thames branch $135. Same list read on three branch pages, counted once	https://www.team-dental.co.nz/northland/whangarei/whangarei-dental-fees/		2026-12-12
+NZ	xray_small	Team Dental	Whangarei, Papamoa, Christchurch (Riccarton)	Northland/Bay of Plenty/Canterbury	30		0	per film		https://www.team-dental.co.nz/northland/whangarei/whangarei-dental-fees/		2026-12-12
+NZ	hygienist	Team Dental	Whangarei, Papamoa, Christchurch (Riccarton)	Northland/Bay of Plenty/Canterbury	168		1	per visit	Per session	https://www.team-dental.co.nz/northland/whangarei/whangarei-dental-fees/		2026-12-12
+NZ	crown	Team Dental	Whangarei, Papamoa, Christchurch (Riccarton)	Northland/Bay of Plenty/Canterbury	1780		1	per tooth		https://www.team-dental.co.nz/northland/whangarei/whangarei-dental-fees/		2026-12-12
+NZ	filling_white	Team Dental	Whangarei, Papamoa, Christchurch (Riccarton)	Northland/Bay of Plenty/Canterbury	263		1	per filling	Small	https://www.team-dental.co.nz/northland/whangarei/whangarei-dental-fees/		2026-12-12
+NZ	extraction_simple	Team Dental	Whangarei, Papamoa, Christchurch (Riccarton)	Northland/Bay of Plenty/Canterbury	311		1	per tooth		https://www.team-dental.co.nz/northland/whangarei/whangarei-dental-fees/		2026-12-12
+NZ	extraction_surgical	Team Dental	Whangarei, Papamoa, Christchurch (Riccarton)	Northland/Bay of Plenty/Canterbury	579		1	per tooth		https://www.team-dental.co.nz/northland/whangarei/whangarei-dental-fees/		2026-12-12
+NZ	root_canal_front	Team Dental	Whangarei, Papamoa, Christchurch (Riccarton)	Northland/Bay of Plenty/Canterbury	1070		0	per tooth	Filling excluded	https://www.team-dental.co.nz/northland/whangarei/whangarei-dental-fees/		2026-12-12
+NZ	root_canal_premolar	Team Dental	Whangarei, Papamoa, Christchurch (Riccarton)	Northland/Bay of Plenty/Canterbury	1390		0	per tooth	Filling excluded	https://www.team-dental.co.nz/northland/whangarei/whangarei-dental-fees/		2026-12-12
+NZ	root_canal_molar	Team Dental	Whangarei, Papamoa, Christchurch (Riccarton)	Northland/Bay of Plenty/Canterbury	1880		0	per tooth	Filling excluded	https://www.team-dental.co.nz/northland/whangarei/whangarei-dental-fees/		2026-12-12
+NZ	checkup_new	Lumino The Dentists	National chain	NZ	99		1	per visit	New patients, exam and 2 x-rays, participating practices	https://www.lumino.co.nz/pricing-offers/		2026-12-12
+NZ	checkup_new	Newtown Dental	Wellington	Wellington	100		0	per visit	New patient special: exam, x-rays and polish	https://www.newtowndental.co.nz/		2026-12-12
+NZ	braces_metal	Milk Orthodontics	Auckland	Auckland	9900		1	full treatment	Comprehensive specialist treatment, same fee for braces or aligners; records, visits and retainers included, $390 consultation excluded; most cases about $10,400, up to $12,900; simple cases from $7,900	https://milkorthodontics.co.nz/blog/how-much-do-braces-cost-nz		2026-12-12
+NZ	invisalign_full	Milk Orthodontics	Auckland	Auckland	9900		1	full treatment	Comprehensive specialist treatment, same fee for braces or aligners; records, visits and retainers included, $390 consultation excluded; most cases about $10,400, up to $12,900; clear aligners, brand not only Invisalign	https://milkorthodontics.co.nz/blog/how-much-do-braces-cost-nz		2026-12-12
+NZ	invisalign_lite	Milk Orthodontics	Auckland	Auckland	7900		1	full treatment	Simple or cosmetic treatment, aligners; same inclusions	https://milkorthodontics.co.nz/blog/how-much-do-braces-cost-nz		2026-12-12
+NZ	laser_smile	Auckland Eye	Auckland	Auckland	3900		1	per eye	Same price for SMILE Pro, LASIK and PRK; assessments free	https://www.aucklandeye.co.nz/laser-eye-surgery/		2026-12-12
+NZ	laser_lasik	Auckland Eye	Auckland	Auckland	3900		1	per eye	Same price for SMILE Pro, LASIK and PRK; assessments free	https://www.aucklandeye.co.nz/laser-eye-surgery/		2026-12-12
+NZ	laser_surface	Auckland Eye	Auckland	Auckland	3900		1	per eye	Same price for SMILE Pro, LASIK and PRK; assessments free	https://www.aucklandeye.co.nz/laser-eye-surgery/		2026-12-12
+NZ	laser_lasik	Re:Vision	Auckland	Auckland	3900		0	per eye	Page says all-inclusive	https://www.revision.nz/pricing		2026-12-12
+NZ	laser_surface	Re:Vision	Auckland	Auckland	3900		0	per eye	PRK; page says all-inclusive	https://www.revision.nz/pricing		2026-12-12
+NZ	icl	Re:Vision	Auckland	Auckland	7800		0	per eye	Toric lenses included; another line of the page says "from"	https://www.revision.nz/pricing		2026-12-12
+NZ	lens_replacement	Re:Vision	Auckland	Auckland	8250		0	per eye	Surgery $6,000 + premium lens $2,250	https://www.revision.nz/pricing		2026-12-12
+NZ	laser_lasik	Wellington Eye Centre	Wellington	Wellington	3550		0	per eye	One fixed price for all laser procedures; post-operative care included, assessment fee deducted	https://www.wefixeyes.co.nz/laser-eye-surgery/how-much-does-laser-eye-surgery-cost/		2026-12-12
+NZ	laser_smile	Wellington Eye Centre	Wellington	Wellington	3550		0	per eye	One fixed price for all laser procedures; post-operative care included, assessment fee deducted	https://www.wefixeyes.co.nz/laser-eye-surgery/how-much-does-laser-eye-surgery-cost/		2026-12-12
+NZ	laser_surface	Wellington Eye Centre	Wellington	Wellington	3550		0	per eye	One fixed price for all laser procedures; post-operative care included, assessment fee deducted	https://www.wefixeyes.co.nz/laser-eye-surgery/how-much-does-laser-eye-surgery-cost/		2026-12-12
+NZ	eye_test	NVISION	Rosedale (Auckland)	Auckland	125		0	per visit	Adult; widefield retinal photo included	https://nvision.nz/services/consultation-fees		2026-12-12
+NZ	oct_scan	NVISION	Rosedale (Auckland)	Auckland	109		0	per visit		https://nvision.nz/services/consultation-fees		2026-12-12
+NZ	eye_test	Barry & Sargent	Wellington	Wellington	189		0	per visit	45 minutes, retinal imaging included; OCT extra	https://barryandsargent.co.nz/about-us/fees/		2026-12-12
+NZ	eye_test	Dr Specs	Christchurch	Canterbury	90		0	per visit	30 minutes	https://drspecs.co.nz/our-services/optometrist-eye-tests/		2026-12-12
+NZ	eye_test	University of Auckland Optometry Clinic	Auckland	Auckland	60		0	per visit	Teaching clinic, adult; page titled fees 2024	https://www.optometryclinics.auckland.ac.nz/pricing/	2024	2026-12-12
+NZ	glasses_single	Oscar Wylee	National chain	NZ	199		1	per pair	Frame and standard lenses; two pairs from $249	https://www.oscarwylee.co.nz/price-guide/		2026-12-12
+NZ	glasses_varifocal	Oscar Wylee	National chain	NZ	199		1	per pair	Page: standard multifocal "included" for 1 pair	https://www.oscarwylee.co.nz/price-guide/		2026-12-12
+NZ	contacts_monthly	Quicklens New Zealand	Online	NZ	45.8		0	per month	Qieto1day daily lenses: two 30-packs at $22.90 (reduced from $24.90), both eyes, 30 days; shipping excluded	https://www.quicklens.co.nz/	2026-12-12	2026-12-12
+NZ	contacts_monthly	Quicklens New Zealand	Online	NZ	113.8		0	per month	Acuvue Oasys 1-Day: two 30-packs at $56.90, both eyes, 30 days; shipping excluded	https://www.quicklens.co.nz/	2026-12-12	2026-12-12
