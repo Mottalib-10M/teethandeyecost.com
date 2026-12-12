@@ -93,8 +93,9 @@ export default function BillTool({ id, pays: fixe, postes: depart, methodHref }:
           const choix = dispo.includes(p.soin) ? dispo : [p.soin, ...dispo];
           return (
             <div key={i} className="grid grid-cols-[minmax(0,1fr)_6rem] items-start gap-x-3 border-t border-navy-200 pt-3">
-              <SelectField id={`${id}-soin-${i}`} label={postes.length > 1 ? `Treatment ${i + 1}` : 'Treatment'} value={p.soin} onChange={(x) => changer(i, { soin: x as Soin, q: Math.min(p.q, T[x as Soin].max) })} options={choix.map((s) => ({ value: s, label: T[s].label }))} help={AIDE[p.soin]} />
+              <SelectField id={`${id}-soin-${i}`} label={postes.length > 1 ? `Treatment ${i + 1}` : 'Treatment'} value={p.soin} onChange={(x) => changer(i, { soin: x as Soin, q: Math.min(p.q, T[x as Soin].max) })} options={choix.map((s) => ({ value: s, label: T[s].label }))} aideId={AIDE[p.soin] && `${id}-aide-${i}`} />
               {T[p.soin].max > 1 && <NumberField id={`${id}-q-${i}`} label={`How many ${T[p.soin].pluriel}?`} value={p.q} min={1} max={T[p.soin].max} onChange={(q) => changer(i, { q: Math.round(q) })} lang="en" />}
+              {AIDE[p.soin] && <p id={`${id}-aide-${i}`} className="col-span-2 mt-1 text-sm text-navy-700">{AIDE[p.soin]}</p>}
               {postes.length > 1 && <button type="button" onClick={() => { marque('bill'); setPostes((l) => l.filter((_, j) => j !== i)); }} className="col-span-2 w-fit text-sm text-accent-700 underline">{`Remove ${petit(T[p.soin].label)}`}</button>}
             </div>
           );

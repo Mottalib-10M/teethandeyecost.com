@@ -9,16 +9,16 @@
  * (et check-layout le signale dans une rangée : raccourcir alors le libellé).
  */
 interface Option { value: string; label: string }
-interface Props { id: string; label: string; value: string; onChange: (v: string) => void; options: Option[]; help?: string; className?: string }
+interface Props { id: string; label: string; value: string; onChange: (v: string) => void; options: Option[]; help?: string; /** Id of a help text shown elsewhere. */ aideId?: string; className?: string }
 
-export default function SelectField({ id, label, value, onChange, options, help, className = '' }: Props) {
+export default function SelectField({ id, label, value, onChange, options, help, aideId, className = '' }: Props) {
   const choisi = options.find((o) => o.value === value)?.label ?? '';
   return (
     <div className={`grid grid-rows-subgrid row-span-3 content-start gap-y-0 ${className}`}>
       <label htmlFor={id} className="mb-1 block text-sm font-medium text-navy-700">{label}</label>
       <div className="relative self-start rounded-lg border border-navy-300 bg-white text-navy-900 has-[select:focus-visible]:border-accent-500 has-[select:focus-visible]:ring-2 has-[select:focus-visible]:ring-accent-500/40">
         <span aria-hidden="true" data-choix className="flex min-h-[calc(3rem-2px)] items-center py-0.5 ps-3 pe-10 text-[0.9rem] leading-[1.2] [overflow-wrap:anywhere]">{choisi}</span>
-        <select id={id} value={value} onChange={(e) => onChange(e.target.value)} aria-describedby={help ? `${id}-help` : undefined}
+        <select id={id} value={value} onChange={(e) => onChange(e.target.value)} aria-describedby={help ? `${id}-help` : aideId}
           className="absolute -inset-px cursor-pointer appearance-none rounded-lg bg-transparent ps-3 pe-10 opacity-0 focus:outline-none">
           {options.map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}
         </select>
