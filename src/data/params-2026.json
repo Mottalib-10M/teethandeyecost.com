@@ -96,7 +96,7 @@
    "groupe": "teeth"
   },
   "root_canal_premolar": {
-   "label": "Root canal, premolar",
+   "label": "Root canal, premolar (small back tooth)",
    "nom": "premolar root canal",
    "unite": "tooth",
    "pluriel": "teeth",
@@ -104,7 +104,7 @@
    "groupe": "teeth"
   },
   "root_canal_molar": {
-   "label": "Root canal, molar (back tooth)",
+   "label": "Root canal, molar (large back tooth)",
    "nom": "molar root canal",
    "unite": "tooth",
    "pluriel": "teeth",

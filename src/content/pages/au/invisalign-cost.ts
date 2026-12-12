@@ -31,7 +31,7 @@ export default definePage({
 ${h.tCliniques('invisalign_full', 'Full aligner treatment.')}
 <p>Not every name here is Invisalign. Fix Dental and Smile More say “aligners” without a brand, and Sydney Smile Centre offers Invisalign or Angel. If the brand matters to you, ask. If it does not, ask anyway, because a price for one brand should not be defended with the reputation of another.</p>
 <p>The 70 Pitt Street range covers every kind of case, and the clinic puts its average at ${dit(h, 'invisalign_full', 'The Dentist', /average \$([\d,]+)/)}. So its low figure belongs to easy cases. Other clinics, in Canberra and Sydney, print one range for all their packages from the shortest to the longest. We left those out, since nobody could tell you where a full course sits inside it.</p>
-<h2>What the price holds: scans, retainers, the end of treatment</h2>
+<h2>What the price includes: scans, retainers, the end of treatment</h2>
 ${h.table(['Clinic', 'Retainers', 'What else its page says'], [
     ['Melbourne Dental Studio', 'One set included', 'Diagnostics included'],
     ['Smile Solutions, Melbourne', 'Included', `${dit(h, 'invisalign_full', 'Smile Solutions', /\$([\d,]+) paid in full/)} if you pay in full`],

@@ -22,7 +22,7 @@ export default definePage({
     { q: 'Can I ask for a filling when the dentist suggests a crown?', a: `Yes, ask. A white filling usually costs ${h.r('filling_white')}, so the gap is large. A filling repairs a hole; a crown covers a tooth that is too weak to hold one. The fair question is how likely the tooth is to break with a filling only. If the dentist says “not very”, waiting can be reasonable. If it splits, you may lose it.` },
   ],
   body: (h) => `<h2>Dental crown cost in Ireland: what clinics publish</h2>
-<details><summary>Open the crown price at each of the ${R(h, 'crown').n} clinics</summary>${h.tCliniques('crown', 'One crown, in order of each clinic’s middle price')}</details>
+<details><summary>Open the crown price at each of the ${R(h, 'crown').n} clinics</summary>${h.tCliniques('crown', 'One crown, lowest price first')}</details>
 <p>The middle half of these clinics sit close together, between ${h.eur(R(h, 'crown').q1)} and ${h.eur(R(h, 'crown').q3)}. That is useful to you. A crown has a clearer going rate than an implant or a course of braces, so a quote well outside that band deserves a question.</p>
 <p>Branches of one group, Smiles, appear as separate clinics because each has its own price. The group sits on the dearer side in this list. And ${R(h, 'crown').des} of the clinics say “from”, so the true middle is probably a bit higher than ours.</p>
 <h2>What changes the price of your crown</h2>

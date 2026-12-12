@@ -23,8 +23,8 @@ export default definePage({
   ],
   body: (h) => `<h2>Dental implants cost in Ireland, clinic by clinic</h2>
 <p>Every price below is for a finished tooth: implant, connecting piece and crown. The list is short, and ${h.M.resume('implant_single', 'IE')!.des} of the clinics write “from”. Use it to place your quote, not to prove that a clinic is wrong.</p>
-${h.tCliniques('implant_single', 'Implant with its crown, per tooth, in order of each clinic’s middle price')}
-<p>The order depends on the middle of each clinic’s own range. That matters for the first row: its lowest level is far below every other price here, and its highest level is close to the rest. If you were quoted the low end of such a range, find out what changes between levels. It may be the brand of implant, the kind of crown or the person who operates.</p>
+${h.tCliniques('implant_single', 'Implant with its crown, per tooth, lowest price first')}
+<p>Clinics are ordered by their lowest price. Look at both ends of the first row: its lowest level is far below every other price here, and its highest level is close to the rest. If you were quoted the low end of such a range, find out what changes between levels. It may be the brand of implant, the kind of crown or the person who operates.</p>
 <h2>Lines that are missing from the headline price</h2>
 <p>We noted what each fee page says beside its implant price. These are the gaps to look for in your own quote.</p>
 <ul>

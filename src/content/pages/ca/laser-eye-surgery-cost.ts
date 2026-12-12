@@ -25,7 +25,7 @@ export default definePage({
     { q: 'What if my sight changes after the operation?', a: 'Some centres include a second treatment, called an enhancement, and you need to know for how long. BC LASIK in Surrey includes it for life in its package, with visits for the first year. Others do not mention it on the price page. Ask how long the cover lasts, whether you must come back each year to keep it, and what the visit costs if you have moved away.' },
   ],
   body: (h) => `<h2>Laser eye surgery cost in Canada, per eye and by clinic</h2>
-${h.tCliniques('laser_lasik', 'Published LASIK prices in Canada for one eye. The chain’s wide range sits at its midpoint.')}
+${h.tCliniques('laser_lasik', 'Published LASIK prices in Canada for one eye. Lowest price first.')}
 <p>Set the chain aside for a moment. The other centres sit close together: ${h.M.plage(Math.min(...autres(h).map((l) => l.min)), Math.max(...autres(h).map((l) => l.max)), 'CA')} per eye. That is useful: if you are quoted far more than that for ordinary LASIK, the clinic should be able to tell you why. Clinique Bellevue in Montreal gives its price before tax, so add what applies before you compare.</p>
 <p>All of these centres are in or near Toronto, Montreal and Vancouver, apart from the national chain. We found no laser price from an independent centre in the Prairies or in Atlantic Canada.</p>
 <h2>Each method side by side</h2>

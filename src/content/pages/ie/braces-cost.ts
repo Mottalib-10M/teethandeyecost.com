@@ -23,7 +23,7 @@ export default definePage({
     { q: 'What happens to the price if treatment runs over?', a: 'It depends on how the quote is written. A fixed fee covers the result, so extra months cost you nothing. A fee per visit, or a price for a set number of months, can grow. Ask for the words “until completion” on the plan, and ask about charges for broken brackets and missed appointments, since both are common over a long course.' },
   ],
   body: (h) => `<h2>Metal braces: the published fees</h2>
-${h.tCliniques('braces_metal', 'Fixed metal braces, full course, in order of each clinic’s middle price')}
+${h.tCliniques('braces_metal', 'Fixed metal braces, full course, lowest price first')}
 <p>Several clinics simply write “fixed braces”. We count those as metal, since that is the standard bracket, but you should ask. The lowest fees also tend to describe the easiest cases. One starting price is for mild crowding with a normal bite and nothing more.</p>
 <p>Look at the width of each clinic’s own range. ${large(h)} at a single practice tells you that time drives the bill. A course of a year and a course of three years share the same brackets. What you are buying is the visits. So when you compare two quotes, put the expected length beside each price.</p>
 <h2>Ceramic braces: fewer prices, similar work</h2>

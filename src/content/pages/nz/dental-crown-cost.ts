@@ -26,7 +26,7 @@ export default definePage({
     { q: 'Is it safe to wait six months for a crown?', a: 'Only your dentist can answer for your tooth. Put the question in a useful way: “What could happen to this tooth if I wait until winter, and would the treatment then cost more?” If the risk is a split that ends in an extraction, waiting is the expensive choice. If the tooth is stable, you have time to save and compare.' },
   ],
   body: (h) => `<h2>What a dental crown costs at each NZ clinic</h2>
-${h.tCliniques('crown', 'One crown, in order of each clinic’s middle price')}
+${h.tCliniques('crown', 'One crown, lowest price first')}
 <p>Look at how tight the list is. The two ends of the usual range are only ${h.eur(Math.round(R(h, 'crown').q3) - Math.round(R(h, 'crown').q1))} apart. The survey of the ${h.src('nzda_crown', 'New Zealand Dental Association')} points the same way, with a middle fee of ${h.o('nzda_crown')} for a ceramic crown in 2025. Two separate counts, one of websites and one of members, land close together.</p>
 <p>So you have a good yardstick. A quote of ${h.m('crown')} needs no defence. Well above the usual range, ask what is different about your tooth or about the person doing the work. Well below it, find out what the crown is made of and what has been left for later.</p>
 <h2>Porcelain, zirconia or gold: how much does it change?</h2>

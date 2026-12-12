@@ -23,7 +23,7 @@ export default definePage({
     { q: 'What if we move to another city during the treatment?', a: 'Ask this before you sign. The fee usually pays for the whole course, so if you leave halfway, part of it has not been earned. A clear contract says how the unused part is worked out and who sends your records to the next office. The new orthodontist will set a fee for finishing the case, and it may not match what you get back.' },
   ],
   body: (h) => `<h2>Published braces prices in Canada</h2>
-${h.tCliniques('braces_metal', 'Full course of braces, lowest clinic first. Ranges sit at their midpoint.')}
+${h.tCliniques('braces_metal', 'Full course of braces, lowest price first.')}
 <p>Look at how the list splits. The lower half is mostly “from” prices at general dental offices, plus one or two orthodontic practices. The top four are orthodontists who print a real range with a top end. Walt Orthodontics in Vaughan shows ${px(h, 'Walt')}. Form Ortho Co. in Windsor shows ${px(h, 'Form')}. Paradigm Orthodontics in Halifax shows ${px(h, 'Paradigm')}, the only dental price we could read in Atlantic Canada.</p>
 <p>That does not prove that orthodontists cost twice as much. A “from” price is the bottom of a range whose top you cannot see. To compare fairly, ask the low-priced office for the highest fee it charged last year for a case like yours.</p>
 <h2>What the fee should include</h2>

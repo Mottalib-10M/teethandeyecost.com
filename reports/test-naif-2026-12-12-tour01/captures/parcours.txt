@@ -1,0 +1,16 @@
+01 / → /en/
+02 menu ☰ ouvert (rubriques dépliées)
+01 même page, replis ouverts (« 01-accueil-replis-… »)
+03 /en/method/
+03 même page, replis ouverts (« 03-en-method-replis-… »)
+04 /en/uk/
+04 même page, replis ouverts (« 04-en-uk-replis-… »)
+-- téléphone neuf : mémoire vide, les gestes qui suivent sont tapés de zéro
+05 /en/uk/root-canal-cost/ → /en/uk/root-canal-cost/?bill=root_canal_molar%3A1%2Ccrown%3A1%2Cxray_small%3A2&quote=950 (gestes : taper=#bill-uk-root-canal-cost-devis=950)
+05 même page, replis ouverts (« 05-en-uk-root-canal-cost-950-replis-… »)
+-- téléphone neuf : mémoire vide, les gestes qui suivent sont tapés de zéro
+06 /en/au/invisalign-cost/ → /en/au/invisalign-cost/?bill=invisalign_full%3A1%2Chygienist%3A1&quote=8900 (gestes : taper=#bill-au-invisalign-cost-devis=8900)
+06 même page, replis ouverts (« 06-en-au-invisalign-cost-8900-replis-… »)
+-- téléphone neuf : mémoire vide, les gestes qui suivent sont tapés de zéro
+07 /en/ie/dental-implants-cost/ → /en/ie/dental-implants-cost/?bill=extraction_surgical%3A1%2Cimplant_single%3A1&quote=3200 (gestes : taper=#bill-ie-dental-implants-cost-devis=3200)
+07 même page, replis ouverts (« 07-en-ie-dental-implants-cost-3200-replis-… »)

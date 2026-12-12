@@ -25,7 +25,7 @@ export default definePage({
 <p>The clearest price list we read is from a Dublin practice that charges by the number of aligners. Up to 14 aligners is its short treatment. Between 15 and 30 costs more, and above 31 costs the most: ${h.eur(R(h, 'invisalign_full').haut)}, the highest fee in our table. Most people do not know their number before the scan. Ask for it. “How many aligners does my plan have?” is the question that makes two quotes comparable.</p>
 <p>Elsewhere the page is less precise: ${flou(h)} give an Invisalign price without saying which level it covers. A low “from” price there may be a light case. It is not a trap in itself, but it tells you little about your own teeth.</p>
 <h2>Invisalign cost in Ireland: every full treatment price we read</h2>
-${h.tCliniques('invisalign_full', 'Full Invisalign treatment, in order of each clinic’s middle price')}
+${h.tCliniques('invisalign_full', 'Full Invisalign treatment, lowest price first')}
 <p>The same dental group can charge different amounts in different towns. If you live between two branches, ask both. Travel costs something too, and there are several visits, so a saving far from home has to be large to be real.</p>
 <h2>Short treatment: a small saving, on few prices</h2>
 ${h.tCliniques('invisalign_lite', 'Short Invisalign treatment, as published')}
