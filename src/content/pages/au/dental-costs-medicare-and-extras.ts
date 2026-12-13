@@ -48,7 +48,7 @@ ${h.table(['Service for a child', 'Benefit in 2026', 'Usual private price for an
     ['Taking out a tooth', h.o('cdbs_88311'), h.r('extraction_simple')],
     ['Root canal, first canal, first stage', h.o('cdbs_88415'), 'Sold per tooth'],
   ], 'Benefits valid to 31 December 2026, next to prices that clinics publish.', ['l', 'r', 'r'])}
-<p>The benefits come from ${h.src('cdbs_88531', 'NSW Health')}, which warns that they may change after 1 January 2027. The right-hand column is what we read on clinic websites, mostly for adults. It is there to show the risk: a private fee can be well above the benefit.</p>
+<p>The benefits come from ${h.src('cdbs_88531', 'NSW Health')}, which warns that they may change after 1 January 2027. The usual private price is what we read on clinic websites, mostly for adults. It is there to show the risk: a private fee can be well above the benefit.</p>
 <h3>Bulk billed or not</h3>
 <p>If the dentist bulk bills, Medicare’s payment settles the account. If not, you pay the gap. Here is an invented visit, with an exam at ${h.eur(FACTURE.exam)}, a clean at ${h.eur(FACTURE.clean)} and one small filling at ${h.eur(FACTURE.filling)}. The scheme pays ${cents(h, enfant(h))} for the three. You would owe ${cents(h, reste(h))}. At a clinic that bulk bills, you would owe nothing for the same care. So one phone call before booking is worth more than any comparison of fees.</p>
 <h3>What is left out</h3>
